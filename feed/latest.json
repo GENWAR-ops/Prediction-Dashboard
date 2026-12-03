@@ -1,6 +1,6 @@
 {
  "schema": "five-lens-feed/1",
- "generated_at": "2026-12-03T14:52:20+00:00",
+ "generated_at": "2026-12-03T14:55:48+00:00",
  "model_version": "v4.3",
  "run_date": "2026-12-03",
  "dashboard_url": "https://genwar-ops.github.io/Prediction-Dashboard/",
@@ -9,19 +9,7 @@
   "questions": 90,
   "resolved": 10,
   "open": 80,
-  "moved_1pt_or_more": [
-   "S01",
-   "S04",
-   "S11",
-   "S13",
-   "S15",
-   "S18",
-   "S20",
-   "S22",
-   "Y7",
-   "Y14",
-   "K04"
-  ]
+  "moved_1pt_or_more": []
  },
  "forecasts": [
   {
@@ -313,8 +301,8 @@
    "outcome": null,
    "reasoning": "Corrected on Nov 17 (v3.4): the 79% input was a stale Nov 8 futures reading. After the hot October CPI on Nov 10, CME FedWatch priced a December hike as certain (95% for 25 bp, 5% for 50 bp on Nov 16), and Polymarket's $958k contract agrees (any hike 97%). Leaders -0.1: Trump's pressure on Warsh is the one path to a hold.",
    "resolve_rule": "FOMC statement on Dec 9 raises the federal funds target range.",
-   "previous_forecast": 0.98,
-   "change_points": -0.2,
+   "previous_forecast": 0.978,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -845,8 +833,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "BLS Employment Situation for November 2026, published Dec 4: headline unemployment rate (U-3, seasonally adjusted) is 4.2% or higher.",
-   "previous_forecast": 0.275,
-   "change_points": 2.0,
+   "previous_forecast": 0.295,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -941,8 +929,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "BLS Employment Situation for November 2026, published Dec 4: total nonfarm payroll change, first print, is +100,000 or more.",
-   "previous_forecast": 0.495,
-   "change_points": -0.5,
+   "previous_forecast": 0.49,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -1027,8 +1015,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "BLS CPI release for November 2026: seasonally adjusted CPI less food and energy, one-month change as published (one decimal), is 0.3% or more.",
-   "previous_forecast": 0.49,
-   "change_points": -0.5,
+   "previous_forecast": 0.485,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -1098,8 +1086,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: the gasoline drop is already in the base rate. Brent averaged $96 so far in November against $124 in October.",
    "resolve_rule": "BLS CPI release for November 2026: seasonally adjusted all-items CPI, one-month change as published (one decimal), is 0.0% or lower.",
-   "previous_forecast": 0.92,
-   "change_points": 1.5,
+   "previous_forecast": 0.935,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -1164,8 +1152,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "BLS CPI release for November 2026: CPI less food and energy, 12-month change as published (one decimal), is 3.0% or higher.",
-   "previous_forecast": 0.29,
-   "change_points": -0.5,
+   "previous_forecast": 0.285,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -1630,8 +1618,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "The Bank of England's MPC announces an increase in Bank Rate at its December 2026 meeting.",
-   "previous_forecast": 0.797,
-   "change_points": -2.1,
+   "previous_forecast": 0.776,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -1821,8 +1809,8 @@
    "outcome": null,
    "reasoning": "Capital +0.2: the yen is near 160 per dollar (159.93 on Nov 13, FRED), a level that has preceded Japanese action before, which adds pressure to tighten.",
    "resolve_rule": "The Bank of Japan announces an increase in its short-term policy rate at its December 2026 meeting.",
-   "previous_forecast": 0.976,
-   "change_points": 0.5,
+   "previous_forecast": 0.981,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -2027,8 +2015,8 @@
    "outcome": null,
    "reasoning": "Energy -0.2: oil and gasoline fell sharply in November (Brent -23% on October's average), which eases headline inflation and the case for a second consecutive hike.",
    "resolve_rule": "The FOMC announces an increase in the federal funds target range at its January 2027 meeting.",
-   "previous_forecast": 0.579,
-   "change_points": -2.8,
+   "previous_forecast": 0.551,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -2374,8 +2362,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "FRED NASDAQ100 close on the last trading day of 2026 is 27,000 or higher.",
-   "previous_forecast": 0.764,
-   "change_points": -2.2,
+   "previous_forecast": 0.742,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -2582,8 +2570,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "FRED VIXCLS close on the last trading day of 2026 is 20.00 or higher.",
-   "previous_forecast": 0.36,
-   "change_points": -8.3,
+   "previous_forecast": 0.277,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -2673,8 +2661,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "The last FRED DEXJPUS observation dated on or before Dec 31, 2026 is 160.00 or higher.",
-   "previous_forecast": 0.688,
-   "change_points": 0.7,
+   "previous_forecast": 0.695,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -2744,8 +2732,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "The last FRED DEXUSEU observation dated on or before Dec 31, 2026 is 1.1000 or higher.",
-   "previous_forecast": 0.255,
-   "change_points": -4.5,
+   "previous_forecast": 0.21,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -2881,8 +2869,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "FRED CBBTCUSD (Coinbase) on Dec 31, 2026 is 60,000 or higher.",
-   "previous_forecast": 0.563,
-   "change_points": -1.9,
+   "previous_forecast": 0.544,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -3474,8 +3462,8 @@
    "outcome": null,
    "reasoning": "The base rate now carries the distance to the line: it is recounted on every run from the latest close (v4.11; until Nov 27 it was a fixed 0.183). Capital +0.5: AI capex increasingly debt-financed (Fed FSR, Nov 13), valuations high, and 87% of Fed contacts name AI as a top risk. Empire +0.2: late-cycle financial excess. Still well below Y7 because 30% drawdowns are rare.",
    "resolve_rule": "Nasdaq-100 closes 30% or more below its all-time closing high at any point between Nov 18, 2026 and Nov 17, 2027.",
-   "previous_forecast": 0.39,
-   "change_points": 0.7,
+   "previous_forecast": 0.397,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -3555,8 +3543,8 @@
    "outcome": null,
    "reasoning": "The base rate now carries the distance to the line: it is recounted on every run from the latest close (v4.11; until Nov 27 it was a fixed 0.387 that ignored the level). Capital +0.5: valuations rest on AI spending financed increasingly by debt; the Fed's Nov 13 Financial Stability Report found 87% of its market contacts now name AI as a top risk (50% in the spring) and flagged $680B of 2026 advanced-computing debt. Escalation with Iran adds an oil shock on top.",
    "resolve_rule": "Nasdaq-100 closes 20% or more below its all-time closing high at any point between Nov 18, 2026 and Nov 17, 2027.",
-   "previous_forecast": 0.617,
-   "change_points": 1.9,
+   "previous_forecast": 0.636,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -4005,8 +3993,8 @@
    "outcome": null,
    "reasoning": "Leaders +0.8: Democrats take the House in January and Jeffries has backed impeaching Hegseth; on Nov 10 the lame-duck House voted 211-204 to send Massie's eight articles to committee, with 11 Democrats absent, and Democrats say they will try again. Game +0.4: removing a cabinet member is cheaper than impeaching the president; Mayorkas (2024) was impeached on a second vote. Markets: impeached by Jun 30, 2027 at 65.5% (thin, about $1.9k liquidity); out as Defense Secretary by Dec 31 at 15.5%.",
    "resolve_rule": "The House impeaches Hegseth, or he resigns or is removed, between Nov 18, 2026 and Nov 17, 2027.",
-   "previous_forecast": 0.706,
-   "change_points": 0.2,
+   "previous_forecast": 0.708,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -4227,8 +4215,8 @@
    "outcome": null,
    "reasoning": "Capital +0.2: CFO Sarah Friar told staff on Aug 19 that OpenAI will be a public company in 2027 or sooner (CNBC); its June 2026 filing was confidential, which does not count here. The question counts a public filing, which comes before a listing, so it should not sit below the market's 75% for listing by end-2027 without a reason; v3.8 applies that bound.",
    "resolve_rule": "OpenAI publicly files a registration statement (S-1 or equivalent made public) or its shares list on an exchange, between Nov 18, 2026 and Nov 17, 2027.",
-   "previous_forecast": 0.691,
-   "change_points": 2.3,
+   "previous_forecast": 0.714,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -5543,8 +5531,8 @@
    "outcome": null,
    "reasoning": "Rules checked against the Gamma API on Nov 17. Leaders +0.3: Trump answered three Iranian attacks with one strike and says the war is won. Game -0.4: the IRGC keeps hitting US assets, each attack invites another 'self-defense' strike, and the clock needs 14 full quiet days. Escalation inside the window makes a pause unlikely. The model was close to the market on Nov 17; the gap that opened when the market rose on Nov 20 is explained under edge.",
    "resolve_rule": "Polymarket market us-x-iran-effective-ceasefire-by-december-31-20261108. Only US air or surface-to-surface strikes that land on Iran's land territory reset the clock; Iranian attacks, intercepted munitions and naval fire do not.",
-   "previous_forecast": 0.71,
-   "change_points": -0.2,
+   "previous_forecast": 0.708,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -5914,8 +5902,8 @@
    "outcome": null,
    "reasoning": "Ship counts lag barrels: tankers run dark and carry bigger loads, so transit calls stay low even as crude exports recover. Iran's leverage strategy needs traffic to stay abnormal. The market (4.5%, about $265k liquidity) is close to the model.",
    "resolve_rule": "Polymarket market strait-of-hormuz-traffic-returns-to-normal-by-december-31 (IMF PortWatch transit calls).",
-   "previous_forecast": 0.027,
-   "change_points": -0.1,
+   "previous_forecast": 0.026,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -6432,8 +6420,8 @@
    "outcome": null,
    "reasoning": "Rule-based base rate from the NVD feed: the remaining days of 2026 are projected at the current month's daily pace, with each later month changed by one of the observed month-to-month changes in daily pace since February 2025; the base is the share of those changes that would reach 125,000 (Laplace). The 2026 rise is steep (October 17,481 against 4,389 a year earlier), so the projection carries that momentum; a holiday slowdown or a backlog cleanup would move it either way.",
    "resolve_rule": "Sum over the twelve months of 2026 of NVD API 2.0 totalResults for CVEs by published date (pubStartDate/pubEndDate, one query per month, rejected records not excluded), as read on or after Jan 5, 2027. 125,000 or more is Yes.",
-   "previous_forecast": 0.917,
-   "change_points": 4.1,
+   "previous_forecast": 0.958,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-20 16:48",
@@ -6503,8 +6491,8 @@
    "outcome": null,
    "reasoning": "Author A v3.0 bounded this at 64-69% from the two market prices and called it its first test; its midpoint (66.5%) is scored as its forecast. Apex v6.0 (PH-001) uses the same midpoint.",
    "resolve_rule": "Both Polymarket contracts above: M8 Yes and M10 No.",
-   "previous_forecast": 0.685,
-   "change_points": -0.2,
+   "previous_forecast": 0.683,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -8859,8 +8847,8 @@
   }
  ],
  "audit": {
-  "at": "2026-12-03T14:51:24+00:00",
-  "flaws": 0,
+  "at": "2026-12-03T14:55:05+00:00",
+  "flaws": 1,
   "checks": [
    {
     "area": "tests",
@@ -8940,7 +8928,7 @@
    },
    {
     "area": "published data",
-    "status": "ok"
+    "status": "flaw"
    },
    {
     "area": "overdue resolutions",
@@ -10509,6 +10497,13 @@
     "event": "Trilateral released a joint 'peace declaration' (Shenzhen, Nov 19): stable energy flows, a pledged dialogue on reducing nuclear risks and preventing proliferation (Al Jazeera, citing Chinese state media)",
     "model": "No question covered a non-binding joint text. W3 (signed document with specific, dated commitments) stood at 6.1% and W4 (China's Foreign Ministry agreeing to trilateral arms-control talks) at 2.7%; no dated commitments or Chinese agreement to arms-control talks were reported.",
     "action": "W3, W4 and R2 left open to their Nov 24 dates and resolved only on their own resolve texts; no method change."
+   },
+   {
+    "date": "2026-12-03",
+    "kind": "not tracked",
+    "event": "New York Times (Dec 2, anonymous US officials, relayed by TIME Dec 3): the US has struck Iranian air-defence and cruise-missile launch sites along the Strait of Hormuz 'nearly every other day for the past 10 days'; Pentagon spokesman Parnell called 'most' of the report inaccurate",
+    "model": "M7 stood at 11.0% and M8 at 70.8% (Polymarket 78.9%) on the reading that no US strikes had landed on Iranian territory since Nov 17. CENTCOM's own announcements in the period describe 'self-defense' strikes at sea (a mine-laying vessel, Nov 29; a sea drone, about Dec 1). No CENTCOM/DoD, AP or Reuters report confirming dated land strikes was found in this run.",
+    "action": "Not counted toward M7(a) or M8: M7 resolves only on CENTCOM/DoD, AP or Reuters, and M8 on its Polymarket contract. Re-check at each review for confirmed, dated strikes on Iranian land; if 5 or more days within 14 are confirmed, M7 resolves Yes. No method change."
    }
   ],
   "errors_fixed": [
