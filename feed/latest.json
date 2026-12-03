@@ -1,23 +1,15 @@
 {
  "schema": "five-lens-feed/1",
- "generated_at": "2026-12-02T21:17:28+00:00",
+ "generated_at": "2026-12-03T00:11:25+00:00",
  "model_version": "v4.3",
- "run_date": "2026-12-02",
+ "run_date": "2026-12-03",
  "dashboard_url": "https://genwar-ops.github.io/Prediction-Dashboard/",
  "note": "Probabilities are 0-1. range_low/high is the model's own judgment range. change_points compares with the previously published feed. Not investment advice.",
  "summary": {
   "questions": 90,
   "resolved": 10,
   "open": 80,
-  "moved_1pt_or_more": [
-   "S02",
-   "S04",
-   "S05",
-   "S13",
-   "S17",
-   "M8",
-   "M9"
-  ]
+  "moved_1pt_or_more": []
  },
  "forecasts": [
   {
@@ -309,8 +301,8 @@
    "outcome": null,
    "reasoning": "Corrected on Nov 17 (v3.4): the 79% input was a stale Nov 8 futures reading. After the hot October CPI on Nov 10, CME FedWatch priced a December hike as certain (95% for 25 bp, 5% for 50 bp on Nov 16), and Polymarket's $958k contract agrees (any hike 97%). Leaders -0.1: Trump's pressure on Warsh is the one path to a hold.",
    "resolve_rule": "FOMC statement on Dec 9 raises the federal funds target range.",
-   "previous_forecast": 0.98,
-   "change_points": -0.4,
+   "previous_forecast": 0.976,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -917,8 +909,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "BLS Employment Situation for November 2026, published Dec 4: total nonfarm payroll change, first print, is +100,000 or more.",
-   "previous_forecast": 0.51,
-   "change_points": -1.0,
+   "previous_forecast": 0.5,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -1049,8 +1041,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: the gasoline drop is already in the base rate. Brent averaged $96 so far in November against $124 in October.",
    "resolve_rule": "BLS CPI release for November 2026: seasonally adjusted all-items CPI, one-month change as published (one decimal), is 0.0% or lower.",
-   "previous_forecast": 0.935,
-   "change_points": -1.0,
+   "previous_forecast": 0.925,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -1100,8 +1092,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "BLS CPI release for November 2026: CPI less food and energy, 12-month change as published (one decimal), is 3.0% or higher.",
-   "previous_forecast": 0.3,
-   "change_points": -2.0,
+   "previous_forecast": 0.28,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -1335,8 +1327,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "The ECB announces an increase in its key interest rates at its December 2026 monetary policy meeting.",
-   "previous_forecast": 0.979,
-   "change_points": -0.4,
+   "previous_forecast": 0.975,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -1928,8 +1920,8 @@
    "outcome": null,
    "reasoning": "Energy -0.2: oil and gasoline fell sharply in November (Brent -23% on October's average), which eases headline inflation and the case for a second consecutive hike.",
    "resolve_rule": "The FOMC announces an increase in the federal funds target range at its January 2027 meeting.",
-   "previous_forecast": 0.568,
-   "change_points": 1.1,
+   "previous_forecast": 0.579,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -2402,8 +2394,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "The last FRED DCOILBRENTEU observation dated on or before Dec 31, 2026 is 90.00 or higher.",
-   "previous_forecast": 0.613,
-   "change_points": 21.2,
+   "previous_forecast": 0.825,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -2874,7 +2866,7 @@
    "resolves_by": "2027-01-08",
    "question": "Initial jobless claims reach 225,000 in any week ending in December",
    "forecast": 0.01,
-   "range_low": 0.01,
+   "range_low": 0.009,
    "range_high": 0.015,
    "base_rate": 0.01,
    "market": null,
@@ -3051,8 +3043,8 @@
    "resolves_by": "2027-11-17",
    "question": "Formal US-Iran agreement ending the war",
    "forecast": 0.49,
-   "range_low": 0.263,
-   "range_high": 0.72,
+   "range_low": 0.264,
+   "range_high": 0.721,
    "base_rate": 0.3,
    "market": null,
    "market_source": "",
@@ -3116,7 +3108,7 @@
    "horizon": "1 year",
    "resolves_by": "2027-11-17",
    "question": "Hormuz transits back to 75%+ of the pre-war (2025) average under an Iranian, Omani or Gulf-backed fee or coordination regime",
-   "forecast": 0.513,
+   "forecast": 0.514,
    "range_low": 0.247,
    "range_high": 0.772,
    "base_rate": 0.23,
@@ -3128,7 +3120,7 @@
    "reasoning": "Gulf states added: their rulers want a workable transit regime and can underwrite one, offsetting US opposition (leaders -0.3 -> 0). Base lowered 0.30 -> 0.23 (Nov 20) on the rebuilt reference class; the lens scores are unchanged. Not counted in the class but relevant: the Houthi Red Sea disruption (a non-state actor) kept traffic depressed for about two years, which argues against fast recovery to 75%.",
    "resolve_rule": "IMF PortWatch 30-day average Hormuz transits at 75% or more of the 2025 average, with a published fee or coordination regime run by Iran, Oman or a Gulf body, between Nov 18, 2026 and Nov 17, 2027.",
    "previous_forecast": 0.513,
-   "change_points": 0.0,
+   "change_points": 0.1,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -3321,7 +3313,7 @@
    "question": "Nasdaq-100 closes 30%+ below its high (Jiang 'AI bubble bursts')",
    "forecast": 0.39,
    "range_low": 0.262,
-   "range_high": 0.536,
+   "range_high": 0.535,
    "base_rate": 0.16,
    "market": null,
    "market_source": "",
@@ -3473,7 +3465,7 @@
    "question": "US recession begins (NBER-dated or two negative GDP quarters)",
    "forecast": 0.367,
    "range_low": 0.249,
-   "range_high": 0.503,
+   "range_high": 0.502,
    "base_rate": 0.158,
    "market": 0.35,
    "market_source": "Polymarket us-recession-by-end-of-2027-20260807185409760 (2026-12-02T21:12:28Z). Same test (two negative GDP quarters or an NBER call); the contract runs six weeks longer and counts Q4 2027 data.",
@@ -3628,6 +3620,11 @@
     {
      "t": "2026-11-30 11:32",
      "p": 0.3679,
+     "model": "v4.3"
+    },
+    {
+     "t": "2026-12-03 00:11",
+     "p": 0.3673,
      "model": "v4.3"
     }
    ]
@@ -4053,8 +4050,8 @@
    "outcome": null,
    "reasoning": "Capital +0.2: CFO Sarah Friar told staff on Aug 19 that OpenAI will be a public company in 2027 or sooner (CNBC); its June 2026 filing was confidential, which does not count here. The question counts a public filing, which comes before a listing, so it should not sit below the market's 75% for listing by end-2027 without a reason; v3.8 applies that bound.",
    "resolve_rule": "OpenAI publicly files a registration statement (S-1 or equivalent made public) or its shares list on an exchange, between Nov 18, 2026 and Nov 17, 2027.",
-   "previous_forecast": 0.674,
-   "change_points": 0.2,
+   "previous_forecast": 0.676,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -4630,7 +4627,7 @@
    "question": "Qatar, Oman or Saudi Arabia brokers a signed US-Iran interim agreement by Mar 31, 2027",
    "forecast": 0.505,
    "range_low": 0.317,
-   "range_high": 0.691,
+   "range_high": 0.692,
    "base_rate": 0.35,
    "market": null,
    "market_source": "",
@@ -5119,7 +5116,7 @@
    "horizon": "1 month",
    "resolves_by": "2026-12-17",
    "question": "Gulf crude exports remain below 90% of pre-war levels (IEA December report on November flows)",
-   "forecast": 0.851,
+   "forecast": 0.85,
    "range_low": 0.667,
    "range_high": 0.942,
    "base_rate": 0.6,
@@ -5131,7 +5128,7 @@
    "reasoning": "Energy +1.0: Kpler's November regional flows fell about 7% from October as attacks resumed, a leading indicator for the IEA figure. Game +0.3: Iran's leverage strategy rests on keeping flows impaired. Escalation within the window makes it near-certain. Polymarket's Hormuz markets measure deals and ship counts, not barrels, so they are not blended in.",
    "resolve_rule": "IEA Oil Market Report, December 2026: Gulf crude exports (crude only, not total oil) for November as a share of pre-war, using the regional aggregate and pre-war reference period that report itself uses. Fallback: Kpler crude-only exports for the same countries and the same pre-war period.",
    "previous_forecast": 0.851,
-   "change_points": 0.0,
+   "change_points": -0.1,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -5186,6 +5183,11 @@
     {
      "t": "2026-12-01 04:43",
      "p": 0.851,
+     "model": "v4.3"
+    },
+    {
+     "t": "2026-12-03 00:11",
+     "p": 0.8504,
      "model": "v4.3"
     }
    ]
@@ -5333,9 +5335,9 @@
    "horizon": "1 month",
    "resolves_by": "2026-12-31",
    "question": "A US-Iran 'effective ceasefire' begins by Dec 31: 14 straight days with no US air or missile strike landing on Iranian territory, starting by Dec 31 (Polymarket)",
-   "forecast": 0.706,
-   "range_low": 0.622,
-   "range_high": 0.778,
+   "forecast": 0.707,
+   "range_low": 0.623,
+   "range_high": 0.779,
    "base_rate": 0.75,
    "market": 0.782,
    "market_source": "Polymarket us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108 (2026-12-02T21:12:28Z). Same contract as the question.",
@@ -5344,8 +5346,8 @@
    "outcome": null,
    "reasoning": "Rules checked against the Gamma API on Nov 17. Leaders +0.3: Trump answered three Iranian attacks with one strike and says the war is won. Game -0.4: the IRGC keeps hitting US assets, each attack invites another 'self-defense' strike, and the clock needs 14 full quiet days. Escalation inside the window makes a pause unlikely. The model was close to the market on Nov 17; the gap that opened when the market rose on Nov 20 is explained under edge.",
    "resolve_rule": "Polymarket market us-x-iran-effective-ceasefire-by-december-31-20261108. Only US air or surface-to-surface strikes that land on Iran's land territory reset the clock; Iranian attacks, intercepted munitions and naval fire do not.",
-   "previous_forecast": 0.764,
-   "change_points": -5.8,
+   "previous_forecast": 0.706,
+   "change_points": 0.1,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -5675,6 +5677,11 @@
     {
      "t": "2026-12-02 21:15",
      "p": 0.7061,
+     "model": "v4.3"
+    },
+    {
+     "t": "2026-12-03 00:11",
+     "p": 0.7071,
      "model": "v4.3"
     }
    ]
@@ -6101,10 +6108,10 @@
    "horizon": "1 year",
    "resolves_by": "2027-03-31",
    "question": "New or updated US joint cyber advisory reports Iran-linked disruption of US critical infrastructure by Mar 31, 2027",
-   "forecast": 0.467,
-   "range_low": 0.371,
-   "range_high": 0.564,
-   "base_rate": 0.426,
+   "forecast": 0.463,
+   "range_low": 0.368,
+   "range_high": 0.561,
+   "base_rate": 0.423,
    "market": null,
    "market_source": "",
    "basis": "base rate",
@@ -6113,7 +6120,7 @@
    "reasoning": "Event-rate rule from the register: two qualifying advisories since the war began (AA26-097A on Apr 7 and its Jul 22 update). Escalation shift +0.6: if large-scale US strikes resume, Iranian cyber retaliation and a further advisory become more likely.",
    "resolve_rule": "A new joint cybersecurity advisory, or an update to an existing one, by CISA, the FBI, NSA or partner agencies, published between Nov 20, 2026 and Mar 31, 2027, reports disruptive or destructive cyber activity against US critical infrastructure attributed to Iran-linked actors. A general warning that Iranian actors may target US networks, with no reported disruption, does not count.",
    "previous_forecast": 0.467,
-   "change_points": 0.0,
+   "change_points": -0.4,
    "trend": [
     {
      "t": "2026-11-20 03:11",
@@ -6178,6 +6185,11 @@
     {
      "t": "2026-12-02 17:25",
      "p": 0.4666,
+     "model": "v4.3"
+    },
+    {
+     "t": "2026-12-03 00:11",
+     "p": 0.4631,
      "model": "v4.3"
     }
    ]
@@ -6253,7 +6265,7 @@
    "horizon": "1 month",
    "resolves_by": "2026-12-31",
    "question": "A two-week US-Iran pause begins by Dec 31 AND Hormuz traffic has not returned to normal by Dec 31 (Author A v3.0's 'first model test')",
-   "forecast": 0.681,
+   "forecast": 0.682,
    "range_low": null,
    "range_high": null,
    "base_rate": null,
@@ -6264,8 +6276,8 @@
    "outcome": null,
    "reasoning": "Author A v3.0 bounded this at 64-69% from the two market prices and called it its first test; its midpoint (66.5%) is scored as its forecast. Apex v6.0 (PH-001) uses the same midpoint.",
    "resolve_rule": "Both Polymarket contracts above: M8 Yes and M10 No.",
-   "previous_forecast": 0.738,
-   "change_points": -5.7,
+   "previous_forecast": 0.681,
+   "change_points": 0.1,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -6586,6 +6598,11 @@
      "t": "2026-12-02 21:15",
      "p": 0.6809,
      "model": "v4.3"
+    },
+    {
+     "t": "2026-12-03 00:11",
+     "p": 0.6818,
+     "model": "v4.3"
     }
    ]
   },
@@ -6639,12 +6656,12 @@
   },
   {
    "name": "Escalation shock (ground invasion, or oil stays high with a recession)",
-   "probability": 0.177,
+   "probability": 0.176,
    "questions": "Y1, Y4, Y8"
   },
   {
    "name": "AI/market bust (Nasdaq -20% with a recession or Fed cuts)",
-   "probability": 0.399,
+   "probability": 0.398,
    "questions": "Y7, Y8, Y5"
   }
  ],
@@ -6980,7 +6997,7 @@
      "kind": "forecast",
      "id": "Y3",
      "label": "Hormuz transits back to 75%+ of the pre-war (2025) average under an Iranian, Omani or Gulf-backed fee or coordination regime",
-     "value": 0.513
+     "value": 0.514
     },
     {
      "kind": "data",
@@ -7252,7 +7269,7 @@
      "kind": "forecast",
      "id": "Y3",
      "label": "Hormuz transits back to 75%+ of the pre-war (2025) average under an Iranian, Omani or Gulf-backed fee or coordination regime",
-     "value": 0.513
+     "value": 0.514
     }
    ],
    "18": [
@@ -7308,7 +7325,7 @@
      "kind": "forecast",
      "id": "Y3",
      "label": "Hormuz transits back to 75%+ of the pre-war (2025) average under an Iranian, Omani or Gulf-backed fee or coordination regime",
-     "value": 0.513
+     "value": 0.514
     }
    ],
    "21": [
@@ -8600,8 +8617,8 @@
   }
  ],
  "audit": {
-  "at": "2026-12-02T21:16:52+00:00",
-  "flaws": 0,
+  "at": "2026-12-03T00:10:00+00:00",
+  "flaws": 1,
   "checks": [
    {
     "area": "tests",
@@ -8681,7 +8698,7 @@
    },
    {
     "area": "published data",
-    "status": "ok"
+    "status": "flaw"
    },
    {
     "area": "overdue resolutions",
@@ -9234,7 +9251,7 @@
    {
     "id": "Y2",
     "question": "Formal US-Iran agreement ending the war",
-    "model": 0.4896,
+    "model": 0.4898,
     "base": 0.3,
     "market": null,
     "market_blended": false,
@@ -9243,7 +9260,7 @@
    {
     "id": "Y3",
     "question": "Hormuz transits back to 75%+ of the pre-war (2025) average under an Iranian, Omani or Gulf-backed fee or coordination regime",
-    "model": 0.5134,
+    "model": 0.5135,
     "base": 0.23,
     "market": null,
     "market_blended": false,
@@ -9252,7 +9269,7 @@
    {
     "id": "Y4",
     "question": "Brent below $90 on Nov 17, 2027 (about $93 on Nov 17, 2026)",
-    "model": 0.7348,
+    "model": 0.7351,
     "base": 0.9211244013745328,
     "market": null,
     "market_blended": false,
@@ -9261,7 +9278,7 @@
    {
     "id": "Y5",
     "question": "Fed's next move after December is a cut, made by Nov 17, 2027",
-    "model": 0.1281,
+    "model": 0.1282,
     "base": 0.12,
     "market": null,
     "market_blended": false,
@@ -9270,7 +9287,7 @@
    {
     "id": "Y6",
     "question": "Nasdaq-100 closes 30%+ below its high (Jiang 'AI bubble bursts')",
-    "model": 0.3905,
+    "model": 0.3903,
     "base": 0.1599,
     "market": null,
     "market_blended": false,
@@ -9279,7 +9296,7 @@
    {
     "id": "Y7",
     "question": "Nasdaq-100 closes 20%+ below its high",
-    "model": 0.617,
+    "model": 0.6169,
     "base": 0.4071,
     "market": null,
     "market_blended": false,
@@ -9288,7 +9305,7 @@
    {
     "id": "Y8",
     "question": "US recession begins (NBER-dated or two negative GDP quarters)",
-    "model": 0.3675,
+    "model": 0.3673,
     "base": 0.158,
     "market": 0.35,
     "market_blended": true,
@@ -9315,7 +9332,7 @@
    {
     "id": "Y11",
     "question": "US misses a debt payment (default)",
-    "model": 0.0294,
+    "model": 0.0293,
     "base": 0.01,
     "market": null,
     "market_blended": false,
@@ -9360,7 +9377,7 @@
    {
     "id": "Y16",
     "question": "US 10-year Treasury yield above 5.0% (5.12% on Nov 16)",
-    "model": 0.6309,
+    "model": 0.6308,
     "base": 0.45,
     "market": null,
     "market_blended": false,
@@ -9396,7 +9413,7 @@
    {
     "id": "Y20",
     "question": "Qatar, Oman or Saudi Arabia brokers a signed US-Iran interim agreement by Mar 31, 2027",
-    "model": 0.505,
+    "model": 0.5053,
     "base": 0.35,
     "market": null,
     "market_blended": false,
@@ -9477,7 +9494,7 @@
    {
     "id": "R3",
     "question": "Gulf crude exports remain below 90% of pre-war levels (IEA December report on November flows)",
-    "model": 0.8507,
+    "model": 0.8504,
     "base": 0.6,
     "market": null,
     "market_blended": false,
@@ -9513,7 +9530,7 @@
    {
     "id": "M8",
     "question": "A US-Iran 'effective ceasefire' begins by Dec 31: 14 straight days with no US air or missile strike landing on Iranian territory, starting by Dec 31 (Polymarket)",
-    "model": 0.7061,
+    "model": 0.7071,
     "base": 0.75,
     "market": 0.7825,
     "market_blended": true,
@@ -9522,7 +9539,7 @@
    {
     "id": "M10",
     "question": "Strait of Hormuz traffic returns to 'normal' by Dec 31: IMF PortWatch 7-day average of transit calls of 60 or more (Polymarket)",
-    "model": 0.0265,
+    "model": 0.0266,
     "base": 0.04,
     "market": 0.016,
     "market_blended": true,
@@ -9630,8 +9647,8 @@
    {
     "id": "K03",
     "question": "New or updated US joint cyber advisory reports Iran-linked disruption of US critical infrastructure by Mar 31, 2027",
-    "model": 0.4666,
-    "base": 0.4264,
+    "model": 0.4631,
+    "base": 0.4232,
     "market": null,
     "market_blended": false,
     "by": "2027-03-31"
@@ -9648,7 +9665,7 @@
    {
     "id": "M9",
     "question": "A two-week US-Iran pause begins by Dec 31 AND Hormuz traffic has not returned to normal by Dec 31 (Author A v3.0's 'first model test')",
-    "model": 0.6809,
+    "model": 0.6818,
     "base": null,
     "market": null,
     "market_blended": false,
@@ -11501,7 +11518,7 @@
    },
    "verified": true
   },
-  "generated_at": "2026-12-02T21:15:54Z"
+  "generated_at": "2026-12-03T00:09:56Z"
  },
  "guide": {
   "title": "User guide",
@@ -12043,7 +12060,7 @@
       },
       {
        "id": "Y3",
-       "forecast": 0.513
+       "forecast": 0.514
       }
      ]
     },
@@ -12868,7 +12885,7 @@
    {
     "id": "Y6",
     "question": "Nasdaq-100 closes 30%+ below its high (Jiang 'AI bubble bursts')",
-    "forecast": 0.3905,
+    "forecast": 0.3903,
     "market": null,
     "gap_points": null,
     "match": null,
@@ -12884,7 +12901,7 @@
    {
     "id": "Y7",
     "question": "Nasdaq-100 closes 20%+ below its high",
-    "forecast": 0.617,
+    "forecast": 0.6169,
     "market": null,
     "gap_points": null,
     "match": null,
@@ -12900,7 +12917,7 @@
    {
     "id": "Y8",
     "question": "US recession begins (NBER-dated or two negative GDP quarters)",
-    "forecast": 0.3675,
+    "forecast": 0.3673,
     "market": 0.35,
     "gap_points": 1.7,
     "match": "same_test",
@@ -12980,9 +12997,9 @@
    {
     "id": "M8",
     "question": "A US-Iran 'effective ceasefire' begins by Dec 31: 14 straight days with no US air or missile strike landing on Iranian territory, starting by Dec 31 (Polymarket)",
-    "forecast": 0.7061,
+    "forecast": 0.7071,
     "market": 0.7825,
-    "gap_points": -7.6,
+    "gap_points": -7.5,
     "match": "exact",
     "relation": "same",
     "type": "pm",
@@ -12996,7 +13013,7 @@
    {
     "id": "M10",
     "question": "Strait of Hormuz traffic returns to 'normal' by Dec 31: IMF PortWatch 7-day average of transit calls of 60 or more (Polymarket)",
-    "forecast": 0.0265,
+    "forecast": 0.0266,
     "market": 0.016,
     "gap_points": 1.1,
     "match": "exact",
