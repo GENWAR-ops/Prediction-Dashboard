@@ -1,6 +1,6 @@
 {
  "schema": "five-lens-feed/1",
- "generated_at": "2026-12-03T14:55:48+00:00",
+ "generated_at": "2026-12-03T18:14:50+00:00",
  "model_version": "v4.3",
  "run_date": "2026-12-03",
  "dashboard_url": "https://genwar-ops.github.io/Prediction-Dashboard/",
@@ -8847,7 +8847,7 @@
   }
  ],
  "audit": {
-  "at": "2026-12-03T14:55:05+00:00",
+  "at": "2026-12-03T18:13:08+00:00",
   "flaws": 1,
   "checks": [
    {
@@ -10372,6 +10372,13 @@
    }
   ],
   "missed": [
+   {
+    "date": "2026-12-03",
+    "kind": "process error",
+    "event": "Second source for the 10-year yield dead since Dec 1; GitHub dropping most scheduled data jobs",
+    "model": "Every Treasury yield-curve download (CSV and XML, yearly and monthly) returned 404 to the job from Dec 1, so DGS10 had no second source. Separately, GitHub started only 10 of about 72 scheduled data-refresh runs between Nov 29 and Dec 3 (two schedules per three-hour slot); the gaps were filled only when the review tasks started the job by hand.",
+    "action": "v4.12d: the Federal Reserve's H.15 data download (the release FRED copies) is tried first for DGS10, Treasury second. The audit task now starts the job when its data is over 3 hours old (was 6)."
+   },
    {
     "date": "2026-12-02",
     "kind": "process error",
