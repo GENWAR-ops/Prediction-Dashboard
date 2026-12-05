@@ -1,6 +1,6 @@
 {
  "schema": "five-lens-feed/1",
- "generated_at": "2026-12-05T17:07:58+00:00",
+ "generated_at": "2026-12-05T17:11:20+00:00",
  "model_version": "v4.3",
  "run_date": "2026-12-05",
  "dashboard_url": "https://genwar-ops.github.io/Prediction-Dashboard/",
@@ -9287,7 +9287,7 @@
   }
  ],
  "audit": {
-  "at": "2026-12-05T17:07:26+00:00",
+  "at": "2026-12-05T17:10:07+00:00",
   "flaws": 1,
   "checks": [
    {
