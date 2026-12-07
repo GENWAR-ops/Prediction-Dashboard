@@ -1,8 +1,8 @@
 {
  "schema": "five-lens-feed/1",
- "generated_at": "2026-12-06T21:59:12+00:00",
+ "generated_at": "2026-12-07T00:11:45+00:00",
  "model_version": "v4.3",
- "run_date": "2026-12-06",
+ "run_date": "2026-12-07",
  "dashboard_url": "https://genwar-ops.github.io/Prediction-Dashboard/",
  "note": "Probabilities are 0-1. range_low/high is the model's own judgment range. change_points compares with the previously published feed. Not investment advice.",
  "summary": {
@@ -10,11 +10,7 @@
   "resolved": 12,
   "open": 78,
   "moved_1pt_or_more": [
-   "S11",
-   "S12",
-   "S22",
-   "Y14",
-   "M9"
+   "S03"
   ]
  },
  "forecasts": [
@@ -296,19 +292,19 @@
    "horizon": "1 month",
    "resolves_by": "2026-12-09",
    "question": "Fed raises rates on Dec 9",
-   "forecast": 0.975,
+   "forecast": 0.974,
    "range_low": 0.968,
-   "range_high": 0.98,
+   "range_high": 0.979,
    "base_rate": 0.97,
-   "market": 0.981,
-   "market_source": "Polymarket fed-decision-in-december-20260729232808632 (2026-12-06T16:53:47Z). Any hike = 25 bp + 50 bp+ contracts. CME FedWatch on Nov 16: 95% for 25 bp and 5% for 50 bp.",
+   "market": 0.98,
+   "market_source": "Polymarket fed-decision-in-december-20260729232808632 (2026-12-06T23:17:02Z). Any hike = 25 bp + 50 bp+ contracts. CME FedWatch on Nov 16: 95% for 25 bp and 5% for 50 bp.",
    "basis": "market-anchored",
    "status": "open",
    "outcome": null,
    "reasoning": "Corrected on Nov 17 (v3.4): the 79% input was a stale Nov 8 futures reading. After the hot October CPI on Nov 10, CME FedWatch priced a December hike as certain (95% for 25 bp, 5% for 50 bp on Nov 16), and Polymarket's $958k contract agrees (any hike 97%). Leaders -0.1: Trump's pressure on Warsh is the one path to a hold.",
    "resolve_rule": "FOMC statement on Dec 9 raises the federal funds target range.",
-   "previous_forecast": 0.972,
-   "change_points": 0.3,
+   "previous_forecast": 0.975,
+   "change_points": -0.1,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -1115,10 +1111,10 @@
    "horizon": "1 month",
    "resolves_by": "2026-12-10",
    "question": "November core CPI rises 0.3% or more on the month",
-   "forecast": 0.485,
-   "range_low": 0.387,
-   "range_high": 0.584,
-   "base_rate": 0.485,
+   "forecast": 0.475,
+   "range_low": 0.378,
+   "range_high": 0.574,
+   "base_rate": 0.475,
    "market": null,
    "market_source": "",
    "basis": "market-anchored",
@@ -1127,7 +1123,7 @@
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "BLS CPI release for November 2026: seasonally adjusted CPI less food and energy, one-month change as published (one decimal), is 0.3% or more.",
    "previous_forecast": 0.485,
-   "change_points": 0.0,
+   "change_points": -1.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -1177,6 +1173,11 @@
     {
      "t": "2026-12-03 05:08",
      "p": 0.485,
+     "model": "v4.3"
+    },
+    {
+     "t": "2026-12-06 23:20",
+     "p": 0.475,
      "model": "v4.3"
     }
    ]
@@ -1512,10 +1513,10 @@
    "horizon": "1 month",
    "resolves_by": "2026-12-17",
    "question": "ECB raises its rates at the December 2026 meeting",
-   "forecast": 0.977,
-   "range_low": 0.951,
-   "range_high": 0.99,
-   "base_rate": 0.978,
+   "forecast": 0.976,
+   "range_low": 0.948,
+   "range_high": 0.989,
+   "base_rate": 0.976,
    "market": null,
    "market_source": "",
    "basis": "market-anchored",
@@ -1524,7 +1525,7 @@
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "The ECB announces an increase in its key interest rates at its December 2026 monetary policy meeting.",
    "previous_forecast": 0.977,
-   "change_points": 0.0,
+   "change_points": -0.1,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -1740,6 +1741,11 @@
      "t": "2026-12-06 10:56",
      "p": 0.978,
      "model": "v4.3"
+    },
+    {
+     "t": "2026-12-06 23:20",
+     "p": 0.976,
+     "model": "v4.3"
     }
    ]
   },
@@ -1759,8 +1765,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "The Bank of England's MPC announces an increase in Bank Rate at its December 2026 meeting.",
-   "previous_forecast": 0.776,
-   "change_points": 4.4,
+   "previous_forecast": 0.82,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -1949,10 +1955,10 @@
    "horizon": "1 month",
    "resolves_by": "2026-12-18",
    "question": "Bank of Japan raises its policy rate at its December 2026 meeting",
-   "forecast": 0.992,
-   "range_low": 0.98,
+   "forecast": 0.991,
+   "range_low": 0.978,
    "range_high": 0.995,
-   "base_rate": 0.99,
+   "base_rate": 0.989,
    "market": null,
    "market_source": "",
    "basis": "market-anchored",
@@ -1960,8 +1966,8 @@
    "outcome": null,
    "reasoning": "Capital +0.2: the yen is near 160 per dollar (159.93 on Nov 13, FRED), a level that has preceded Japanese action before, which adds pressure to tighten.",
    "resolve_rule": "The Bank of Japan announces an increase in its short-term policy rate at its December 2026 meeting.",
-   "previous_forecast": 0.977,
-   "change_points": 1.5,
+   "previous_forecast": 0.992,
+   "change_points": -0.1,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -2197,6 +2203,11 @@
      "t": "2026-12-06 14:32",
      "p": 0.9918,
      "model": "v4.3"
+    },
+    {
+     "t": "2026-12-06 23:20",
+     "p": 0.991,
+     "model": "v4.3"
     }
    ]
   },
@@ -2205,10 +2216,10 @@
    "horizon": "1 month",
    "resolves_by": "2027-01-27",
    "question": "Fed raises rates at the January 2027 meeting",
-   "forecast": 0.499,
-   "range_low": 0.288,
-   "range_high": 0.71,
-   "base_rate": 0.549,
+   "forecast": 0.5,
+   "range_low": 0.289,
+   "range_high": 0.711,
+   "base_rate": 0.55,
    "market": null,
    "market_source": "",
    "basis": "market-anchored",
@@ -2216,8 +2227,8 @@
    "outcome": null,
    "reasoning": "Energy -0.2: oil and gasoline fell sharply in November (Brent -23% on October's average), which eases headline inflation and the case for a second consecutive hike.",
    "resolve_rule": "The FOMC announces an increase in the federal funds target range at its January 2027 meeting.",
-   "previous_forecast": 0.5,
-   "change_points": -0.1,
+   "previous_forecast": 0.499,
+   "change_points": 0.1,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -2507,6 +2518,11 @@
     {
      "t": "2026-12-06 16:57",
      "p": 0.4992,
+     "model": "v4.3"
+    },
+    {
+     "t": "2026-12-06 23:20",
+     "p": 0.5002,
      "model": "v4.3"
     }
    ]
@@ -3185,8 +3201,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "FRED CBBTCUSD (Coinbase) on Dec 31, 2026 is 60,000 or higher.",
-   "previous_forecast": 0.08,
-   "change_points": -1.8,
+   "previous_forecast": 0.062,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -3396,8 +3412,8 @@
    "range_low": null,
    "range_high": null,
    "base_rate": 0.06,
-   "market": 0.045,
-   "market_source": "Polymarket will-the-us-invade-iran-before-2027 (2026-12-06T16:53:47Z). Proxy: ends Dec 31, 2026 (question runs to Mar 31, 2027) and does not require holding territory.",
+   "market": 0.051,
+   "market_source": "Polymarket will-the-us-invade-iran-before-2027 (2026-12-06T23:17:02Z). Proxy: ends Dec 31, 2026 (question runs to Mar 31, 2027) and does not require holding territory.",
    "basis": "market-anchored",
    "status": "open",
    "outcome": null,
@@ -3550,6 +3566,11 @@
      "t": "2026-12-06 16:57",
      "p": 0.0566,
      "model": "v4.3"
+    },
+    {
+     "t": "2026-12-06 23:20",
+     "p": 0.0574,
+     "model": "v4.3"
     }
    ]
   },
@@ -3558,7 +3579,7 @@
    "horizon": "1 year",
    "resolves_by": "2027-11-17",
    "question": "Formal US-Iran agreement ending the war",
-   "forecast": 0.49,
+   "forecast": 0.491,
    "range_low": 0.264,
    "range_high": 0.721,
    "base_rate": 0.3,
@@ -3570,7 +3591,7 @@
    "reasoning": "Gulf states added as players: Qatar and Oman are mediating now and the Gulf monarchies, whose exports and infrastructure are most exposed, have the strongest incentive to underwrite a deal (leaders 0 -> +0.2).",
    "resolve_rule": "US and Iran sign an agreement both describe as ending the war, between Nov 18, 2026 and Nov 17, 2027.",
    "previous_forecast": 0.49,
-   "change_points": 0.0,
+   "change_points": 0.1,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -3691,7 +3712,7 @@
    "resolves_by": "2027-11-17",
    "question": "Brent below $90 on Nov 17, 2027 (about $93 on Nov 17, 2026)",
    "forecast": 0.736,
-   "range_low": 0.663,
+   "range_low": 0.664,
    "range_high": 0.8,
    "base_rate": 0.921,
    "market": null,
@@ -3792,8 +3813,8 @@
    "outcome": null,
    "reasoning": "Capital +0.3: central banks that hiked into oil spikes usually reversed within a year. Leaders +0.2: political pressure on Warsh to cut. Nov 20: the base was rebuilt after an outside forecast (Author C, 22%) pointed out that any hike after December settles this No; the model had Y5 at 55% while giving a January hike 59% (S13), which cannot both hold. audit.py now checks Y5 <= 1 - S13.",
    "resolve_rule": "The first Fed rate change after Dec 9, 2026 is a cut, and it happens by Nov 17, 2027 (FOMC statements).",
-   "previous_forecast": 0.128,
-   "change_points": 0.1,
+   "previous_forecast": 0.129,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -3944,7 +3965,7 @@
    "resolves_by": "2027-11-17",
    "question": "Nasdaq-100 closes 20%+ below its high",
    "forecast": 0.697,
-   "range_low": 0.549,
+   "range_low": 0.548,
    "range_high": 0.813,
    "base_rate": 0.497,
    "market": null,
@@ -4039,14 +4060,14 @@
    "range_high": 0.503,
    "base_rate": 0.158,
    "market": 0.365,
-   "market_source": "Polymarket us-recession-by-end-of-2027-20260807185409760 (2026-12-06T16:53:47Z). Same test (two negative GDP quarters or an NBER call); the contract runs six weeks longer and counts Q4 2027 data.",
+   "market_source": "Polymarket us-recession-by-end-of-2027-20260807185409760 (2026-12-06T23:17:02Z). Same test (two negative GDP quarters or an NBER call); the contract runs six weeks longer and counts Q4 2027 data.",
    "basis": "market-anchored",
    "status": "open",
    "outcome": null,
    "reasoning": "Energy +0.3 (oil shock from Hormuz) and capital +0.2 (5% 10-year yields, Fed hiking). Polymarket's 'US recession by end of 2027' uses the same test and trades at 30.5%, below the model's view.",
    "resolve_rule": "BEA reports two consecutive negative quarters of real GDP (advance estimates count), or NBER dates a peak, with the recession (or the first of the two negative quarters) starting between Nov 18, 2026 and Nov 17, 2027; quarters or recessions that began before then do not count.",
-   "previous_forecast": 0.374,
-   "change_points": -0.6,
+   "previous_forecast": 0.368,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -4255,7 +4276,7 @@
    "range_high": 0.147,
    "base_rate": 0.15,
    "market": 0.295,
-   "market_source": "Polymarket russia-x-ukraine-ceasefire-by (2026-12-06T16:53:47Z). Proxy: a general, mutually agreed ceasefire that starts by the date and holds 10 days (holiday truces count if general). The question asks for one in effect on Nov 17, 2027, which is narrower. Interpolated between the Mar 31 and Dec 31, 2027 contracts.",
+   "market_source": "Polymarket russia-x-ukraine-ceasefire-by (2026-12-06T23:17:02Z). Proxy: a general, mutually agreed ceasefire that starts by the date and holds 10 days (holiday truces count if general). The question asks for one in effect on Nov 17, 2027, which is narrower. Interpolated between the Mar 31 and Dec 31, 2027 contracts.",
    "basis": "market-anchored",
    "status": "open",
    "outcome": null,
@@ -4326,7 +4347,7 @@
    "range_high": 0.07,
    "base_rate": 0.05,
    "market": 0.077,
-   "market_source": "Polymarket taiwan-invasion-term (2026-12-06T16:53:47Z). Proxy: invasion only (the question also counts a blockade or quarantine). Read at Nov 17, 2027 by constant-hazard interpolation between the Jun 30 and Dec 31, 2027 contracts.",
+   "market_source": "Polymarket taiwan-invasion-term (2026-12-06T23:17:02Z). Proxy: invasion only (the question also counts a blockade or quarantine). Read at Nov 17, 2027 by constant-hazard interpolation between the Jun 30 and Dec 31, 2027 contracts.",
    "basis": "market-anchored",
    "status": "open",
    "outcome": null,
@@ -4453,19 +4474,19 @@
    "horizon": "1 year",
    "resolves_by": "2027-11-17",
    "question": "House impeaches Hegseth, or he leaves office",
-   "forecast": 0.712,
-   "range_low": 0.501,
-   "range_high": 0.859,
+   "forecast": 0.71,
+   "range_low": 0.499,
+   "range_high": 0.858,
    "base_rate": 0.45,
-   "market": 0.51,
-   "market_source": "Polymarket pete-hegseth-impeached-by-june-30 (2026-12-06T16:53:47Z). Proxy: impeachment by Jun 30, 2027. The question also counts leaving office and runs to Nov 17, 2027, so it is broader. Thin contract (about $1.9k liquidity): low weight and no floor.",
+   "market": 0.49,
+   "market_source": "Polymarket pete-hegseth-impeached-by-june-30 (2026-12-06T23:17:02Z). Proxy: impeachment by Jun 30, 2027. The question also counts leaving office and runs to Nov 17, 2027, so it is broader. Thin contract (about $1.9k liquidity): low weight and no floor.",
    "basis": "market-anchored",
    "status": "open",
    "outcome": null,
    "reasoning": "Leaders +0.8: Democrats take the House in January and Jeffries has backed impeaching Hegseth; on Nov 10 the lame-duck House voted 211-204 to send Massie's eight articles to committee, with 11 Democrats absent, and Democrats say they will try again. Game +0.4: removing a cabinet member is cheaper than impeaching the president; Mayorkas (2024) was impeached on a second vote. Markets: impeached by Jun 30, 2027 at 65.5% (thin, about $1.9k liquidity); out as Defense Secretary by Dec 31 at 15.5%.",
    "resolve_rule": "The House impeaches Hegseth, or he resigns or is removed, between Nov 18, 2026 and Nov 17, 2027.",
    "previous_forecast": 0.712,
-   "change_points": 0.0,
+   "change_points": -0.2,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -4666,6 +4687,11 @@
      "t": "2026-12-06 13:57",
      "p": 0.7116,
      "model": "v4.3"
+    },
+    {
+     "t": "2026-12-06 23:20",
+     "p": 0.71,
+     "model": "v4.3"
     }
    ]
   },
@@ -4715,19 +4741,19 @@
    "horizon": "1 year",
    "resolves_by": "2027-11-17",
    "question": "OpenAI publicly files or lists",
-   "forecast": 0.647,
-   "range_low": 0.647,
+   "forecast": 0.652,
+   "range_low": 0.652,
    "range_high": 0.779,
    "base_rate": 0.6,
-   "market": 0.667,
-   "market_source": "Polymarket openai-ipo-closing-market-cap-554 (2026-12-06T16:53:47Z). Proxy: listing by Dec 31, 2027 (question counts a public filing by Nov 17, 2027).",
+   "market": 0.672,
+   "market_source": "Polymarket openai-ipo-closing-market-cap-554 (2026-12-06T23:17:02Z). Proxy: listing by Dec 31, 2027 (question counts a public filing by Nov 17, 2027).",
    "basis": "market-anchored",
    "status": "open",
    "outcome": null,
    "reasoning": "Capital +0.2: CFO Sarah Friar told staff on Aug 19 that OpenAI will be a public company in 2027 or sooner (CNBC); its June 2026 filing was confidential, which does not count here. The question counts a public filing, which comes before a listing, so it should not sit below the market's 75% for listing by end-2027 without a reason; v3.8 applies that bound.",
    "resolve_rule": "OpenAI publicly files a registration statement (S-1 or equivalent made public) or its shares list on an exchange, between Nov 18, 2026 and Nov 17, 2027.",
-   "previous_forecast": 0.662,
-   "change_points": -1.5,
+   "previous_forecast": 0.647,
+   "change_points": 0.5,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -5158,6 +5184,11 @@
      "t": "2026-12-06 16:57",
      "p": 0.6475,
      "model": "v4.3"
+    },
+    {
+     "t": "2026-12-06 23:20",
+     "p": 0.6525,
+     "model": "v4.3"
     }
    ]
   },
@@ -5218,8 +5249,8 @@
    "outcome": null,
    "reasoning": "Capital +0.3 and empire +0.2: large deficits, term-premium pressure and foreign selling of Treasuries. The 10-year was 5.12% on Nov 16, already above the line.",
    "resolve_rule": "FRED DGS10 above 5.00% on Nov 17, 2027 (last observation on or before that date).",
-   "previous_forecast": 0.631,
-   "change_points": -0.1,
+   "previous_forecast": 0.63,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -5254,6 +5285,11 @@
     {
      "t": "2026-12-02 17:25",
      "p": 0.6309,
+     "model": "v4.3"
+    },
+    {
+     "t": "2026-12-07 00:11",
+     "p": 0.6304,
      "model": "v4.3"
     }
    ]
@@ -5388,7 +5424,7 @@
    "question": "Qatar, Oman or Saudi Arabia brokers a signed US-Iran interim agreement by Mar 31, 2027",
    "forecast": 0.506,
    "range_low": 0.318,
-   "range_high": 0.692,
+   "range_high": 0.693,
    "base_rate": 0.35,
    "market": null,
    "market_source": "",
@@ -5902,9 +5938,9 @@
    "horizon": "1 month",
    "resolves_by": "2026-12-17",
    "question": "Gulf crude exports remain below 90% of pre-war levels (IEA December report on November flows)",
-   "forecast": 0.85,
-   "range_low": 0.665,
-   "range_high": 0.942,
+   "forecast": 0.849,
+   "range_low": 0.664,
+   "range_high": 0.941,
    "base_rate": 0.6,
    "market": null,
    "market_source": "",
@@ -5914,7 +5950,7 @@
    "reasoning": "Energy +1.0: Kpler's November regional flows fell about 7% from October as attacks resumed, a leading indicator for the IEA figure. Game +0.3: Iran's leverage strategy rests on keeping flows impaired. Escalation within the window makes it near-certain. Polymarket's Hormuz markets measure deals and ship counts, not barrels, so they are not blended in.",
    "resolve_rule": "IEA Oil Market Report, December 2026: Gulf crude exports (crude only, not total oil) for November as a share of pre-war, using the regional aggregate and pre-war reference period that report itself uses. Fallback: Kpler crude-only exports for the same countries and the same pre-war period.",
    "previous_forecast": 0.85,
-   "change_points": 0.0,
+   "change_points": -0.1,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -5979,6 +6015,11 @@
     {
      "t": "2026-12-05 16:50",
      "p": 0.8498,
+     "model": "v4.3"
+    },
+    {
+     "t": "2026-12-07 00:11",
+     "p": 0.8492,
      "model": "v4.3"
     }
    ]
@@ -6126,19 +6167,19 @@
    "horizon": "1 month",
    "resolves_by": "2026-12-31",
    "question": "A US-Iran 'effective ceasefire' begins by Dec 31: 14 straight days with no US air or missile strike landing on Iranian territory, starting by Dec 31 (Polymarket)",
-   "forecast": 0.719,
-   "range_low": 0.636,
-   "range_high": 0.789,
+   "forecast": 0.712,
+   "range_low": 0.628,
+   "range_high": 0.783,
    "base_rate": 0.75,
-   "market": 0.85,
-   "market_source": "Polymarket us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108 (2026-12-06T16:53:47Z). Same contract as the question.",
+   "market": 0.79,
+   "market_source": "Polymarket us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108 (2026-12-06T23:17:02Z). Same contract as the question.",
    "basis": "market-anchored",
    "status": "open",
    "outcome": null,
    "reasoning": "Rules checked against the Gamma API on Nov 17. Leaders +0.3: Trump answered three Iranian attacks with one strike and says the war is won. Game -0.4: the IRGC keeps hitting US assets, each attack invites another 'self-defense' strike, and the clock needs 14 full quiet days. Escalation inside the window makes a pause unlikely. The model was close to the market on Nov 17; the gap that opened when the market rose on Nov 20 is explained under edge.",
    "resolve_rule": "Polymarket market us-x-iran-effective-ceasefire-by-december-31-20261108. Only US air or surface-to-surface strikes that land on Iran's land territory reset the clock; Iranian attacks, intercepted munitions and naval fire do not.",
-   "previous_forecast": 0.71,
-   "change_points": 0.9,
+   "previous_forecast": 0.719,
+   "change_points": -0.7,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -6519,6 +6560,16 @@
      "t": "2026-12-06 16:57",
      "p": 0.7193,
      "model": "v4.3"
+    },
+    {
+     "t": "2026-12-06 23:20",
+     "p": 0.711,
+     "model": "v4.3"
+    },
+    {
+     "t": "2026-12-07 00:11",
+     "p": 0.712,
+     "model": "v4.3"
     }
    ]
   },
@@ -6527,19 +6578,19 @@
    "horizon": "1 month",
    "resolves_by": "2026-12-31",
    "question": "Strait of Hormuz traffic returns to 'normal' by Dec 31: IMF PortWatch 7-day average of transit calls of 60 or more (Polymarket)",
-   "forecast": 0.026,
+   "forecast": 0.027,
    "range_low": 0.016,
-   "range_high": 0.042,
+   "range_high": 0.043,
    "base_rate": 0.04,
-   "market": 0.013,
-   "market_source": "Polymarket strait-of-hormuz-traffic-returns-to-normal-by-december-31 (2026-12-06T16:53:47Z). Same contract as the question.",
+   "market": 0.015,
+   "market_source": "Polymarket strait-of-hormuz-traffic-returns-to-normal-by-december-31 (2026-12-06T23:17:02Z). Same contract as the question.",
    "basis": "market-anchored",
    "status": "open",
    "outcome": null,
    "reasoning": "Ship counts lag barrels: tankers run dark and carry bigger loads, so transit calls stay low even as crude exports recover. Iran's leverage strategy needs traffic to stay abnormal. The market (4.5%, about $265k liquidity) is close to the model.",
    "resolve_rule": "Polymarket market strait-of-hormuz-traffic-returns-to-normal-by-december-31 (IMF PortWatch transit calls).",
-   "previous_forecast": 0.027,
-   "change_points": -0.1,
+   "previous_forecast": 0.026,
+   "change_points": 0.1,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -6984,10 +7035,10 @@
    "horizon": "1 year",
    "resolves_by": "2027-03-31",
    "question": "New or updated US joint cyber advisory reports Iran-linked disruption of US critical infrastructure by Mar 31, 2027",
-   "forecast": 0.453,
-   "range_low": 0.358,
-   "range_high": 0.551,
-   "base_rate": 0.414,
+   "forecast": 0.449,
+   "range_low": 0.355,
+   "range_high": 0.547,
+   "base_rate": 0.41,
    "market": null,
    "market_source": "",
    "basis": "base rate",
@@ -6995,8 +7046,8 @@
    "outcome": null,
    "reasoning": "Event-rate rule from the register: two qualifying advisories since the war began (AA26-097A on Apr 7 and its Jul 22 update). Escalation shift +0.6: if large-scale US strikes resume, Iranian cyber retaliation and a further advisory become more likely.",
    "resolve_rule": "A new joint cybersecurity advisory, or an update to an existing one, by CISA, the FBI, NSA or partner agencies, published between Nov 20, 2026 and Mar 31, 2027, reports disruptive or destructive cyber activity against US critical infrastructure attributed to Iran-linked actors. A general warning that Iranian actors may target US networks, with no reported disruption, does not count.",
-   "previous_forecast": 0.456,
-   "change_points": -0.3,
+   "previous_forecast": 0.453,
+   "change_points": -0.4,
    "trend": [
     {
      "t": "2026-11-20 03:11",
@@ -7082,6 +7133,11 @@
      "t": "2026-12-06 03:59",
      "p": 0.4527,
      "model": "v4.3"
+    },
+    {
+     "t": "2026-12-07 00:11",
+     "p": 0.4491,
+     "model": "v4.3"
     }
    ]
   },
@@ -7161,7 +7217,7 @@
    "horizon": "1 month",
    "resolves_by": "2026-12-31",
    "question": "A two-week US-Iran pause begins by Dec 31 AND Hormuz traffic has not returned to normal by Dec 31 (Author A v3.0's 'first model test')",
-   "forecast": 0.694,
+   "forecast": 0.687,
    "range_low": null,
    "range_high": null,
    "base_rate": null,
@@ -7172,8 +7228,8 @@
    "outcome": null,
    "reasoning": "Author A v3.0 bounded this at 64-69% from the two market prices and called it its first test; its midpoint (66.5%) is scored as its forecast. Apex v6.0 (PH-001) uses the same midpoint.",
    "resolve_rule": "Both Polymarket contracts above: M8 Yes and M10 No.",
-   "previous_forecast": 0.684,
-   "change_points": 1.0,
+   "previous_forecast": 0.694,
+   "change_points": -0.7,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -7553,6 +7609,16 @@
     {
      "t": "2026-12-06 16:57",
      "p": 0.6944,
+     "model": "v4.3"
+    },
+    {
+     "t": "2026-12-06 23:20",
+     "p": 0.6858,
+     "model": "v4.3"
+    },
+    {
+     "t": "2026-12-07 00:11",
+     "p": 0.6867,
      "model": "v4.3"
     }
    ]
@@ -7942,7 +8008,7 @@
      "kind": "forecast",
      "id": "M10",
      "label": "Strait of Hormuz traffic returns to 'normal' by Dec 31: IMF PortWatch 7-day average of transit calls of 60 or more (Polymarket)",
-     "value": 0.026
+     "value": 0.027
     },
     {
      "kind": "forecast",
@@ -7965,7 +8031,7 @@
      "kind": "forecast",
      "id": "Y12",
      "label": "House impeaches Hegseth, or he leaves office",
-     "value": 0.712
+     "value": 0.71
     },
     {
      "kind": "forecast",
@@ -7985,7 +8051,7 @@
      "kind": "forecast",
      "id": "Y2",
      "label": "Formal US-Iran agreement ending the war",
-     "value": 0.49
+     "value": 0.491
     }
    ],
    "4": [
@@ -8090,7 +8156,7 @@
      "kind": "forecast",
      "id": "M1",
      "label": "Fed raises rates on Dec 9",
-     "value": 0.975
+     "value": 0.974
     },
     {
      "kind": "forecast",
@@ -8122,7 +8188,7 @@
      "kind": "forecast",
      "id": "M1",
      "label": "Fed raises rates on Dec 9",
-     "value": 0.975
+     "value": 0.974
     },
     {
      "kind": "forecast",
@@ -8214,7 +8280,7 @@
      "kind": "forecast",
      "id": "Y2",
      "label": "Formal US-Iran agreement ending the war",
-     "value": 0.49
+     "value": 0.491
     },
     {
      "kind": "forecast",
@@ -8270,7 +8336,7 @@
      "kind": "forecast",
      "id": "M10",
      "label": "Strait of Hormuz traffic returns to 'normal' by Dec 31: IMF PortWatch 7-day average of transit calls of 60 or more (Polymarket)",
-     "value": 0.026
+     "value": 0.027
     },
     {
      "kind": "forecast",
@@ -8359,7 +8425,7 @@
      "kind": "forecast",
      "id": "Y2",
      "label": "Formal US-Iran agreement ending the war",
-     "value": 0.49
+     "value": 0.491
     }
    ],
    "27": [
@@ -8372,7 +8438,7 @@
    ]
   },
   "resilience": {
-   "read_at": "2026-12-06T16:53:24Z (FRED fredgraph.csv, read in the browser)",
+   "read_at": "2026-12-06T23:16:41Z (FRED fredgraph.csv, read in the browser)",
    "series": {
     "OPHNFB": {
      "label": "Nonfarm business labour productivity",
@@ -8698,7 +8764,7 @@
      },
      {
       "id": "Y12",
-      "forecast": 0.712
+      "forecast": 0.71
      },
      {
       "id": "Y13",
@@ -9036,7 +9102,7 @@
    }
   ],
   "macro_now": {
-   "source": "FRED, read 2026-12-06T16:53:24Z in the browser",
+   "source": "FRED, read 2026-12-06T23:16:41Z in the browser",
    "rows": [
     {
      "id": "A191RL1Q225SBEA",
@@ -9568,7 +9634,7 @@
   }
  ],
  "audit": {
-  "at": "2026-12-06T21:58:23+00:00",
+  "at": "2026-12-07T00:10:35+00:00",
   "flaws": 1,
   "checks": [
    {
@@ -9744,28 +9810,20 @@
    },
    "open": [
     {
+     "id": "Y12",
+     "question": "House impeaches Hegseth, or he leaves office",
+     "model": 0.71,
+     "market": 0.49,
+     "gap": 0.22,
+     "by": "2027-11-17"
+    },
+    {
      "id": "Y9",
      "question": "Russia-Ukraine general ceasefire in effect",
      "model": 0.0808,
      "market": 0.2951,
      "gap": -0.2143,
      "by": "2027-11-17"
-    },
-    {
-     "id": "Y12",
-     "question": "House impeaches Hegseth, or he leaves office",
-     "model": 0.7116,
-     "market": 0.51,
-     "gap": 0.2016,
-     "by": "2027-11-17"
-    },
-    {
-     "id": "M8",
-     "question": "A US-Iran 'effective ceasefire' begins by Dec 31: 14 straight days with no US air or missile strike landing on Iranian territory, starting by Dec 31 (Polymarket)",
-     "model": 0.7193,
-     "market": 0.85,
-     "gap": -0.1307,
-     "by": "2026-12-31"
     }
    ],
    "note": "Scored on the first forecast and the market price recorded with it. Agreement with a market cannot show skill; these questions are where the lenses claim an edge, so this table is the test of that claim."
@@ -9924,9 +9982,9 @@
    {
     "id": "M1",
     "question": "Fed raises rates on Dec 9",
-    "model": 0.9746,
+    "model": 0.9743,
     "base": 0.97,
-    "market": 0.9805,
+    "market": 0.98,
     "market_blended": true,
     "by": "2026-12-09"
    },
@@ -9987,9 +10045,9 @@
    {
     "id": "S03",
     "question": "November core CPI rises 0.3% or more on the month",
-    "model": 0.485,
-    "base": 0.485,
-    "market": 0.4865,
+    "model": 0.475,
+    "base": 0.475,
+    "market": 0.487,
     "market_blended": false,
     "by": "2026-12-10"
    },
@@ -10007,7 +10065,7 @@
     "question": "November core CPI inflation is 3.0% or higher on the year",
     "model": 0.285,
     "base": 0.285,
-    "market": 0.2815,
+    "market": 0.274,
     "market_blended": false,
     "by": "2026-12-10"
    },
@@ -10050,9 +10108,9 @@
    {
     "id": "S10",
     "question": "ECB raises its rates at the December 2026 meeting",
-    "model": 0.9775,
-    "base": 0.9775,
-    "market": 0.9775,
+    "model": 0.976,
+    "base": 0.976,
+    "market": 0.976,
     "market_blended": false,
     "by": "2026-12-17"
    },
@@ -10068,18 +10126,18 @@
    {
     "id": "S12",
     "question": "Bank of Japan raises its policy rate at its December 2026 meeting",
-    "model": 0.9918,
-    "base": 0.99,
-    "market": 0.991,
+    "model": 0.991,
+    "base": 0.989,
+    "market": 0.989,
     "market_blended": false,
     "by": "2026-12-18"
    },
    {
     "id": "S13",
     "question": "Fed raises rates at the January 2027 meeting",
-    "model": 0.4992,
-    "base": 0.549,
-    "market": 0.549,
+    "model": 0.5002,
+    "base": 0.55,
+    "market": 0.55,
     "market_blended": false,
     "by": "2027-01-27"
    },
@@ -10185,16 +10243,16 @@
    {
     "id": "Y1",
     "question": "US ground invasion of Iran (holding territory) by Mar 31, 2027 (Jiang)",
-    "model": 0.0566,
+    "model": 0.0574,
     "base": 0.06,
-    "market": 0.045,
+    "market": 0.0515,
     "market_blended": true,
     "by": "2027-03-31"
    },
    {
     "id": "Y2",
     "question": "Formal US-Iran agreement ending the war",
-    "model": 0.4904,
+    "model": 0.4905,
     "base": 0.3,
     "market": null,
     "market_blended": false,
@@ -10203,7 +10261,7 @@
    {
     "id": "Y3",
     "question": "Hormuz transits back to 75%+ of the pre-war (2025) average under an Iranian, Omani or Gulf-backed fee or coordination regime",
-    "model": 0.5139,
+    "model": 0.5141,
     "base": 0.23,
     "market": null,
     "market_blended": false,
@@ -10212,7 +10270,7 @@
    {
     "id": "Y4",
     "question": "Brent below $90 on Nov 17, 2027 (about $93 on Nov 17, 2026)",
-    "model": 0.7361,
+    "model": 0.7364,
     "base": 0.9211244013745328,
     "market": null,
     "market_blended": false,
@@ -10221,7 +10279,7 @@
    {
     "id": "Y5",
     "question": "Fed's next move after December is a cut, made by Nov 17, 2027",
-    "model": 0.1285,
+    "model": 0.1286,
     "base": 0.12,
     "market": null,
     "market_blended": false,
@@ -10230,7 +10288,7 @@
    {
     "id": "Y6",
     "question": "Nasdaq-100 closes 30%+ below its high (Jiang 'AI bubble bursts')",
-    "model": 0.4108,
+    "model": 0.4107,
     "base": 0.1753,
     "market": null,
     "market_blended": false,
@@ -10239,7 +10297,7 @@
    {
     "id": "Y7",
     "question": "Nasdaq-100 closes 20%+ below its high",
-    "model": 0.6968,
+    "model": 0.6966,
     "base": 0.4972,
     "market": null,
     "market_blended": false,
@@ -10248,7 +10306,7 @@
    {
     "id": "Y8",
     "question": "US recession begins (NBER-dated or two negative GDP quarters)",
-    "model": 0.3682,
+    "model": 0.3679,
     "base": 0.158,
     "market": 0.365,
     "market_blended": true,
@@ -10268,7 +10326,7 @@
     "question": "PLA blockade, quarantine or invasion of Taiwan",
     "model": 0.0479,
     "base": 0.05,
-    "market": 0.0766,
+    "market": 0.0767,
     "market_blended": true,
     "by": "2027-11-17"
    },
@@ -10284,9 +10342,9 @@
    {
     "id": "Y12",
     "question": "House impeaches Hegseth, or he leaves office",
-    "model": 0.7116,
+    "model": 0.71,
     "base": 0.45,
-    "market": 0.51,
+    "market": 0.49,
     "market_blended": true,
     "by": "2027-11-17"
    },
@@ -10302,9 +10360,9 @@
    {
     "id": "Y14",
     "question": "OpenAI publicly files or lists",
-    "model": 0.6475,
+    "model": 0.6525,
     "base": 0.6,
-    "market": 0.6675,
+    "market": 0.6725,
     "market_blended": true,
     "by": "2027-11-17"
    },
@@ -10320,7 +10378,7 @@
    {
     "id": "Y16",
     "question": "US 10-year Treasury yield above 5.0% (5.12% on Nov 16)",
-    "model": 0.6305,
+    "model": 0.6304,
     "base": 0.45,
     "market": null,
     "market_blended": false,
@@ -10356,7 +10414,7 @@
    {
     "id": "Y20",
     "question": "Qatar, Oman or Saudi Arabia brokers a signed US-Iran interim agreement by Mar 31, 2027",
-    "model": 0.5062,
+    "model": 0.5065,
     "base": 0.35,
     "market": null,
     "market_blended": false,
@@ -10437,7 +10495,7 @@
    {
     "id": "R3",
     "question": "Gulf crude exports remain below 90% of pre-war levels (IEA December report on November flows)",
-    "model": 0.8495,
+    "model": 0.8492,
     "base": 0.6,
     "market": null,
     "market_blended": false,
@@ -10473,18 +10531,18 @@
    {
     "id": "M8",
     "question": "A US-Iran 'effective ceasefire' begins by Dec 31: 14 straight days with no US air or missile strike landing on Iranian territory, starting by Dec 31 (Polymarket)",
-    "model": 0.7193,
+    "model": 0.712,
     "base": 0.75,
-    "market": 0.85,
+    "market": 0.79,
     "market_blended": true,
     "by": "2026-12-31"
    },
    {
     "id": "M10",
     "question": "Strait of Hormuz traffic returns to 'normal' by Dec 31: IMF PortWatch 7-day average of transit calls of 60 or more (Polymarket)",
-    "model": 0.0263,
+    "model": 0.0266,
     "base": 0.04,
-    "market": 0.0135,
+    "market": 0.015,
     "market_blended": true,
     "by": "2026-12-31"
    },
@@ -10590,8 +10648,8 @@
    {
     "id": "K03",
     "question": "New or updated US joint cyber advisory reports Iran-linked disruption of US critical infrastructure by Mar 31, 2027",
-    "model": 0.4527,
-    "base": 0.4137,
+    "model": 0.4491,
+    "base": 0.4104,
     "market": null,
     "market_blended": false,
     "by": "2027-03-31"
@@ -10608,7 +10666,7 @@
    {
     "id": "M9",
     "question": "A two-week US-Iran pause begins by Dec 31 AND Hormuz traffic has not returned to normal by Dec 31 (Author A v3.0's 'first model test')",
-    "model": 0.6944,
+    "model": 0.6867,
     "base": null,
     "market": null,
     "market_blended": false,
@@ -11481,7 +11539,7 @@
     "series": "DGS10",
     "skills": {
      "increment": 0.1642,
-     "level_knn": 0.1402,
+     "level_knn": 0.1395,
      "quantile_gbm": null,
      "vol_scaled": 0.2814
     },
@@ -11537,7 +11595,7 @@
     "series": "DGS10",
     "skills": {
      "increment": 0.6557,
-     "level_knn": 0.6462,
+     "level_knn": 0.6453,
      "quantile_gbm": 0.752,
      "vol_scaled": 0.6183
     },
@@ -11579,7 +11637,7 @@
     "series": "DEXJPUS",
     "skills": {
      "increment": 0.4303,
-     "level_knn": 0.4413,
+     "level_knn": 0.441,
      "quantile_gbm": 0.5988,
      "vol_scaled": 0.4262
     },
@@ -11607,7 +11665,7 @@
     "series": "BAMLH0A0HYM2",
     "skills": {
      "increment": 0.392,
-     "level_knn": 0.2387,
+     "level_knn": 0.2323,
      "quantile_gbm": null,
      "vol_scaled": 0.4095
     },
@@ -12691,7 +12749,7 @@
    },
    "streams": {
     "revisions": 0,
-    "markets": 606,
+    "markets": 611,
     "forecasts": 85,
     "events": 8,
     "decisions": 9,
@@ -12699,7 +12757,7 @@
    },
    "verified": true
   },
-  "generated_at": "2026-12-06T16:57:42Z"
+  "generated_at": "2026-12-07T00:10:31Z"
  },
  "guide": {
   "title": "User guide",
@@ -12968,7 +13026,7 @@
       },
       {
        "id": "M1",
-       "forecast": 0.975
+       "forecast": 0.974
       },
       {
        "id": "Y5",
@@ -13237,7 +13295,7 @@
      "linked": [
       {
        "id": "M10",
-       "forecast": 0.026
+       "forecast": 0.027
       },
       {
        "id": "Y3",
@@ -13285,16 +13343,16 @@
   "disclaimer": "Forecasts are probabilities, not certainties. The playbook is the documents' judgment. Nothing here is investment, legal or personal financial advice."
  },
  "markets": {
-  "read_at": "2026-12-06T16:53:47Z",
-  "source": "Polymarket Gamma API read 2026-12-06T16:53:47Z (feeds/polymarket.js in the browser or feeds/fetch_all.py in the scheduled job); Kalshi entries keep their own read times",
+  "read_at": "2026-12-06T23:17:02Z",
+  "source": "Polymarket Gamma API read 2026-12-06T23:17:02Z (feeds/polymarket.js in the browser or feeds/fetch_all.py in the scheduled job); Kalshi entries keep their own read times",
   "gate": "A contract counts as a usable price only with a spread of at most 5 points and, when its order book was read, at least $5,000 resting at both the best bid and the best ask (else total liquidity of at least $5,000). Thin contracts get weight 0.1.",
   "weights": "Pooled with the model in log-odds: exact and liquid 0.5, exact but thin quotes 0.35, same test 0.35, proxy 0.2, option-implied 0.2, failing the gate 0.1.",
   "summary": {
    "contracts": 42,
-   "usable": 1,
-   "thin": 36,
+   "usable": 2,
+   "thin": 35,
    "linked_questions": 12,
-   "mean_abs_gap_points": 6.6,
+   "mean_abs_gap_points": 6.2,
    "checks_passed": 11,
    "checks": 12
   },
@@ -13309,11 +13367,11 @@
     "bid": null,
     "ask": 0.001,
     "spread": null,
-    "liquidity": 1569700,
+    "liquidity": 1579441,
     "top_of_book_bid_usd": null,
     "top_of_book_ask_usd": null,
     "quality": "no quote",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13322,15 +13380,15 @@
     "deadline": "2026-11-30",
     "linked_question": null,
     "status": "ok",
-    "price": 0.718,
-    "bid": 0.701,
-    "ask": 0.735,
-    "spread": 0.034,
-    "liquidity": 10275,
-    "top_of_book_bid_usd": 14.02,
-    "top_of_book_ask_usd": 357.71,
+    "price": 0.686,
+    "bid": 0.65,
+    "ask": 0.722,
+    "spread": 0.072,
+    "liquidity": 11830,
+    "top_of_book_bid_usd": 19.07,
+    "top_of_book_ask_usd": 28.87,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13339,15 +13397,15 @@
     "deadline": "2026-12-31",
     "linked_question": "M8",
     "status": "ok",
-    "price": 0.85,
-    "bid": 0.848,
-    "ask": 0.852,
-    "spread": 0.004,
-    "liquidity": 53743,
-    "top_of_book_bid_usd": 16.96,
-    "top_of_book_ask_usd": 7.28,
+    "price": 0.79,
+    "bid": 0.789,
+    "ask": 0.791,
+    "spread": 0.002,
+    "liquidity": 35887,
+    "top_of_book_bid_usd": 3.93,
+    "top_of_book_ask_usd": 18.87,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13356,15 +13414,15 @@
     "deadline": "2026-12-31",
     "linked_question": "M10",
     "status": "ok",
-    "price": 0.0135,
-    "bid": 0.013,
-    "ask": 0.014,
-    "spread": 0.001,
-    "liquidity": 219476,
-    "top_of_book_bid_usd": 11.43,
-    "top_of_book_ask_usd": 0.62,
+    "price": 0.015,
+    "bid": 0.014,
+    "ask": 0.016,
+    "spread": 0.002,
+    "liquidity": 218326,
+    "top_of_book_bid_usd": 0.28,
+    "top_of_book_ask_usd": 144.33,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13373,15 +13431,15 @@
     "deadline": "2026-12-31",
     "linked_question": "Y1",
     "status": "ok",
-    "price": 0.045,
-    "bid": 0.042,
-    "ask": 0.048,
-    "spread": 0.006,
-    "liquidity": 179792,
-    "top_of_book_bid_usd": 28.22,
-    "top_of_book_ask_usd": 1.92,
+    "price": 0.0515,
+    "bid": 0.05,
+    "ask": 0.053,
+    "spread": 0.003,
+    "liquidity": 208696,
+    "top_of_book_bid_usd": 1.0,
+    "top_of_book_ask_usd": 89.17,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13390,15 +13448,15 @@
     "deadline": "2026-12-31",
     "linked_question": null,
     "status": "ok",
-    "price": 0.0175,
-    "bid": 0.017,
-    "ask": 0.018,
+    "price": 0.0165,
+    "bid": 0.016,
+    "ask": 0.017,
     "spread": 0.001,
-    "liquidity": 348716,
-    "top_of_book_bid_usd": 20.83,
-    "top_of_book_ask_usd": 45.67,
+    "liquidity": 363056,
+    "top_of_book_bid_usd": 128.41,
+    "top_of_book_ask_usd": 316.61,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13411,11 +13469,11 @@
     "bid": 0.013,
     "ask": 0.02,
     "spread": 0.007,
-    "liquidity": 130061,
+    "liquidity": 134837,
     "top_of_book_bid_usd": 1.96,
     "top_of_book_ask_usd": 1240.91,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13424,15 +13482,15 @@
     "deadline": "2026-12-31",
     "linked_question": null,
     "status": "ok",
-    "price": 0.0145,
+    "price": 0.015,
     "bid": 0.014,
-    "ask": 0.015,
-    "spread": 0.001,
-    "liquidity": 96110,
-    "top_of_book_bid_usd": 83.42,
-    "top_of_book_ask_usd": 13.25,
+    "ask": 0.016,
+    "spread": 0.002,
+    "liquidity": 97696,
+    "top_of_book_bid_usd": 40.02,
+    "top_of_book_ask_usd": 5.9,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13441,15 +13499,15 @@
     "deadline": "2027-03-31",
     "linked_question": null,
     "status": "ok",
-    "price": 0.12,
+    "price": 0.115,
     "bid": 0.11,
-    "ask": 0.13,
-    "spread": 0.02,
-    "liquidity": 103896,
-    "top_of_book_bid_usd": 348.48,
-    "top_of_book_ask_usd": 895.71,
+    "ask": 0.12,
+    "spread": 0.01,
+    "liquidity": 120950,
+    "top_of_book_bid_usd": 421.71,
+    "top_of_book_ask_usd": 85.83,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13458,15 +13516,15 @@
     "deadline": "2026-12-09",
     "linked_question": "M1",
     "status": "ok",
-    "price": 0.969,
-    "bid": 0.968,
+    "price": 0.9695,
+    "bid": 0.969,
     "ask": 0.97,
-    "spread": 0.002,
-    "liquidity": 1074760,
-    "top_of_book_bid_usd": 49208.28,
-    "top_of_book_ask_usd": 77.6,
+    "spread": 0.001,
+    "liquidity": 1312615,
+    "top_of_book_bid_usd": 10511.67,
+    "top_of_book_ask_usd": 4218.21,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13475,15 +13533,15 @@
     "deadline": "2026-12-09",
     "linked_question": "M1",
     "status": "ok",
-    "price": 0.0115,
-    "bid": 0.011,
-    "ask": 0.012,
+    "price": 0.0105,
+    "bid": 0.01,
+    "ask": 0.011,
     "spread": 0.001,
-    "liquidity": 1468024,
-    "top_of_book_bid_usd": 389.27,
-    "top_of_book_ask_usd": 2395.74,
+    "liquidity": 1375689,
+    "top_of_book_bid_usd": 296.58,
+    "top_of_book_ask_usd": 33.22,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13492,15 +13550,15 @@
     "deadline": "2026-12-09",
     "linked_question": null,
     "status": "ok",
-    "price": 0.017,
+    "price": 0.0165,
     "bid": 0.016,
-    "ask": 0.018,
-    "spread": 0.002,
-    "liquidity": 1214170,
-    "top_of_book_bid_usd": 730.84,
-    "top_of_book_ask_usd": 1198.91,
+    "ask": 0.017,
+    "spread": 0.001,
+    "liquidity": 926577,
+    "top_of_book_bid_usd": 45.79,
+    "top_of_book_ask_usd": 80.44,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13509,15 +13567,15 @@
     "deadline": "2026-12-31",
     "linked_question": null,
     "status": "ok",
-    "price": 0.0245,
+    "price": 0.025,
     "bid": 0.024,
-    "ask": 0.025,
-    "spread": 0.001,
-    "liquidity": 62244,
-    "top_of_book_bid_usd": 40.37,
-    "top_of_book_ask_usd": 22.37,
+    "ask": 0.026,
+    "spread": 0.002,
+    "liquidity": 63962,
+    "top_of_book_bid_usd": 0.12,
+    "top_of_book_ask_usd": 13.0,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13530,11 +13588,11 @@
     "bid": 0.36,
     "ask": 0.37,
     "spread": 0.01,
-    "liquidity": 23246,
-    "top_of_book_bid_usd": 11.43,
-    "top_of_book_ask_usd": 426.56,
+    "liquidity": 22075,
+    "top_of_book_bid_usd": 12.96,
+    "top_of_book_ask_usd": 423.03,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13543,15 +13601,15 @@
     "deadline": "2026-12-31",
     "linked_question": null,
     "status": "ok",
-    "price": 0.009,
-    "bid": 0.008,
+    "price": 0.0095,
+    "bid": 0.009,
     "ask": 0.01,
-    "spread": 0.002,
-    "liquidity": 183488,
-    "top_of_book_bid_usd": 425.65,
-    "top_of_book_ask_usd": 1.37,
+    "spread": 0.001,
+    "liquidity": 193962,
+    "top_of_book_bid_usd": 4.29,
+    "top_of_book_ask_usd": 2.2,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13560,15 +13618,15 @@
     "deadline": "2027-06-30",
     "linked_question": "Y10",
     "status": "ok",
-    "price": 0.0495,
-    "bid": 0.047,
-    "ask": 0.052,
-    "spread": 0.005,
-    "liquidity": 72567,
+    "price": 0.05,
+    "bid": 0.049,
+    "ask": 0.051,
+    "spread": 0.002,
+    "liquidity": 74135,
     "top_of_book_bid_usd": 4.9,
-    "top_of_book_ask_usd": 10.97,
+    "top_of_book_ask_usd": 10.2,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13581,11 +13639,11 @@
     "bid": 0.08,
     "ask": 0.09,
     "spread": 0.01,
-    "liquidity": 215278,
-    "top_of_book_bid_usd": 1401.18,
-    "top_of_book_ask_usd": 1637.94,
+    "liquidity": 223391,
+    "top_of_book_bid_usd": 1244.78,
+    "top_of_book_ask_usd": 1866.45,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13598,11 +13656,11 @@
     "bid": 0.029,
     "ask": 0.03,
     "spread": 0.001,
-    "liquidity": 122189,
-    "top_of_book_bid_usd": 0.7,
-    "top_of_book_ask_usd": 90.0,
+    "liquidity": 130260,
+    "top_of_book_bid_usd": 0.71,
+    "top_of_book_ask_usd": 74.01,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13615,11 +13673,11 @@
     "bid": 0.11,
     "ask": 0.12,
     "spread": 0.01,
-    "liquidity": 88407,
-    "top_of_book_bid_usd": 93.83,
-    "top_of_book_ask_usd": 842.65,
+    "liquidity": 82264,
+    "top_of_book_bid_usd": 95.83,
+    "top_of_book_ask_usd": 1353.49,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13632,11 +13690,11 @@
     "bid": 0.32,
     "ask": 0.33,
     "spread": 0.01,
-    "liquidity": 100073,
-    "top_of_book_bid_usd": 2949.54,
-    "top_of_book_ask_usd": 2710.93,
+    "liquidity": 100077,
+    "top_of_book_bid_usd": 2860.15,
+    "top_of_book_ask_usd": 2635.24,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13645,15 +13703,15 @@
     "deadline": "2027-12-31",
     "linked_question": "Y14",
     "status": "ok",
-    "price": 0.3325,
+    "price": 0.3275,
     "bid": 0.326,
-    "ask": 0.339,
-    "spread": 0.013,
-    "liquidity": 10476,
-    "top_of_book_bid_usd": 110.26,
-    "top_of_book_ask_usd": 33.93,
+    "ask": 0.329,
+    "spread": 0.003,
+    "liquidity": 12418,
+    "top_of_book_bid_usd": 102.11,
+    "top_of_book_ask_usd": 19.74,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13670,7 +13728,7 @@
     "top_of_book_bid_usd": null,
     "top_of_book_ask_usd": null,
     "quality": "n/a",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13679,15 +13737,15 @@
     "deadline": "2026-12-31",
     "linked_question": null,
     "status": "ok",
-    "price": 0.0105,
+    "price": 0.011,
     "bid": 0.004,
-    "ask": 0.017,
-    "spread": 0.013,
-    "liquidity": 55628,
+    "ask": 0.018,
+    "spread": 0.014,
+    "liquidity": 56602,
     "top_of_book_bid_usd": 0.29,
-    "top_of_book_ask_usd": 0.17,
+    "top_of_book_ask_usd": 0.09,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13696,15 +13754,15 @@
     "deadline": "2027-03-31",
     "linked_question": null,
     "status": "ok",
-    "price": 0.095,
+    "price": 0.09,
     "bid": 0.08,
-    "ask": 0.11,
-    "spread": 0.03,
-    "liquidity": 52399,
-    "top_of_book_bid_usd": 6.23,
-    "top_of_book_ask_usd": 434.53,
+    "ask": 0.1,
+    "spread": 0.02,
+    "liquidity": 58888,
+    "top_of_book_bid_usd": 16.69,
+    "top_of_book_ask_usd": 34.86,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13717,11 +13775,11 @@
     "bid": 0.13,
     "ask": 0.19,
     "spread": 0.06,
-    "liquidity": 29331,
-    "top_of_book_bid_usd": 29.03,
+    "liquidity": 29748,
+    "top_of_book_bid_usd": 16.42,
     "top_of_book_ask_usd": 7.6,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13734,11 +13792,11 @@
     "bid": 0.2,
     "ask": 0.22,
     "spread": 0.02,
-    "liquidity": 38513,
-    "top_of_book_bid_usd": 1288.4,
-    "top_of_book_ask_usd": 87.78,
+    "liquidity": 38885,
+    "top_of_book_bid_usd": 1319.55,
+    "top_of_book_ask_usd": 47.81,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13747,15 +13805,15 @@
     "deadline": "2027-12-31",
     "linked_question": null,
     "status": "ok",
-    "price": 0.295,
+    "price": 0.29,
     "bid": 0.28,
-    "ask": 0.31,
-    "spread": 0.03,
-    "liquidity": 37802,
-    "top_of_book_bid_usd": 272.74,
-    "top_of_book_ask_usd": 13.42,
+    "ask": 0.3,
+    "spread": 0.02,
+    "liquidity": 38759,
+    "top_of_book_bid_usd": 381.31,
+    "top_of_book_ask_usd": 30.0,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13772,7 +13830,7 @@
     "top_of_book_bid_usd": null,
     "top_of_book_ask_usd": null,
     "quality": "n/a",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13781,15 +13839,15 @@
     "deadline": "2026-12-31",
     "linked_question": null,
     "status": "ok",
-    "price": 0.037,
-    "bid": 0.035,
-    "ask": 0.039,
-    "spread": 0.004,
-    "liquidity": 102947,
-    "top_of_book_bid_usd": 1.96,
-    "top_of_book_ask_usd": 81.19,
+    "price": 0.0375,
+    "bid": 0.037,
+    "ask": 0.038,
+    "spread": 0.001,
+    "liquidity": 109769,
+    "top_of_book_bid_usd": 11.12,
+    "top_of_book_ask_usd": 1.37,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13802,11 +13860,11 @@
     "bid": 0.2,
     "ask": 0.21,
     "spread": 0.01,
-    "liquidity": 98642,
-    "top_of_book_bid_usd": 2511.04,
-    "top_of_book_ask_usd": 1822.66,
+    "liquidity": 85847,
+    "top_of_book_bid_usd": 2569.78,
+    "top_of_book_ask_usd": 1834.3,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13815,15 +13873,15 @@
     "deadline": "2026-12-31",
     "linked_question": null,
     "status": "ok",
-    "price": 0.035,
-    "bid": 0.032,
-    "ask": 0.038,
-    "spread": 0.006,
-    "liquidity": 39535,
-    "top_of_book_bid_usd": 0.64,
-    "top_of_book_ask_usd": 1.37,
+    "price": 0.038,
+    "bid": 0.037,
+    "ask": 0.039,
+    "spread": 0.002,
+    "liquidity": 34213,
+    "top_of_book_bid_usd": 7.4,
+    "top_of_book_ask_usd": 2.47,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13832,15 +13890,15 @@
     "deadline": "2026-12-31",
     "linked_question": "Y12",
     "status": "ok",
-    "price": 0.125,
-    "bid": 0.12,
-    "ask": 0.13,
+    "price": 0.115,
+    "bid": 0.11,
+    "ask": 0.12,
     "spread": 0.01,
-    "liquidity": 59614,
-    "top_of_book_bid_usd": 161.9,
-    "top_of_book_ask_usd": 22.23,
+    "liquidity": 65768,
+    "top_of_book_bid_usd": 107.53,
+    "top_of_book_ask_usd": 3.31,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13849,15 +13907,15 @@
     "deadline": "2026-12-31",
     "linked_question": "Y12",
     "status": "ok",
-    "price": 0.0135,
-    "bid": 0.008,
+    "price": 0.014,
+    "bid": 0.009,
     "ask": 0.019,
-    "spread": 0.011,
-    "liquidity": 40266,
-    "top_of_book_bid_usd": 0.41,
+    "spread": 0.01,
+    "liquidity": 39901,
+    "top_of_book_bid_usd": 0.44,
     "top_of_book_ask_usd": 2.94,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13866,15 +13924,15 @@
     "deadline": "2027-03-31",
     "linked_question": "Y12",
     "status": "ok",
-    "price": 0.375,
+    "price": 0.37,
     "bid": 0.36,
-    "ask": 0.39,
-    "spread": 0.03,
-    "liquidity": 21834,
-    "top_of_book_bid_usd": 27.72,
-    "top_of_book_ask_usd": 145.61,
+    "ask": 0.38,
+    "spread": 0.02,
+    "liquidity": 23676,
+    "top_of_book_bid_usd": 11.21,
+    "top_of_book_ask_usd": 15.2,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13883,15 +13941,15 @@
     "deadline": "2027-06-30",
     "linked_question": "Y12",
     "status": "ok",
-    "price": 0.51,
+    "price": 0.49,
     "bid": 0.48,
-    "ask": 0.54,
-    "spread": 0.06,
-    "liquidity": 21236,
-    "top_of_book_bid_usd": 43.34,
-    "top_of_book_ask_usd": 223.18,
+    "ask": 0.5,
+    "spread": 0.02,
+    "liquidity": 21488,
+    "top_of_book_bid_usd": 261.39,
+    "top_of_book_ask_usd": 266.3,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:02Z",
     "venue": "Polymarket"
    },
    {
@@ -13905,10 +13963,10 @@
     "ask": 0.012,
     "spread": 0.001,
     "liquidity": 1302837,
-    "top_of_book_bid_usd": 132.0,
-    "top_of_book_ask_usd": 10.2,
+    "top_of_book_bid_usd": 110.0,
+    "top_of_book_ask_usd": 33.01,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:03Z",
     "venue": "Kalshi"
    },
    {
@@ -13921,11 +13979,11 @@
     "bid": 0.96,
     "ask": 0.97,
     "spread": 0.01,
-    "liquidity": 6073118,
-    "top_of_book_bid_usd": 371955.62,
-    "top_of_book_ask_usd": 432371.31,
+    "liquidity": 6112243,
+    "top_of_book_bid_usd": 409832.5,
+    "top_of_book_ask_usd": 411710.63,
     "quality": "ok",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:03Z",
     "venue": "Kalshi"
    },
    {
@@ -13942,7 +14000,7 @@
     "top_of_book_bid_usd": null,
     "top_of_book_ask_usd": null,
     "quality": "n/a",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:03Z",
     "venue": "Kalshi"
    },
    {
@@ -13959,7 +14017,7 @@
     "top_of_book_bid_usd": null,
     "top_of_book_ask_usd": null,
     "quality": "n/a",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:03Z",
     "venue": "Kalshi"
    },
    {
@@ -13968,15 +14026,15 @@
     "deadline": "2026-12-10",
     "linked_question": "S03",
     "status": "ok",
-    "price": 0.485,
-    "bid": 0.48,
-    "ask": 0.49,
+    "price": 0.475,
+    "bid": 0.47,
+    "ask": 0.48,
     "spread": 0.01,
-    "liquidity": 70348,
-    "top_of_book_bid_usd": 115.2,
-    "top_of_book_ask_usd": 4109.89,
-    "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "liquidity": 71647,
+    "top_of_book_bid_usd": 6286.82,
+    "top_of_book_ask_usd": 5712.67,
+    "quality": "ok",
+    "read_at": "2026-12-06T23:17:03Z",
     "venue": "Kalshi"
    },
    {
@@ -13991,9 +14049,9 @@
     "spread": 0.01,
     "liquidity": 91269,
     "top_of_book_bid_usd": 56.95,
-    "top_of_book_ask_usd": 452.41,
+    "top_of_book_ask_usd": 441.12,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:03Z",
     "venue": "Kalshi"
    },
    {
@@ -14006,11 +14064,11 @@
     "bid": 0.28,
     "ask": 0.29,
     "spread": 0.01,
-    "liquidity": 50776,
-    "top_of_book_bid_usd": 7.1,
-    "top_of_book_ask_usd": 229.1,
+    "liquidity": 51556,
+    "top_of_book_bid_usd": 76.54,
+    "top_of_book_ask_usd": 94.83,
     "quality": "thin",
-    "read_at": "2026-12-06T16:53:47Z",
+    "read_at": "2026-12-06T23:17:03Z",
     "venue": "Kalshi"
    }
   ],
@@ -14018,8 +14076,8 @@
    {
     "id": "M1",
     "question": "Fed raises rates on Dec 9",
-    "forecast": 0.9746,
-    "market": 0.9805,
+    "forecast": 0.9743,
+    "market": 0.98,
     "gap_points": -0.6,
     "match": "exact",
     "relation": "same",
@@ -14029,7 +14087,7 @@
     "edge": null,
     "option_implied": null,
     "option_real_world": null,
-    "source": "Polymarket fed-decision-in-december-20260729232808632 (2026-12-06T16:53:47Z). Any hike = 25 bp + 50 bp+ contracts. CME FedWatch on Nov 16: 95% for 25 bp and 5% for 50 bp."
+    "source": "Polymarket fed-decision-in-december-20260729232808632 (2026-12-06T23:17:02Z). Any hike = 25 bp + 50 bp+ contracts. CME FedWatch on Nov 16: 95% for 25 bp and 5% for 50 bp."
    },
    {
     "id": "M5",
@@ -14050,9 +14108,9 @@
    {
     "id": "Y1",
     "question": "US ground invasion of Iran (holding territory) by Mar 31, 2027 (Jiang)",
-    "forecast": 0.0566,
-    "market": 0.045,
-    "gap_points": 1.2,
+    "forecast": 0.0574,
+    "market": 0.0515,
+    "gap_points": 0.6,
     "match": "proxy",
     "relation": "overlap",
     "type": "pm",
@@ -14061,12 +14119,12 @@
     "edge": null,
     "option_implied": null,
     "option_real_world": null,
-    "source": "Polymarket will-the-us-invade-iran-before-2027 (2026-12-06T16:53:47Z). Proxy: ends Dec 31, 2026 (question runs to Mar 31, 2027) and does not require holding territory."
+    "source": "Polymarket will-the-us-invade-iran-before-2027 (2026-12-06T23:17:02Z). Proxy: ends Dec 31, 2026 (question runs to Mar 31, 2027) and does not require holding territory."
    },
    {
     "id": "Y6",
     "question": "Nasdaq-100 closes 30%+ below its high (Jiang 'AI bubble bursts')",
-    "forecast": 0.4108,
+    "forecast": 0.4107,
     "market": null,
     "gap_points": null,
     "match": null,
@@ -14082,7 +14140,7 @@
    {
     "id": "Y7",
     "question": "Nasdaq-100 closes 20%+ below its high",
-    "forecast": 0.6968,
+    "forecast": 0.6966,
     "market": null,
     "gap_points": null,
     "match": null,
@@ -14098,7 +14156,7 @@
    {
     "id": "Y8",
     "question": "US recession begins (NBER-dated or two negative GDP quarters)",
-    "forecast": 0.3682,
+    "forecast": 0.3679,
     "market": 0.365,
     "gap_points": 0.3,
     "match": "same_test",
@@ -14109,7 +14167,7 @@
     "edge": "The market uses the same test. The model is higher because of the oil shock and a Fed hiking into 5% long yields. Would move toward the market: Fed cutting by mid-2027, or Brent falling below $80.",
     "option_implied": null,
     "option_real_world": null,
-    "source": "Polymarket us-recession-by-end-of-2027-20260807185409760 (2026-12-06T16:53:47Z). Same test (two negative GDP quarters or an NBER call); the contract runs six weeks longer and counts Q4 2027 data."
+    "source": "Polymarket us-recession-by-end-of-2027-20260807185409760 (2026-12-06T23:17:02Z). Same test (two negative GDP quarters or an NBER call); the contract runs six weeks longer and counts Q4 2027 data."
    },
    {
     "id": "Y9",
@@ -14125,13 +14183,13 @@
     "edge": "Two reasons. (1) Definition: the question needs a ceasefire in effect on Nov 17, 2027; the market counts any general ceasefire that starts by Dec 31, 2027 and holds 10 days, including holiday truces if general. (2) The Nov 10-11 talks ended without a ceasefire and on Nov 12 Putin held to his demands, offering only a brief ceasefire. Would move toward the market: a signed general ceasefire text, or Russia accepting a truce before a settlement.",
     "option_implied": null,
     "option_real_world": null,
-    "source": "Polymarket russia-x-ukraine-ceasefire-by (2026-12-06T16:53:47Z). Proxy: a general, mutually agreed ceasefire that starts by the date and holds 10 days (holiday truces count if general). The question asks for one in effect on Nov 17, 2027, which is narrower. Interpolated between the Mar 31 and Dec 31, 2027 contracts."
+    "source": "Polymarket russia-x-ukraine-ceasefire-by (2026-12-06T23:17:02Z). Proxy: a general, mutually agreed ceasefire that starts by the date and holds 10 days (holiday truces count if general). The question asks for one in effect on Nov 17, 2027, which is narrower. Interpolated between the Mar 31 and Dec 31, 2027 contracts."
    },
    {
     "id": "Y10",
     "question": "PLA blockade, quarantine or invasion of Taiwan",
     "forecast": 0.0479,
-    "market": 0.0766,
+    "market": 0.0767,
     "gap_points": -2.9,
     "match": "proxy",
     "relation": "broader",
@@ -14141,14 +14199,14 @@
     "edge": "Favourite-longshot bias, with a caveat: a Sep 2026 study of 588 million Polymarket trades found purchases below 10 cents lost 19.3 cents per dollar, but the result reverses (+4.1 cents) when related contracts are grouped by parent event (Cardozo and Rivero-Wildemauwe). Would move toward the market: PLA exercises that rehearse a quarantine, or a breakdown of the US-China summit track.",
     "option_implied": null,
     "option_real_world": null,
-    "source": "Polymarket taiwan-invasion-term (2026-12-06T16:53:47Z). Proxy: invasion only (the question also counts a blockade or quarantine). Read at Nov 17, 2027 by constant-hazard interpolation between the Jun 30 and Dec 31, 2027 contracts."
+    "source": "Polymarket taiwan-invasion-term (2026-12-06T23:17:02Z). Proxy: invasion only (the question also counts a blockade or quarantine). Read at Nov 17, 2027 by constant-hazard interpolation between the Jun 30 and Dec 31, 2027 contracts."
    },
    {
     "id": "Y12",
     "question": "House impeaches Hegseth, or he leaves office",
-    "forecast": 0.7116,
-    "market": 0.51,
-    "gap_points": 20.2,
+    "forecast": 0.71,
+    "market": 0.49,
+    "gap_points": 22.0,
     "match": "proxy",
     "relation": "broader",
     "type": null,
@@ -14157,13 +14215,13 @@
     "edge": null,
     "option_implied": null,
     "option_real_world": null,
-    "source": "Polymarket pete-hegseth-impeached-by-june-30 (2026-12-06T16:53:47Z). Proxy: impeachment by Jun 30, 2027. The question also counts leaving office and runs to Nov 17, 2027, so it is broader. Thin contract (about $1.9k liquidity): low weight and no floor."
+    "source": "Polymarket pete-hegseth-impeached-by-june-30 (2026-12-06T23:17:02Z). Proxy: impeachment by Jun 30, 2027. The question also counts leaving office and runs to Nov 17, 2027, so it is broader. Thin contract (about $1.9k liquidity): low weight and no floor."
    },
    {
     "id": "Y14",
     "question": "OpenAI publicly files or lists",
-    "forecast": 0.6475,
-    "market": 0.6675,
+    "forecast": 0.6525,
+    "market": 0.6725,
     "gap_points": -2.0,
     "match": "proxy",
     "relation": "broader",
@@ -14173,14 +14231,14 @@
     "edge": null,
     "option_implied": null,
     "option_real_world": null,
-    "source": "Polymarket openai-ipo-closing-market-cap-554 (2026-12-06T16:53:47Z). Proxy: listing by Dec 31, 2027 (question counts a public filing by Nov 17, 2027)."
+    "source": "Polymarket openai-ipo-closing-market-cap-554 (2026-12-06T23:17:02Z). Proxy: listing by Dec 31, 2027 (question counts a public filing by Nov 17, 2027)."
    },
    {
     "id": "M8",
     "question": "A US-Iran 'effective ceasefire' begins by Dec 31: 14 straight days with no US air or missile strike landing on Iranian territory, starting by Dec 31 (Polymarket)",
-    "forecast": 0.7193,
-    "market": 0.85,
-    "gap_points": -13.1,
+    "forecast": 0.712,
+    "market": 0.79,
+    "gap_points": -7.8,
     "match": "exact",
     "relation": "same",
     "type": "pm",
@@ -14189,14 +14247,14 @@
     "edge": "The model sits below the market because of its Game lens (-0.4) and the escalation link: the IRGC keeps hitting US assets, each attack invites another 'self-defense' strike that lands on Iranian territory and resets the clock, and the contract needs 14 full quiet days starting by Dec 31. News check, CBS News live updates (Nov 19-20, 2026): Bahrain and Kuwait intercepted weapons launched by Iran after the US 'defensive strikes' on Qeshm, and no truce or new talks were announced; Trump said on Nov 19 he is 'not rushing to make any decisions on Iran'. Would move toward the market: two weeks with no US strike landing on Iranian territory, or a declared US-Iran truce.",
     "option_implied": null,
     "option_real_world": null,
-    "source": "Polymarket us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108 (2026-12-06T16:53:47Z). Same contract as the question."
+    "source": "Polymarket us-x-iran-effective-ceasefire-begins-by-2-week-pause-20261108 (2026-12-06T23:17:02Z). Same contract as the question."
    },
    {
     "id": "M10",
     "question": "Strait of Hormuz traffic returns to 'normal' by Dec 31: IMF PortWatch 7-day average of transit calls of 60 or more (Polymarket)",
-    "forecast": 0.0263,
-    "market": 0.0135,
-    "gap_points": 1.3,
+    "forecast": 0.0266,
+    "market": 0.015,
+    "gap_points": 1.2,
     "match": "exact",
     "relation": "same",
     "type": "pm",
@@ -14205,13 +14263,13 @@
     "edge": null,
     "option_implied": null,
     "option_real_world": null,
-    "source": "Polymarket strait-of-hormuz-traffic-returns-to-normal-by-december-31 (2026-12-06T16:53:47Z). Same contract as the question."
+    "source": "Polymarket strait-of-hormuz-traffic-returns-to-normal-by-december-31 (2026-12-06T23:17:02Z). Same contract as the question."
    }
   ],
   "checks": [
    {
     "check": "Iran pause: Nov 22 <= Nov 30 <= Dec 31",
-    "values": "awaiting settlement <= awaiting settlement <= 0.850",
+    "values": "awaiting settlement <= awaiting settlement <= 0.790",
     "passed": "n/a"
    },
    {
@@ -14231,12 +14289,12 @@
    },
    {
     "check": "Crude record: Dec 2026 <= Mar 2027",
-    "values": "0.015 <= 0.120",
+    "values": "0.015 <= 0.115",
     "passed": "yes"
    },
    {
     "check": "Bitcoin $100k: each later date >= earlier",
-    "values": "0.011 <= 0.095 <= 0.160 <= 0.210 <= 0.295",
+    "values": "0.011 <= 0.090 <= 0.160 <= 0.210 <= 0.290",
     "passed": "yes"
    },
    {
@@ -14246,7 +14304,7 @@
    },
    {
     "check": "Iran: regime falls <= leadership changes (both by Dec 31)",
-    "values": "0.018 <= 0.037",
+    "values": "0.017 <= 0.037",
     "passed": "yes"
    },
    {
@@ -14256,17 +14314,17 @@
    },
    {
     "check": "Hegseth impeached: Dec 2026 <= Mar 2027 <= Jun 2027",
-    "values": "0.013 <= 0.375 <= 0.510",
+    "values": "0.014 <= 0.370 <= 0.490",
     "passed": "yes"
    },
    {
     "check": "Fed 25 bp hike: Polymarket and Kalshi within 3 points",
-    "values": "Polymarket 0.969 vs Kalshi 0.965 (gap 0.004)",
+    "values": "Polymarket 0.970 vs Kalshi 0.965 (gap 0.005)",
     "passed": "yes"
    },
    {
     "check": "Hormuz normal by year-end: Polymarket and Kalshi within 3 points",
-    "values": "Polymarket 0.0135 vs Kalshi 0.0115 (gap 0.0020; Kalshi says 'above 60', Polymarket 'equal to or above 60')",
+    "values": "Polymarket 0.0150 vs Kalshi 0.0115 (gap 0.0035; Kalshi says 'above 60', Polymarket 'equal to or above 60')",
     "passed": "yes"
    }
   ],
@@ -17242,7 +17300,7 @@
   }
  ],
  "inputs_read_at": {
-  "fred": "2026-12-06T16:53:24Z",
-  "markets": "2026-12-06T16:53:47Z"
+  "fred": "2026-12-06T23:16:41Z",
+  "markets": "2026-12-06T23:17:02Z"
  }
 }
