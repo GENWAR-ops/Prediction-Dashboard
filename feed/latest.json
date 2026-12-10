@@ -1,6 +1,6 @@
 {
  "schema": "five-lens-feed/1",
- "generated_at": "2026-12-10T13:40:23+00:00",
+ "generated_at": "2026-12-10T13:55:57+00:00",
  "model_version": "v4.3",
  "run_date": "2026-12-10",
  "dashboard_url": "https://genwar-ops.github.io/Prediction-Dashboard/",
@@ -10513,7 +10513,7 @@
   }
  ],
  "audit": {
-  "at": "2026-12-10T13:39:47+00:00",
+  "at": "2026-12-10T13:55:14+00:00",
   "flaws": 1,
   "checks": [
    {
@@ -12458,6 +12458,11 @@
    {
     "area": "Review checks on resolved and market-anchored questions",
     "severity": "low",
+    "status": "fixed Dec 10 (review); no method unit changed"
+   },
+   {
+    "area": "Settled Kalshi contract on its deadline day stopped the data job",
+    "severity": "medium",
     "status": "fixed Dec 10 (review); no method unit changed"
    }
   ],
