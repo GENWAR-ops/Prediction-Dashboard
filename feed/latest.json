@@ -1,6 +1,6 @@
 {
  "schema": "five-lens-feed/1",
- "generated_at": "2026-12-10T12:10:49+00:00",
+ "generated_at": "2026-12-10T12:12:52+00:00",
  "model_version": "v4.3",
  "run_date": "2026-12-10",
  "dashboard_url": "https://genwar-ops.github.io/Prediction-Dashboard/",
@@ -9,33 +9,7 @@
   "questions": 91,
   "resolved": 13,
   "open": 78,
-  "moved_1pt_or_more": [
-   "M1",
-   "M2",
-   "M3",
-   "M6",
-   "S03",
-   "S04",
-   "S05",
-   "S06",
-   "S10",
-   "S11",
-   "S13",
-   "S14",
-   "S15",
-   "S16",
-   "S17",
-   "S18",
-   "S19",
-   "S21",
-   "S22",
-   "Y14",
-   "C02",
-   "M8",
-   "K01",
-   "K03",
-   "M9"
-  ]
+  "moved_1pt_or_more": []
  },
  "forecasts": [
   {
@@ -336,8 +310,8 @@
    "outcome": "yes",
    "reasoning": "Corrected on Nov 17 (v3.4): the 79% input was a stale Nov 8 futures reading. After the hot October CPI on Nov 10, CME FedWatch priced a December hike as certain (95% for 25 bp, 5% for 50 bp on Nov 16), and Polymarket's $958k contract agrees (any hike 97%). Leaders -0.1: Trump's pressure on Warsh is the one path to a hold.",
    "resolve_rule": "FOMC statement on Dec 9 raises the federal funds target range.",
-   "previous_forecast": 0.976,
-   "change_points": -6.3,
+   "previous_forecast": 0.913,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -738,8 +712,8 @@
    "outcome": null,
    "reasoning": "Democrats gain power Jan 3 so a short CR is their best response. Dec 10 (review): leaders -0.4 -> 0. The lens rested on the 2018 analogy (Trump forced a shutdown after his midterm loss); no Trump demand for a shutdown was found in this window, and he has warned that a shutdown would suspend foreign aid and change overseas deployments (Newsmax via Yahoo, Dec 9). The House passed a clean stopgap to March 19 by 344-74 on Dec 9; the Senate has not acted (Thune postponed a procedural vote on Dec 9 over Democrats' demand for limits on Iran war funding; Cornyn: 'looks like we're headed toward a CR'). Would move down: no Senate vote by the evening of Dec 11.",
    "resolve_rule": "No lapse in appropriations for any federal agency from Nov 18 through Dec 17 (OMB shutdown guidance not activated).",
-   "previous_forecast": 0.766,
-   "change_points": 6.6,
+   "previous_forecast": 0.832,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -815,8 +789,8 @@
    "outcome": null,
    "reasoning": "Dec 10 (review, owner: fix all): base 0.60 -> 0.25 and leaders +0.8 -> 0. The 2018 Powell analogy is superseded by 2026 evidence: after both 2026 hikes (September and Dec 9) Trump attacked the Federal Reserve without naming Warsh, and coverage of his Dec 9 post notes no direct attack on Warsh; Yahoo/AOL (Dec 6) report he has not named Warsh as the culprit since May. Ruling on Dec 4: Trump recounted a call in which Warsh praised the economy and said Warsh would argue for raising rates while Trump wants them lowered; that is a disagreement with an expected argument alongside praise, not criticism naming Warsh, so it does not resolve the question. (Earlier: leaders +0.8 from the 2018 Powell attacks.) Capital +0.2: a hike into 5% yields hurts housing, which he watches.",
    "resolve_rule": "Trump names Warsh in public criticism of interest-rate policy (post, speech or interview) between Nov 18 and Dec 17.",
-   "previous_forecast": 0.803,
-   "change_points": -51.4,
+   "previous_forecast": 0.289,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -936,8 +910,8 @@
    "outcome": null,
    "reasoning": "Dec 10 (review, owner: fix all): market-anchored on the Polymarket contract on Xi attending the G20 Summit (0.969 on Dec 7); leaders +1.5 and game +0.2 -> 0. The visit was announced by Xi himself (Sept 25) and by the State Department after the Rubio-Wang call (Nov 12); Beijing had not confirmed by Dec 8. The lenses hold no information the market lacks, so they start from its price. Nov 20: leaders -0.2 -> +1.5. The 1-of-3 base counts G20s Xi had not committed to; for Miami he has. On Sept 25 Xi himself announced the November APEC and December Miami G20 meetings with Trump, and China's readout said the two would support each other in hosting APEC and the G20; Trump has now attended Shenzhen as agreed, and on Nov 19 both sides agreed to draft a strategic-stability action plan. Remaining risk: a Trump-hosted venue (Doral), Taiwan (Xi warned Trump on Nov 19) and Chinese practice of confirming travel only days ahead. Game +0.2 unchanged. Prompted by an outside forecast (Author C, 82%), checked against Bloomberg, Daily Wire and Chinese readout reports of Sept 25-26.",
    "resolve_rule": "Xi is physically present at the Miami G20 leaders' summit (official program or credible reporting), by Dec 15.",
-   "previous_forecast": 0.785,
-   "change_points": 20.3,
+   "previous_forecast": 0.988,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -1259,8 +1233,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "BLS CPI release for November 2026: seasonally adjusted CPI less food and energy, one-month change as published (one decimal), is 0.3% or more.",
-   "previous_forecast": 0.485,
-   "change_points": -7.0,
+   "previous_forecast": 0.415,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -1356,8 +1330,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: the gasoline drop is already in the base rate. Brent averaged $96 so far in November against $124 in October.",
    "resolve_rule": "BLS CPI release for November 2026: seasonally adjusted all-items CPI, one-month change as published (one decimal), is 0.0% or lower.",
-   "previous_forecast": 0.975,
-   "change_points": -3.0,
+   "previous_forecast": 0.945,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -1453,8 +1427,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "BLS CPI release for November 2026: CPI less food and energy, 12-month change as published (one decimal), is 3.0% or higher.",
-   "previous_forecast": 0.265,
-   "change_points": -3.0,
+   "previous_forecast": 0.235,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -1590,8 +1564,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "BLS Employment Situation for December 2026, published Jan 8, 2027: unemployment rate (U-3, seasonally adjusted) is 4.2% or higher.",
-   "previous_forecast": 0.333,
-   "change_points": -16.8,
+   "previous_forecast": 0.165,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -1773,8 +1747,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "The ECB announces an increase in its key interest rates at its December 2026 monetary policy meeting.",
-   "previous_forecast": 0.979,
-   "change_points": 1.1,
+   "previous_forecast": 0.99,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -2045,8 +2019,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled policy decision with a deep market and no specific reason to depart from it. Added so the short-range set does not run dry after December.",
    "resolve_rule": "The FOMC statement of Jan 27, 2027 announces an increase in the target range for the federal funds rate.",
-   "previous_forecast": null,
-   "change_points": null,
+   "previous_forecast": 0.689,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-12-10 12:06",
@@ -2072,8 +2046,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "The Bank of England's MPC announces an increase in Bank Rate at its December 2026 meeting.",
-   "previous_forecast": 0.805,
-   "change_points": 10.5,
+   "previous_forecast": 0.91,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -2586,8 +2560,8 @@
    "outcome": null,
    "reasoning": "Energy -0.2: oil and gasoline fell sharply in November (Brent -23% on October's average), which eases headline inflation and the case for a second consecutive hike.",
    "resolve_rule": "The FOMC announces an increase in the federal funds target range at its January 2027 meeting.",
-   "previous_forecast": 0.499,
-   "change_points": 14.5,
+   "previous_forecast": 0.644,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -2953,8 +2927,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "FRED SP500 close on Dec 31, 2026 (or the last trading day of 2026) is 7,323.63 or higher.",
-   "previous_forecast": 0.647,
-   "change_points": -7.4,
+   "previous_forecast": 0.573,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -3060,8 +3034,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "FRED NASDAQ100 close on the last trading day of 2026 is 27,000 or higher.",
-   "previous_forecast": 0.618,
-   "change_points": -3.4,
+   "previous_forecast": 0.584,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -3162,8 +3136,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "FRED DGS10 on the last trading day of 2026 is 5.00 or higher.",
-   "previous_forecast": 0.661,
-   "change_points": -12.8,
+   "previous_forecast": 0.533,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -3259,8 +3233,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "The last FRED DCOILBRENTEU observation dated on or before Dec 31, 2026 is 90.00 or higher.",
-   "previous_forecast": 0.825,
-   "change_points": 8.4,
+   "previous_forecast": 0.909,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -3331,8 +3305,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "FRED VIXCLS close on the last trading day of 2026 is 20.00 or higher.",
-   "previous_forecast": 0.582,
-   "change_points": -7.3,
+   "previous_forecast": 0.509,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -3448,8 +3422,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "The last FRED DEXJPUS observation dated on or before Dec 31, 2026 is 160.00 or higher.",
-   "previous_forecast": 0.608,
-   "change_points": 7.8,
+   "previous_forecast": 0.686,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -3545,8 +3519,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "The last FRED DEXUSEU observation dated on or before Dec 31, 2026 is 1.1000 or higher.",
-   "previous_forecast": 0.208,
-   "change_points": 0.3,
+   "previous_forecast": 0.211,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -3642,8 +3616,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "The last FRED BAMLH0A0HYM2 observation dated on or before Dec 31, 2026 is 3.50 or higher.",
-   "previous_forecast": 0.527,
-   "change_points": 14.8,
+   "previous_forecast": 0.675,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -3729,8 +3703,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "FRED CBBTCUSD (Coinbase) on Dec 31, 2026 is 60,000 or higher.",
-   "previous_forecast": 0.094,
-   "change_points": 5.5,
+   "previous_forecast": 0.149,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -3975,8 +3949,8 @@
    "outcome": null,
    "reasoning": "Game -0.8 and leaders -0.8: no visible build-up for a ground invasion, Trump calls strikes 'quite unlikely' after the midterms, and holding territory is far beyond raids. Empire +0.5: overstretched hegemons do take this kind of gamble. The market proxy (invasion before 2027) is broader on action and shorter on time.",
    "resolve_rule": "US ground forces enter and hold Iranian territory beyond a raid (more than 7 days) between Nov 18, 2026 and Mar 31, 2027.",
-   "previous_forecast": 0.056,
-   "change_points": -0.2,
+   "previous_forecast": 0.054,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -4306,8 +4280,8 @@
    "outcome": null,
    "reasoning": "The EIA's Nov 10 outlook puts Brent near $77 in Q4 2027 (2027 average $85.78), assuming Middle East supply recovers; at 30-50% annual volatility that path alone gives 62-70% below $90 if $77 is the median, or 71-75% if it is the expected price; the model's 60% adds re-escalation risk, which that path assumes away. No lens scores: the anchor is a judgment of where a backwardated curve and the IEA's Nov 13 call for a Q4 2026 surplus (larger in 2027) leave Brent a year out. Diesel tightness and any Gulf terminal strike are the risks the other way.",
    "resolve_rule": "FRED DCOILBRENTEU below $90.00 on Nov 17, 2027 (last observation on or before that date).",
-   "previous_forecast": 0.736,
-   "change_points": 0.1,
+   "previous_forecast": 0.737,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -4587,8 +4561,8 @@
    "outcome": null,
    "reasoning": "The base rate now carries the distance to the line: it is recounted on every run from the latest close (v4.11; until Nov 27 it was a fixed 0.387 that ignored the level). Capital +0.5: valuations rest on AI spending financed increasingly by debt; the Fed's Nov 13 Financial Stability Report found 87% of its market contacts now name AI as a top risk (50% in the spring) and flagged $680B of 2026 advanced-computing debt. Escalation with Iran adds an oil shock on top.",
    "resolve_rule": "Nasdaq-100 closes 20% or more below its all-time closing high at any point between Nov 18, 2026 and Nov 17, 2027.",
-   "previous_forecast": 0.697,
-   "change_points": 0.5,
+   "previous_forecast": 0.702,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -4694,8 +4668,8 @@
    "outcome": null,
    "reasoning": "Energy +0.3 (oil shock from Hormuz) and capital +0.2 (5% 10-year yields, Fed hiking). Polymarket's 'US recession by end of 2027' uses the same test and trades at 30.5%, below the model's view.",
    "resolve_rule": "BEA reports two consecutive negative quarters of real GDP (advance estimates count), or NBER dates a peak, with the recession (or the first of the two negative quarters) starting between Nov 18, 2026 and Nov 17, 2027; quarters or recessions that began before then do not count.",
-   "previous_forecast": 0.366,
-   "change_points": -0.3,
+   "previous_forecast": 0.363,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -5137,8 +5111,8 @@
    "outcome": null,
    "reasoning": "Leaders +0.8: Democrats take the House in January and Jeffries has backed impeaching Hegseth; on Nov 10 the lame-duck House voted 211-204 to send Massie's eight articles to committee, with 11 Democrats absent, and Democrats say they will try again. Game +0.4: removing a cabinet member is cheaper than impeaching the president; Mayorkas (2024) was impeached on a second vote. Markets: impeached by Jun 30, 2027 at 65.5% (thin, about $1.9k liquidity); out as Defense Secretary by Dec 31 at 15.5%.",
    "resolve_rule": "The House impeaches Hegseth, or he resigns or is removed, between Nov 18, 2026 and Nov 17, 2027.",
-   "previous_forecast": 0.714,
-   "change_points": 0.2,
+   "previous_forecast": 0.716,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -5431,8 +5405,8 @@
    "outcome": null,
    "reasoning": "Capital +0.2: CFO Sarah Friar told staff on Aug 19 that OpenAI will be a public company in 2027 or sooner (CNBC); its June 2026 filing was confidential, which does not count here. The question counts a public filing, which comes before a listing, so it should not sit below the market's 75% for listing by end-2027 without a reason; v3.8 applies that bound.",
    "resolve_rule": "OpenAI publicly files a registration statement (S-1 or equivalent made public) or its shares list on an exchange, between Nov 18, 2026 and Nov 17, 2027.",
-   "previous_forecast": 0.647,
-   "change_points": -3.7,
+   "previous_forecast": 0.61,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -6148,8 +6122,8 @@
    "outcome": null,
    "reasoning": "Gulf states as players: Qatar and Oman mediate now, and both the US and Iran need a third party to solve the sequencing problem (relief first vs nuclear commitments first).",
    "resolve_rule": "A signed US-Iran interim text brokered by Qatar, Oman or Saudi Arabia, announced between Nov 18, 2026 and Mar 31, 2027.",
-   "previous_forecast": 0.506,
-   "change_points": 0.1,
+   "previous_forecast": 0.507,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -6287,8 +6261,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment unless stated: a yearly checkpoint for a long-range view, added so it can resolve and be scored.",
    "resolve_rule": "FRED DGS10 is 6.50 or higher on any day from Nov 19, 2026 to Dec 31, 2027.",
-   "previous_forecast": 0.092,
-   "change_points": -1.5,
+   "previous_forecast": 0.077,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -6700,8 +6674,8 @@
    "outcome": null,
    "reasoning": "Energy +1.0: Kpler's November regional flows fell about 7% from October as attacks resumed, a leading indicator for the IEA figure. Game +0.3: Iran's leverage strategy rests on keeping flows impaired. Escalation within the window makes it near-certain. Polymarket's Hormuz markets measure deals and ship counts, not barrels, so they are not blended in.",
    "resolve_rule": "IEA Oil Market Report, December 2026: Gulf crude exports (crude only, not total oil) for November as a share of pre-war, using the regional aggregate and pre-war reference period that report itself uses. Fallback: Kpler crude-only exports for the same countries and the same pre-war period.",
-   "previous_forecast": 0.849,
-   "change_points": -0.1,
+   "previous_forecast": 0.848,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -6938,8 +6912,8 @@
    "outcome": null,
    "reasoning": "Rules checked against the Gamma API on Nov 17. Leaders +0.3: Trump answered three Iranian attacks with one strike and says the war is won. Game -0.4: the IRGC keeps hitting US assets, each attack invites another 'self-defense' strike, and the clock needs 14 full quiet days. Escalation inside the window makes a pause unlikely. The model was close to the market on Nov 17; the gap that opened when the market rose on Nov 20 is explained under edge.",
    "resolve_rule": "Polymarket market us-x-iran-effective-ceasefire-by-december-31-20261108. Only US air or surface-to-surface strikes that land on Iran's land territory reset the clock; Iranian attacks, intercepted munitions and naval fire do not.",
-   "previous_forecast": 0.721,
-   "change_points": 2.0,
+   "previous_forecast": 0.741,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -7770,8 +7744,8 @@
    "outcome": null,
    "reasoning": "Rule-based base rate from the KEV feed; no lens adjustment. AI-assisted discovery has roughly doubled published CVEs in 2026, but exploitation evidence, which KEV requires, has not risen in step.",
    "resolve_rule": "Count of entries in the CISA KEV catalog JSON (known_exploited_vulnerabilities.json, as read on or after Jan 5, 2027) whose dateAdded falls in December 2026 is 20 or more.",
-   "previous_forecast": 0.788,
-   "change_points": 13.5,
+   "previous_forecast": 0.923,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-20 03:11",
@@ -7899,8 +7873,8 @@
    "outcome": null,
    "reasoning": "Event-rate rule from the register: two qualifying advisories since the war began (AA26-097A on Apr 7 and its Jul 22 update). Escalation shift +0.6: if large-scale US strikes resume, Iranian cyber retaliation and a further advisory become more likely.",
    "resolve_rule": "A new joint cybersecurity advisory, or an update to an existing one, by CISA, the FBI, NSA or partner agencies, published between Nov 20, 2026 and Mar 31, 2027, reports disruptive or destructive cyber activity against US critical infrastructure attributed to Iran-linked actors. A general warning that Iranian actors may target US networks, with no reported disruption, does not count.",
-   "previous_forecast": 0.449,
-   "change_points": -1.0,
+   "previous_forecast": 0.439,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-20 03:11",
@@ -8098,8 +8072,8 @@
    "outcome": null,
    "reasoning": "Author A v3.0 bounded this at 64-69% from the two market prices and called it its first test; its midpoint (66.5%) is scored as its forecast. Apex v6.0 (PH-001) uses the same midpoint.",
    "resolve_rule": "Both Polymarket contracts above: M8 Yes and M10 No.",
-   "previous_forecast": 0.696,
-   "change_points": 2.0,
+   "previous_forecast": 0.716,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -10540,7 +10514,7 @@
   }
  ],
  "audit": {
-  "at": "2026-12-10T12:09:36+00:00",
+  "at": "2026-12-10T12:12:13+00:00",
   "flaws": 1,
   "checks": [
    {
@@ -12167,7 +12141,7 @@
     "kind": "process error",
     "event": "Data job stopped again from Dec 9 (judgment gaps failed its tests)",
     "model": "Every data job from Dec 9 16:52 UTC failed at test_big_market_gaps_have_a_written_edge: M2's newly linked shutdown market and M1's Fed contract moved more than 5 points from the model overnight. A review obligation stopped data collection for over a day while the review tasks were paused (computer away). M1 resolved Yes on Dec 9 (25 bp to 4.00-4.25%, unanimous).",
-    "action": "v4.12h: the two review-only gap checks are skipped in the data job and reported by the audit instead ('market gaps'), so a new gap fails the job's alert step after the data is committed; publish.sh still runs them in full. M3 re-based on 2026 behaviour (0.80 -> 0.29); M6 market-anchored (0.785 -> about 0.98); S06 base recounted live from FRED UNRATE (November fell to 4.0%, so 4.2% now needs a 0.2-pt rise in one month); S25 added (January FOMC)."
+    "action": "v4.12h: the two review-only gap checks are skipped in the data job and reported by the audit instead ('market gaps'), so a new gap fails the job's alert step after the data is committed; publish.sh still runs them in full. M3 re-based on 2026 behaviour (0.80 -> 0.29); M6 market-anchored (0.785 -> about 0.99); M2 leaders lens -0.4 -> 0 after the House passed a CR on Dec 9 (0.776 -> 0.832, daily review); S06 base recounted live from FRED UNRATE (November fell to 4.0%, so 4.2% now needs a 0.2-pt rise in one month); S25 added (January FOMC)."
    },
    {
     "date": "2026-12-07",
@@ -13792,7 +13766,7 @@
    },
    "verified": true
   },
-  "generated_at": "2026-12-10T12:06:36Z"
+  "generated_at": "2026-12-10T12:09:14Z"
  },
  "guide": {
   "title": "User guide",
