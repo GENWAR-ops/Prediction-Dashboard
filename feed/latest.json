@@ -1,15 +1,19 @@
 {
  "schema": "five-lens-feed/1",
- "generated_at": "2026-12-10T12:12:52+00:00",
+ "generated_at": "2026-12-10T13:33:01+00:00",
  "model_version": "v4.3",
  "run_date": "2026-12-10",
  "dashboard_url": "https://genwar-ops.github.io/Prediction-Dashboard/",
  "note": "Probabilities are 0-1. range_low/high is the model's own judgment range. change_points compares with the previously published feed. Not investment advice.",
  "summary": {
   "questions": 91,
-  "resolved": 13,
-  "open": 78,
-  "moved_1pt_or_more": []
+  "resolved": 16,
+  "open": 75,
+  "moved_1pt_or_more": [
+   "S03",
+   "S04",
+   "S05"
+  ]
  },
  "forecasts": [
   {
@@ -1221,20 +1225,20 @@
    "horizon": "1 month",
    "resolves_by": "2026-12-10",
    "question": "November core CPI rises 0.3% or more on the month",
-   "forecast": 0.415,
-   "range_low": 0.322,
-   "range_high": 0.514,
-   "base_rate": 0.415,
+   "forecast": 0.458,
+   "range_low": 0.362,
+   "range_high": 0.558,
+   "base_rate": 0.458,
    "market": 0.415,
    "market_role": "anchor",
    "market_source": null,
    "basis": "market-anchored",
-   "status": "open",
-   "outcome": null,
+   "status": "resolved",
+   "outcome": "no",
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "BLS CPI release for November 2026: seasonally adjusted CPI less food and energy, one-month change as published (one decimal), is 0.3% or more.",
    "previous_forecast": 0.415,
-   "change_points": 0.0,
+   "change_points": 4.3,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -1318,20 +1322,20 @@
    "horizon": "1 month",
    "resolves_by": "2026-12-10",
    "question": "November headline CPI is flat or falls on the month (0.0% or lower)",
-   "forecast": 0.945,
-   "range_low": 0.92,
-   "range_high": 0.962,
-   "base_rate": 0.945,
+   "forecast": 0.667,
+   "range_low": 0.573,
+   "range_high": 0.749,
+   "base_rate": 0.667,
    "market": 0.945,
    "market_role": "anchor",
    "market_source": null,
    "basis": "market-anchored",
-   "status": "open",
-   "outcome": null,
+   "status": "resolved",
+   "outcome": "yes",
    "reasoning": "No lens adjustment: the gasoline drop is already in the base rate. Brent averaged $96 so far in November against $124 in October.",
    "resolve_rule": "BLS CPI release for November 2026: seasonally adjusted all-items CPI, one-month change as published (one decimal), is 0.0% or lower.",
    "previous_forecast": 0.945,
-   "change_points": 0.0,
+   "change_points": -27.8,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -1415,20 +1419,20 @@
    "horizon": "1 month",
    "resolves_by": "2026-12-10",
    "question": "November core CPI inflation is 3.0% or higher on the year",
-   "forecast": 0.235,
-   "range_low": 0.171,
-   "range_high": 0.314,
-   "base_rate": 0.235,
+   "forecast": 0.435,
+   "range_low": 0.34,
+   "range_high": 0.535,
+   "base_rate": 0.435,
    "market": 0.235,
    "market_role": "anchor",
    "market_source": null,
    "basis": "market-anchored",
-   "status": "open",
-   "outcome": null,
+   "status": "resolved",
+   "outcome": "no",
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "BLS CPI release for November 2026: CPI less food and energy, 12-month change as published (one decimal), is 3.0% or higher.",
    "previous_forecast": 0.235,
-   "change_points": 0.0,
+   "change_points": 20.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -10514,7 +10518,7 @@
   }
  ],
  "audit": {
-  "at": "2026-12-10T12:12:13+00:00",
+  "at": "2026-12-10T13:32:17+00:00",
   "flaws": 1,
   "checks": [
    {
@@ -10607,9 +10611,9 @@
    }
   ],
   "accuracy": {
-   "resolved": 13,
-   "brier": 0.0532,
-   "base_rate_brier": 0.0514,
+   "resolved": 16,
+   "brier": 0.0751,
+   "base_rate_brier": 0.0736,
    "rivals": {
     "author_a_v1": {
      "n": 2,
@@ -10632,16 +10636,16 @@
      "brier": 0.7744
     },
     "author_a_r1": {
-     "n": 7,
-     "brier": 0.239
+     "n": 10,
+     "brier": 0.3037
     },
     "author_b_r1": {
      "n": 8,
      "brier": 0.0794
     },
     "author_c_r1": {
-     "n": 8,
-     "brier": 0.0959
+     "n": 11,
+     "brier": 0.2029
     },
     "apex_v6": {
      "n": 1,
@@ -10653,47 +10657,49 @@
  },
  "learning": {
   "summary": {
-   "resolved": 13,
-   "brier": 0.0532,
-   "log_loss": 0.2063,
-   "base_rate_brier": 0.0514,
-   "right_side": 13,
-   "deadline_dates": 7,
-   "brier_by_date": 0.0379,
-   "time_avg_brier": 0.0494,
-   "note": "About 109 independent resolutions are needed before a 0.05 Brier gap means skill; 13 resolved so far, on 7 separate deadline dates. Questions settled together by the same events are not independent, so the number of dates, not the number of questions, is the fairer count."
+   "resolved": 16,
+   "brier": 0.0751,
+   "log_loss": 0.2669,
+   "base_rate_brier": 0.0736,
+   "right_side": 16,
+   "deadline_dates": 8,
+   "brier_by_date": 0.0544,
+   "time_avg_brier": 0.0653,
+   "note": "About 109 independent resolutions are needed before a 0.05 Brier gap means skill; 16 resolved so far, on 8 separate deadline dates. Questions settled together by the same events are not independent, so the number of dates, not the number of questions, is the fairer count."
   },
   "baselines": {
    "base_rate_only": {
-    "n": 13,
-    "model_brier": 0.0532,
-    "baseline_brier": 0.0514,
-    "model_minus_baseline": 0.0018,
-    "skill": -0.035,
+    "n": 16,
+    "model_brier": 0.0751,
+    "baseline_brier": 0.0736,
+    "model_minus_baseline": 0.0015,
+    "skill": -0.02,
     "model_better": 7,
     "baseline_better": 3
    },
    "market_only": {
-    "n": 4,
-    "model_brier": 0.0545,
-    "baseline_brier": 0.1055,
-    "model_minus_baseline": -0.051,
-    "skill": 0.483,
-    "model_better": 3,
-    "baseline_better": 1
+    "n": 7,
+    "model_brier": 0.104,
+    "baseline_brier": 0.1144,
+    "model_minus_baseline": -0.0104,
+    "skill": 0.091,
+    "model_better": 4,
+    "baseline_better": 3
    },
    "note": "Each baseline uses the value recorded with the question's first forecast (base rates frozen from Nov 19; earlier ones use the question's stated base). Negative model_minus_baseline means the model beat that baseline. Open questions show all three numbers in the table below until they resolve."
   },
   "divergence": {
    "threshold": 0.1,
    "resolved": {
-    "n": 1,
-    "model_brier": 0.1109,
-    "market_brier": 0.2401,
+    "n": 3,
+    "model_brier": 0.137,
+    "market_brier": 0.1204,
     "model_better": 1,
-    "market_better": 0,
+    "market_better": 2,
     "ids": [
-     "S02"
+     "S02",
+     "S04",
+     "S05"
     ]
    },
    "open": [
@@ -10928,33 +10934,6 @@
     "market": null,
     "market_blended": false,
     "by": "2026-12-17"
-   },
-   {
-    "id": "S03",
-    "question": "November core CPI rises 0.3% or more on the month",
-    "model": 0.415,
-    "base": 0.415,
-    "market": 0.4195,
-    "market_blended": false,
-    "by": "2026-12-10"
-   },
-   {
-    "id": "S04",
-    "question": "November headline CPI is flat or falls on the month (0.0% or lower)",
-    "model": 0.945,
-    "base": 0.945,
-    "market": 0.9565,
-    "market_blended": false,
-    "by": "2026-12-10"
-   },
-   {
-    "id": "S05",
-    "question": "November core CPI inflation is 3.0% or higher on the year",
-    "model": 0.235,
-    "base": 0.235,
-    "market": 0.2445,
-    "market_blended": false,
-    "by": "2026-12-10"
    },
    {
     "id": "S06",
@@ -11940,6 +11919,84 @@
     },
     "time_avg_brier": 0.0011,
     "deadline": "2026-12-09"
+   },
+   {
+    "id": "S03",
+    "question": "November core CPI rises 0.3% or more on the month",
+    "first_forecast": 0.458,
+    "first_at": "2026-11-19T03:33:57+00:00",
+    "outcome": 0,
+    "resolved_at": "2026-12-10T13:32:01+00:00",
+    "source": "BLS CPI release for November 2026 (USDL-26-1764), Dec 10, 2026: CPI-U -0.1% SA in November; all items less food and energy +0.2% SA on the month, 2.9% over 12 months",
+    "brier": 0.2098,
+    "log_loss": 0.6125,
+    "call": "right side",
+    "base_rate": 0.458,
+    "base_brier": 0.2098,
+    "base_frozen": true,
+    "market": 0.5075,
+    "market_brier": 0.2576,
+    "basis": "market-anchored",
+    "horizon": "1 month",
+    "lens_right": {},
+    "rivals": {
+     "author_a_r1": 0.3249,
+     "author_c_r1": 0.4225
+    },
+    "time_avg_brier": 0.219,
+    "deadline": "2026-12-10"
+   },
+   {
+    "id": "S04",
+    "question": "November headline CPI is flat or falls on the month (0.0% or lower)",
+    "first_forecast": 0.667,
+    "first_at": "2026-11-19T03:33:57+00:00",
+    "outcome": 1,
+    "resolved_at": "2026-12-10T13:32:01+00:00",
+    "source": "BLS CPI release for November 2026 (USDL-26-1764), Dec 10, 2026: CPI-U -0.1% SA in November; all items less food and energy +0.2% SA on the month, 2.9% over 12 months",
+    "brier": 0.1109,
+    "log_loss": 0.405,
+    "call": "right side",
+    "base_rate": 0.667,
+    "base_brier": 0.1109,
+    "base_frozen": true,
+    "market": 0.882,
+    "market_brier": 0.0139,
+    "basis": "market-anchored",
+    "horizon": "1 month",
+    "lens_right": {},
+    "rivals": {
+     "author_a_r1": 0.9604,
+     "author_c_r1": 0.7056
+    },
+    "time_avg_brier": 0.0512,
+    "deadline": "2026-12-10"
+   },
+   {
+    "id": "S05",
+    "question": "November core CPI inflation is 3.0% or higher on the year",
+    "first_forecast": 0.435,
+    "first_at": "2026-11-19T03:33:57+00:00",
+    "outcome": 0,
+    "resolved_at": "2026-12-10T13:32:01+00:00",
+    "source": "BLS CPI release for November 2026 (USDL-26-1764), Dec 10, 2026: CPI-U -0.1% SA in November; all items less food and energy +0.2% SA on the month, 2.9% over 12 months",
+    "brier": 0.1892,
+    "log_loss": 0.5709,
+    "call": "right side",
+    "base_rate": 0.435,
+    "base_brier": 0.1892,
+    "base_frozen": true,
+    "market": 0.3275,
+    "market_brier": 0.1073,
+    "basis": "market-anchored",
+    "horizon": "1 month",
+    "lens_right": {},
+    "rivals": {
+     "author_a_r1": 0.0784,
+     "author_c_r1": 0.3364
+    },
+    "time_avg_brier": 0.1324,
+    "deadline": "2026-12-10"
    }
   ],
   "lens_direction": [
@@ -12006,22 +12063,22 @@
    },
    {
     "bin": "30-50%",
-    "n": 3,
-    "mean_forecast": 0.3525,
+    "n": 5,
+    "mean_forecast": 0.3901,
     "observed": 0.0,
     "interval90": [
      0.0,
-     0.474
+     0.351
     ],
     "status": "not enough resolutions"
    },
    {
     "bin": "50-70%",
-    "n": 1,
-    "mean_forecast": 0.5002,
+    "n": 2,
+    "mean_forecast": 0.5836,
     "observed": 1.0,
     "interval90": [
-     0.27,
+     0.425,
      1.0
     ],
     "status": "not enough resolutions"
@@ -12073,9 +12130,9 @@
    },
    {
     "basis": "market-anchored",
-    "n": 1,
-    "brier": 0.0009,
-    "base_rate_brier": 0.0009,
+    "n": 4,
+    "brier": 0.1277,
+    "base_rate_brier": 0.1277,
     "status": "not enough resolutions"
    }
   ],
@@ -12100,9 +12157,9 @@
    },
    {
     "rival": "author_a_r1",
-    "n": 7,
-    "rival_brier": 0.239,
-    "model_brier": 0.0321
+    "n": 10,
+    "rival_brier": 0.3037,
+    "model_brier": 0.0735
    },
    {
     "rival": "author_a_v1",
@@ -12124,9 +12181,9 @@
    },
    {
     "rival": "author_c_r1",
-    "n": 8,
-    "rival_brier": 0.0959,
-    "model_brier": 0.0483
+    "n": 11,
+    "rival_brier": 0.2029,
+    "model_brier": 0.0814
    },
    {
     "rival": "dire",
