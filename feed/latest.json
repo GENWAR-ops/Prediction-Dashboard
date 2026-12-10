@@ -1,6 +1,6 @@
 {
  "schema": "five-lens-feed/1",
- "generated_at": "2026-12-10T13:33:01+00:00",
+ "generated_at": "2026-12-10T13:40:23+00:00",
  "model_version": "v4.3",
  "run_date": "2026-12-10",
  "dashboard_url": "https://genwar-ops.github.io/Prediction-Dashboard/",
@@ -9,11 +9,7 @@
   "questions": 91,
   "resolved": 16,
   "open": 75,
-  "moved_1pt_or_more": [
-   "S03",
-   "S04",
-   "S05"
-  ]
+  "moved_1pt_or_more": []
  },
  "forecasts": [
   {
@@ -1237,8 +1233,8 @@
    "outcome": "no",
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "BLS CPI release for November 2026: seasonally adjusted CPI less food and energy, one-month change as published (one decimal), is 0.3% or more.",
-   "previous_forecast": 0.415,
-   "change_points": 4.3,
+   "previous_forecast": 0.458,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -1334,8 +1330,8 @@
    "outcome": "yes",
    "reasoning": "No lens adjustment: the gasoline drop is already in the base rate. Brent averaged $96 so far in November against $124 in October.",
    "resolve_rule": "BLS CPI release for November 2026: seasonally adjusted all-items CPI, one-month change as published (one decimal), is 0.0% or lower.",
-   "previous_forecast": 0.945,
-   "change_points": -27.8,
+   "previous_forecast": 0.667,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -1431,8 +1427,8 @@
    "outcome": "no",
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "BLS CPI release for November 2026: CPI less food and energy, 12-month change as published (one decimal), is 3.0% or higher.",
-   "previous_forecast": 0.235,
-   "change_points": 20.0,
+   "previous_forecast": 0.435,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -9483,13 +9479,12 @@
     "rule": "> 160 with multi-year synchronized breadbasket heat or drought",
     "series": null,
     "trajectory": "Hard reset amplifier",
-    "latest": "133.9 (October 2026), 5.9% above a year earlier and 16.4% below the March 2022 peak",
-    "as_of": "2026-10",
+    "latest": "132.0 (November 2026, released Dec 4), down 1.3% from the revised October level, 5.4% above a year earlier and 17.6% below the March 2022 peak",
+    "as_of": "2026-11",
     "status": "not hit",
     "method": "FAO release",
     "sources": [
-     "https://www.fao.org/newsroom/detail/fao-food-price-index-edges-down-in-october-amid-subdued-demand/en",
-     "https://www.potatopro.com/news/2026/fao-food-price-index-edges-down-october-commodity-price-indices-easing-except-sugar-and"
+     "https://www.fao.org/worldfoodsituation/foodpricesindex/en/"
     ]
    },
    {
@@ -10518,7 +10513,7 @@
   }
  ],
  "audit": {
-  "at": "2026-12-10T13:32:17+00:00",
+  "at": "2026-12-10T13:39:47+00:00",
   "flaws": 1,
   "checks": [
    {
