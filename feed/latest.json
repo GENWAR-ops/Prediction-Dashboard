@@ -1,7 +1,7 @@
 {
  "schema": "five-lens-feed/1",
- "generated_at": "2026-12-13T17:34:32+00:00",
- "model_version": "v4.3",
+ "generated_at": "2026-12-13T17:35:39+00:00",
+ "model_version": "v4.12j",
  "run_date": "2026-12-13",
  "dashboard_url": "https://genwar-ops.github.io/Prediction-Dashboard/",
  "note": "Probabilities are 0-1. range_low/high is the model's own judgment range. change_points compares with the previously published feed. Not investment advice.",
@@ -974,7 +974,7 @@
    "base_rate": 0.99,
    "market": 0.9995,
    "market_role": "anchor",
-   "market_source": null,
+   "market_source": "Polymarket who-will-attend-the-g20-summit (2026-12-13T16:57:57Z). Same event. Market-anchored from Dec 10 (owner: fix all): the visit was announced by both governments and the lenses hold nothing the market lacks.",
    "basis": "market-anchored",
    "status": "open",
    "outcome": null,
@@ -1643,7 +1643,7 @@
    "base_rate": 0.09,
    "market": 0.09,
    "market_role": "anchor",
-   "market_source": null,
+   "market_source": "Kalshi kalshi:KXU3-26DEC (2026-12-13T16:57:58Z). Kalshi: unemployment rate above 4.1%, the same event as 4.2% or higher on the published one-decimal figure.",
    "basis": "market-anchored",
    "status": "open",
    "outcome": null,
@@ -11468,7 +11468,7 @@
   }
  ],
  "audit": {
-  "at": "2026-12-13T17:33:40+00:00",
+  "at": "2026-12-13T17:33:11+00:00",
   "flaws": 0,
   "checks": [
    {
@@ -14857,7 +14857,7 @@
    },
    "verified": true
   },
-  "generated_at": "2026-12-13T17:02:13Z"
+  "generated_at": "2026-12-13T17:35:00Z"
  },
  "guide": {
   "title": "User guide",
