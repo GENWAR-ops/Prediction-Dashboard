@@ -1,6 +1,6 @@
 {
  "schema": "five-lens-feed/1",
- "generated_at": "2026-12-13T17:32:38+00:00",
+ "generated_at": "2026-12-13T17:34:32+00:00",
  "model_version": "v4.3",
  "run_date": "2026-12-13",
  "dashboard_url": "https://genwar-ops.github.io/Prediction-Dashboard/",
@@ -11468,8 +11468,8 @@
   }
  ],
  "audit": {
-  "at": "2026-12-13T17:32:04+00:00",
-  "flaws": 1,
+  "at": "2026-12-13T17:33:40+00:00",
+  "flaws": 0,
   "checks": [
    {
     "area": "tests",
@@ -11553,7 +11553,7 @@
    },
    {
     "area": "published data",
-    "status": "flaw"
+    "status": "ok"
    },
    {
     "area": "overdue resolutions",
@@ -13366,6 +13366,16 @@
   ],
   "errors_fixed": [
    {
+    "area": "Term-structure check failed the data job on a 0.2-cent inversion",
+    "severity": "low",
+    "status": "fixed in v4.12j (Dec 13)"
+   },
+   {
+    "area": "Simulation ignored the market blend on escalation-gated questions",
+    "severity": "low",
+    "status": "fixed in v4.12j (Dec 13)"
+   },
+   {
     "area": "Tests and gap verdicts did not know the engine's wide-spread waiver",
     "severity": "medium",
     "status": "fixed in v4.10a (Nov 26)"
@@ -13454,11 +13464,6 @@
     "area": "Nested Nasdaq questions in the simulation",
     "severity": "low",
     "status": "fixed in v4.3"
-   },
-   {
-    "area": "Escalation-gated question drawn without its market blend in the simulation",
-    "severity": "low",
-    "status": "fixed Dec 13 (v4.12j); engine.py change logged"
    },
    {
     "area": "Review checks on resolved and market-anchored questions",
