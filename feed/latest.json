@@ -1,23 +1,16 @@
 {
  "schema": "five-lens-feed/1",
- "generated_at": "2026-12-16T20:18:49+00:00",
+ "generated_at": "2026-12-16T21:04:42+00:00",
  "model_version": "v4.12m",
  "run_date": "2026-12-16",
  "dashboard_url": "https://genwar-ops.github.io/Prediction-Dashboard/",
  "note": "Probabilities are 0-1. range_low/high is the model's own judgment range. change_points compares with the previously published feed. Not investment advice.",
  "summary": {
-  "questions": 102,
+  "questions": 110,
   "resolved": 22,
-  "open": 80,
+  "open": 88,
   "moved_1pt_or_more": [
-   "S06",
-   "S25",
-   "S29",
-   "S35",
-   "S13",
-   "S17",
-   "S21",
-   "Y14"
+   "S33"
   ]
  },
  "forecasts": [
@@ -1663,8 +1656,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "BLS Employment Situation for December 2026, published Jan 8, 2027: unemployment rate (U-3, seasonally adjusted) is 4.2% or higher.",
-   "previous_forecast": 0.08,
-   "change_points": -1.0,
+   "previous_forecast": 0.07,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -2288,8 +2281,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled policy decision with a deep market and no specific reason to depart from it. Added so the short-range set does not run dry after December.",
    "resolve_rule": "The FOMC statement of Jan 27, 2027 announces an increase in the target range for the federal funds rate.",
-   "previous_forecast": 0.778,
-   "change_points": 1.9,
+   "previous_forecast": 0.797,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-12-10 12:06",
@@ -2593,8 +2586,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate. Added Dec 13 (v4.12k) so the short-range set keeps resolving through March 2027.",
    "resolve_rule": "The last FRED DCOILBRENTEU observation dated on or before Mar 31, 2027 is 90.00 or higher.",
-   "previous_forecast": 0.802,
-   "change_points": -44.1,
+   "previous_forecast": 0.361,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-12-13 22:43",
@@ -2687,10 +2680,10 @@
    "horizon": "1 month",
    "resolves_by": "2027-01-15",
    "question": "US industrial production rises in December (first estimate, Jan 15 release)",
-   "forecast": 0.667,
-   "range_low": 0.573,
-   "range_high": 0.749,
-   "base_rate": 0.667,
+   "forecast": 0.625,
+   "range_low": 0.528,
+   "range_high": 0.713,
+   "base_rate": 0.625,
    "market": null,
    "market_role": null,
    "market_source": null,
@@ -2700,11 +2693,16 @@
    "reasoning": "No lens adjustment: a scheduled data question with no specific reason to depart from the base rate. Added Dec 16 (v4.12m) so the short-range set keeps resolving through the winter.",
    "resolve_rule": "Federal Reserve G.17 release of Jan 15, 2027: industrial production index for December 2026, one-month change, first estimate, above 0.0%.",
    "previous_forecast": 0.667,
-   "change_points": 0.0,
+   "change_points": -4.2,
    "trend": [
     {
      "t": "2026-12-16 01:43",
      "p": 0.667,
+     "model": "v4.12m"
+    },
+    {
+     "t": "2026-12-16 21:04",
+     "p": 0.625,
      "model": "v4.12m"
     }
    ]
@@ -2753,8 +2751,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data question with no specific reason to depart from the base rate. Added Dec 16 (v4.12m) so the short-range set keeps resolving through the winter. Market-linked like S01-S07: the base rate here ignores this month's energy prices, which the market prices.",
    "resolve_rule": "BLS CPI release for December 2026 (scheduled Jan 13, 2027): seasonally adjusted all-items CPI, one-month change as published (one decimal), is 0.0% or lower.",
-   "previous_forecast": 0.875,
-   "change_points": 2.0,
+   "previous_forecast": 0.895,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-12-16 01:54",
@@ -2796,6 +2794,222 @@
    ]
   },
   {
+   "id": "S38",
+   "horizon": "2 months",
+   "resolves_by": "2027-02-17",
+   "question": "US industrial production rises in January (first estimate, Feb 17 release)",
+   "forecast": 0.625,
+   "range_low": 0.528,
+   "range_high": 0.713,
+   "base_rate": 0.625,
+   "market": null,
+   "market_role": null,
+   "market_source": null,
+   "basis": "base rate",
+   "status": "open",
+   "outcome": null,
+   "reasoning": "No lens adjustment: a scheduled data release with no specific reason to depart from the base rate. Added Dec 16 (v4.12n) as part of the monthly release batch; the base is recounted each run until the month is published.",
+   "resolve_rule": "Federal Reserve G.17 release of Feb 17, 2027: industrial production index for January 2027, one-month change, first estimate, above 0.0%.",
+   "previous_forecast": null,
+   "change_points": null,
+   "trend": [
+    {
+     "t": "2026-12-16 21:04",
+     "p": 0.625,
+     "model": "v4.12m"
+    }
+   ]
+  },
+  {
+   "id": "S39",
+   "horizon": "2 months",
+   "resolves_by": "2027-02-17",
+   "question": "US retail sales rise in January (advance estimate, Feb 17 release)",
+   "forecast": 0.75,
+   "range_low": 0.668,
+   "range_high": 0.817,
+   "base_rate": 0.75,
+   "market": null,
+   "market_role": null,
+   "market_source": null,
+   "basis": "base rate",
+   "status": "open",
+   "outcome": null,
+   "reasoning": "No lens adjustment: a scheduled data release with no specific reason to depart from the base rate. Added Dec 16 (v4.12n) as part of the monthly release batch; the base is recounted each run until the month is published.",
+   "resolve_rule": "Census advance monthly retail and food services sales for January 2027 (Feb 17, 2027): one-month change above 0.0%.",
+   "previous_forecast": null,
+   "change_points": null,
+   "trend": [
+    {
+     "t": "2026-12-16 21:04",
+     "p": 0.75,
+     "model": "v4.12m"
+    }
+   ]
+  },
+  {
+   "id": "S40",
+   "horizon": "3 months",
+   "resolves_by": "2027-03-05",
+   "question": "US unemployment rate for February 2027 is 4.2% or higher (Mar 5 release)",
+   "forecast": 0.201,
+   "range_low": 0.145,
+   "range_high": 0.273,
+   "base_rate": 0.201,
+   "market": null,
+   "market_role": null,
+   "market_source": null,
+   "basis": "base rate",
+   "status": "open",
+   "outcome": null,
+   "reasoning": "No lens adjustment: a scheduled data release with no specific reason to depart from the base rate. Added Dec 16 (v4.12n) as part of the monthly release batch; the base is recounted each run until the month is published.",
+   "resolve_rule": "BLS Employment Situation for February 2027, published Mar 5, 2027: unemployment rate (U-3, seasonally adjusted) is 4.2% or higher.",
+   "previous_forecast": null,
+   "change_points": null,
+   "trend": [
+    {
+     "t": "2026-12-16 21:04",
+     "p": 0.2014,
+     "model": "v4.12m"
+    }
+   ]
+  },
+  {
+   "id": "S41",
+   "horizon": "3 months",
+   "resolves_by": "2027-03-10",
+   "question": "February 2027 headline CPI rises 0.3% or more on the month (Mar 10 release)",
+   "forecast": 0.625,
+   "range_low": 0.528,
+   "range_high": 0.713,
+   "base_rate": 0.625,
+   "market": null,
+   "market_role": null,
+   "market_source": null,
+   "basis": "base rate",
+   "status": "open",
+   "outcome": null,
+   "reasoning": "No lens adjustment: a scheduled data release with no specific reason to depart from the base rate. Added Dec 16 (v4.12n) as part of the monthly release batch; the base is recounted each run until the month is published.",
+   "resolve_rule": "BLS CPI release for February 2027 (Mar 10, 2027): seasonally adjusted all-items CPI, one-month change as published (one decimal), is 0.3% or more.",
+   "previous_forecast": null,
+   "change_points": null,
+   "trend": [
+    {
+     "t": "2026-12-16 21:04",
+     "p": 0.625,
+     "model": "v4.12m"
+    }
+   ]
+  },
+  {
+   "id": "S42",
+   "horizon": "3 months",
+   "resolves_by": "2027-03-15",
+   "question": "US industrial production rises in February (first estimate, Mar 15 release)",
+   "forecast": 0.625,
+   "range_low": 0.528,
+   "range_high": 0.713,
+   "base_rate": 0.625,
+   "market": null,
+   "market_role": null,
+   "market_source": null,
+   "basis": "base rate",
+   "status": "open",
+   "outcome": null,
+   "reasoning": "No lens adjustment: a scheduled data release with no specific reason to depart from the base rate. Added Dec 16 (v4.12n) as part of the monthly release batch; the base is recounted each run until the month is published.",
+   "resolve_rule": "Federal Reserve G.17 release of Mar 15, 2027: industrial production index for February 2027, one-month change, first estimate, above 0.0%.",
+   "previous_forecast": null,
+   "change_points": null,
+   "trend": [
+    {
+     "t": "2026-12-16 21:04",
+     "p": 0.625,
+     "model": "v4.12m"
+    }
+   ]
+  },
+  {
+   "id": "S43",
+   "horizon": "3 months",
+   "resolves_by": "2027-03-16",
+   "question": "US retail sales rise in February (advance estimate, Mar 16 release)",
+   "forecast": 0.75,
+   "range_low": 0.668,
+   "range_high": 0.817,
+   "base_rate": 0.75,
+   "market": null,
+   "market_role": null,
+   "market_source": null,
+   "basis": "base rate",
+   "status": "open",
+   "outcome": null,
+   "reasoning": "No lens adjustment: a scheduled data release with no specific reason to depart from the base rate. Added Dec 16 (v4.12n) as part of the monthly release batch; the base is recounted each run until the month is published.",
+   "resolve_rule": "Census advance monthly retail and food services sales for February 2027 (Mar 16, 2027): one-month change above 0.0%.",
+   "previous_forecast": null,
+   "change_points": null,
+   "trend": [
+    {
+     "t": "2026-12-16 21:04",
+     "p": 0.75,
+     "model": "v4.12m"
+    }
+   ]
+  },
+  {
+   "id": "S44",
+   "horizon": "2 months",
+   "resolves_by": "2027-02-05",
+   "question": "US payrolls rise by 100,000 or more in January (Feb 5 release)",
+   "forecast": 0.292,
+   "range_low": 0.216,
+   "range_high": 0.381,
+   "base_rate": 0.292,
+   "market": null,
+   "market_role": null,
+   "market_source": null,
+   "basis": "base rate",
+   "status": "open",
+   "outcome": null,
+   "reasoning": "No lens adjustment: a scheduled data release with no specific reason to depart from the base rate. Added Dec 16 (v4.12n) as part of the monthly release batch; the base is recounted each run from current FRED data (revised figures, while the question scores the first print).",
+   "resolve_rule": "BLS Employment Situation for January 2027, published Feb 5, 2027: total nonfarm payroll employment change, first print, is +100,000 or more.",
+   "previous_forecast": null,
+   "change_points": null,
+   "trend": [
+    {
+     "t": "2026-12-16 21:04",
+     "p": 0.2917,
+     "model": "v4.12m"
+    }
+   ]
+  },
+  {
+   "id": "S45",
+   "horizon": "3 months",
+   "resolves_by": "2027-03-05",
+   "question": "US payrolls rise by 100,000 or more in February (Mar 5 release)",
+   "forecast": 0.292,
+   "range_low": 0.216,
+   "range_high": 0.381,
+   "base_rate": 0.292,
+   "market": null,
+   "market_role": null,
+   "market_source": null,
+   "basis": "base rate",
+   "status": "open",
+   "outcome": null,
+   "reasoning": "No lens adjustment: a scheduled data release with no specific reason to depart from the base rate. Added Dec 16 (v4.12n) as part of the monthly release batch; the base is recounted each run from current FRED data (revised figures, while the question scores the first print).",
+   "resolve_rule": "BLS Employment Situation for February 2027, published Mar 5, 2027: total nonfarm payroll employment change, first print, is +100,000 or more.",
+   "previous_forecast": null,
+   "change_points": null,
+   "trend": [
+    {
+     "t": "2026-12-16 21:04",
+     "p": 0.2917,
+     "model": "v4.12m"
+    }
+   ]
+  },
+  {
    "id": "S11",
    "horizon": "1 month",
    "resolves_by": "2026-12-17",
@@ -2812,8 +3026,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "The Bank of England's MPC announces an increase in Bank Rate at its December 2026 meeting.",
-   "previous_forecast": 0.765,
-   "change_points": 0.5,
+   "previous_forecast": 0.77,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -3491,8 +3705,8 @@
    "outcome": null,
    "reasoning": "Energy -0.2: oil and gasoline fell sharply in November (Brent -23% on October's average), which eases headline inflation and the case for a second consecutive hike.",
    "resolve_rule": "The FOMC announces an increase in the federal funds target range at its January 2027 meeting.",
-   "previous_forecast": 0.742,
-   "change_points": 2.1,
+   "previous_forecast": 0.763,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -4374,8 +4588,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "The last FRED DCOILBRENTEU observation dated on or before Dec 31, 2026 is 90.00 or higher.",
-   "previous_forecast": 0.909,
-   "change_points": -77.8,
+   "previous_forecast": 0.131,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -4842,8 +5056,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "The last FRED BAMLH0A0HYM2 observation dated on or before Dec 31, 2026 is 3.50 or higher.",
-   "previous_forecast": 0.947,
-   "change_points": 2.5,
+   "previous_forecast": 0.972,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -5245,8 +5459,8 @@
    "outcome": null,
    "reasoning": "Game -0.8 and leaders -0.8: no visible build-up for a ground invasion, Trump calls strikes 'quite unlikely' after the midterms, and holding territory is far beyond raids. Empire +0.5: overstretched hegemons do take this kind of gamble. The market proxy (invasion before 2027) is broader on action and shorter on time.",
    "resolve_rule": "US ground forces enter and hold Iranian territory beyond a raid (more than 7 days) between Nov 18, 2026 and Mar 31, 2027.",
-   "previous_forecast": 0.051,
-   "change_points": 0.1,
+   "previous_forecast": 0.052,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -6104,8 +6318,8 @@
    "outcome": null,
    "reasoning": "Energy +0.3 (oil shock from Hormuz) and capital +0.2 (5% 10-year yields, Fed hiking). Polymarket's 'US recession by end of 2027' uses the same test and trades at 30.5%, below the model's view.",
    "resolve_rule": "BEA reports two consecutive negative quarters of real GDP (advance estimates count), or NBER dates a peak, with the recession (or the first of the two negative quarters) starting between Nov 18, 2026 and Nov 17, 2027; quarters or recessions that began before then do not count.",
-   "previous_forecast": 0.363,
-   "change_points": 0.4,
+   "previous_forecast": 0.367,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -6607,8 +6821,8 @@
    "outcome": null,
    "reasoning": "Leaders +0.8: Democrats take the House in January and Jeffries has backed impeaching Hegseth; on Nov 10 the lame-duck House voted 211-204 to send Massie's eight articles to committee, with 11 Democrats absent, and Democrats say they will try again. Game +0.4: removing a cabinet member is cheaper than impeaching the president; Mayorkas (2024) was impeached on a second vote. Markets: impeached by Jun 30, 2027 at 65.5% (thin, about $1.9k liquidity); out as Defense Secretary by Dec 31 at 15.5%.",
    "resolve_rule": "The House impeaches Hegseth, or he resigns or is removed, between Nov 18, 2026 and Nov 17, 2027.",
-   "previous_forecast": 0.71,
-   "change_points": 0.2,
+   "previous_forecast": 0.712,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -6931,8 +7145,8 @@
    "outcome": null,
    "reasoning": "Capital +0.2: CFO Sarah Friar told staff on Aug 19 that OpenAI will be a public company in 2027 or sooner (CNBC); its June 2026 filing was confidential, which does not count here. The question counts a public filing, which comes before a listing, so it should not sit below the market's 75% for listing by end-2027 without a reason; v3.8 applies that bound.",
    "resolve_rule": "OpenAI publicly files a registration statement (S-1 or equivalent made public) or its shares list on an exchange, between Nov 18, 2026 and Nov 17, 2027.",
-   "previous_forecast": 0.664,
-   "change_points": 3.2,
+   "previous_forecast": 0.696,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -10654,7 +10868,7 @@
  "scenarios": [
   {
    "name": "Muddle-through (no invasion, no recession, no 30% Nasdaq crash, no Taiwan move, no default)",
-   "probability": 0.431,
+   "probability": 0.43,
    "questions": "Y1, Y8, Y6, Y10, Y11"
   },
   {
@@ -10664,17 +10878,17 @@
   },
   {
    "name": "Suez outcome without a formal deal (fee regime, no signed agreement)",
-   "probability": 0.238,
+   "probability": 0.236,
    "questions": "Y3, Y2"
   },
   {
    "name": "Escalation shock (ground invasion, or oil stays high with a recession)",
-   "probability": 0.17,
+   "probability": 0.169,
    "questions": "Y1, Y4, Y8"
   },
   {
    "name": "AI/market bust (Nasdaq -20% with a recession or Fed cuts)",
-   "probability": 0.438,
+   "probability": 0.437,
    "questions": "Y7, Y8, Y5"
   }
  ],
@@ -12629,7 +12843,7 @@
   }
  ],
  "audit": {
-  "at": "2026-12-16T19:41:00+00:00",
+  "at": "2026-12-16T21:03:57+00:00",
   "flaws": 0,
   "checks": [
    {
@@ -13113,8 +13327,8 @@
    {
     "id": "S33",
     "question": "US industrial production rises in December (first estimate, Jan 15 release)",
-    "model": 0.667,
-    "base": 0.667,
+    "model": 0.625,
+    "base": 0.625,
     "market": null,
     "market_blended": false,
     "by": "2027-01-15"
@@ -13145,6 +13359,78 @@
     "market": null,
     "market_blended": false,
     "by": "2027-03-17"
+   },
+   {
+    "id": "S38",
+    "question": "US industrial production rises in January (first estimate, Feb 17 release)",
+    "model": 0.625,
+    "base": 0.625,
+    "market": null,
+    "market_blended": false,
+    "by": "2027-02-17"
+   },
+   {
+    "id": "S39",
+    "question": "US retail sales rise in January (advance estimate, Feb 17 release)",
+    "model": 0.75,
+    "base": 0.75,
+    "market": null,
+    "market_blended": false,
+    "by": "2027-02-17"
+   },
+   {
+    "id": "S40",
+    "question": "US unemployment rate for February 2027 is 4.2% or higher (Mar 5 release)",
+    "model": 0.2014,
+    "base": 0.2014,
+    "market": null,
+    "market_blended": false,
+    "by": "2027-03-05"
+   },
+   {
+    "id": "S41",
+    "question": "February 2027 headline CPI rises 0.3% or more on the month (Mar 10 release)",
+    "model": 0.625,
+    "base": 0.625,
+    "market": null,
+    "market_blended": false,
+    "by": "2027-03-10"
+   },
+   {
+    "id": "S42",
+    "question": "US industrial production rises in February (first estimate, Mar 15 release)",
+    "model": 0.625,
+    "base": 0.625,
+    "market": null,
+    "market_blended": false,
+    "by": "2027-03-15"
+   },
+   {
+    "id": "S43",
+    "question": "US retail sales rise in February (advance estimate, Mar 16 release)",
+    "model": 0.75,
+    "base": 0.75,
+    "market": null,
+    "market_blended": false,
+    "by": "2027-03-16"
+   },
+   {
+    "id": "S44",
+    "question": "US payrolls rise by 100,000 or more in January (Feb 5 release)",
+    "model": 0.2917,
+    "base": 0.2917,
+    "market": null,
+    "market_blended": false,
+    "by": "2027-02-05"
+   },
+   {
+    "id": "S45",
+    "question": "US payrolls rise by 100,000 or more in February (Mar 5 release)",
+    "model": 0.2917,
+    "base": 0.2917,
+    "market": null,
+    "market_blended": false,
+    "by": "2027-03-05"
    },
    {
     "id": "S11",
@@ -16811,7 +17097,7 @@
   "gate": "A contract counts as a usable price only with a spread of at most 5 points and, when its order book was read, at least $5,000 resting at both the best bid and the best ask (else total liquidity of at least $5,000). Thin contracts get weight 0.1.",
   "weights": "Pooled with the model in log-odds: exact and liquid 0.5, exact but thin quotes 0.35, same test 0.35, proxy 0.2, option-implied 0.2, failing the gate 0.1.",
   "summary": {
-   "contracts": 50,
+   "contracts": 51,
    "usable": 1,
    "thin": 33,
    "linked_questions": 12,
@@ -17668,6 +17954,23 @@
     "top_of_book_ask_usd": 5497.66,
     "quality": "thin",
     "read_at": "2026-12-16T20:01:37Z",
+    "venue": "Kalshi"
+   },
+   {
+    "label": "Kalshi: December core CPI above 0.2%",
+    "theme": "Macro",
+    "deadline": "2027-01-13",
+    "linked_question": "S37",
+    "status": "awaiting first read",
+    "price": null,
+    "bid": null,
+    "ask": null,
+    "spread": null,
+    "liquidity": null,
+    "top_of_book_bid_usd": null,
+    "top_of_book_ask_usd": null,
+    "quality": "n/a",
+    "read_at": "2026-12-16T20:01:36Z",
     "venue": "Kalshi"
    }
   ],
