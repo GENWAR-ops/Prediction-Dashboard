@@ -1,7 +1,7 @@
 {
  "schema": "five-lens-feed/1",
- "generated_at": "2026-12-16T21:17:04+00:00",
- "model_version": "v4.12m",
+ "generated_at": "2026-12-16T21:17:37+00:00",
+ "model_version": "v4.12n",
  "run_date": "2026-12-16",
  "dashboard_url": "https://genwar-ops.github.io/Prediction-Dashboard/",
  "note": "Probabilities are 0-1. range_low/high is the model's own judgment range. change_points compares with the previously published feed. Not investment advice.",
@@ -3024,8 +3024,8 @@
    "outcome": null,
    "reasoning": "Market-linked like S01-S07: added Dec 16 (v4.12n) once the data job had read its Kalshi contract, so its first forecast is the anchored price; the base below is the recounted history, kept beside it.",
    "resolve_rule": "BLS CPI release for December 2026 (Jan 13, 2027): seasonally adjusted CPI for all items less food and energy, one-month change as published (one decimal), is 0.3% or more.",
-   "previous_forecast": null,
-   "change_points": null,
+   "previous_forecast": 0.175,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-12-16 21:16",
@@ -3051,8 +3051,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "The Bank of England's MPC announces an increase in Bank Rate at its December 2026 meeting.",
-   "previous_forecast": 0.77,
-   "change_points": -0.5,
+   "previous_forecast": 0.765,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -6348,8 +6348,8 @@
    "outcome": null,
    "reasoning": "Energy +0.3 (oil shock from Hormuz) and capital +0.2 (5% 10-year yields, Fed hiking). Polymarket's 'US recession by end of 2027' uses the same test and trades at 30.5%, below the model's view.",
    "resolve_rule": "BEA reports two consecutive negative quarters of real GDP (advance estimates count), or NBER dates a peak, with the recession (or the first of the two negative quarters) starting between Nov 18, 2026 and Nov 17, 2027; quarters or recessions that began before then do not count.",
-   "previous_forecast": 0.367,
-   "change_points": -0.1,
+   "previous_forecast": 0.366,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -7180,8 +7180,8 @@
    "outcome": null,
    "reasoning": "Capital +0.2: CFO Sarah Friar told staff on Aug 19 that OpenAI will be a public company in 2027 or sooner (CNBC); its June 2026 filing was confidential, which does not count here. The question counts a public filing, which comes before a listing, so it should not sit below the market's 75% for listing by end-2027 without a reason; v3.8 applies that bound.",
    "resolve_rule": "OpenAI publicly files a registration statement (S-1 or equivalent made public) or its shares list on an exchange, between Nov 18, 2026 and Nov 17, 2027.",
-   "previous_forecast": 0.696,
-   "change_points": 0.2,
+   "previous_forecast": 0.698,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -16555,7 +16555,7 @@
    },
    "verified": true
   },
-  "generated_at": "2026-12-16T21:14:49Z"
+  "generated_at": "2026-12-16T21:17:21Z"
  },
  "guide": {
   "title": "User guide",
