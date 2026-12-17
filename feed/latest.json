@@ -1,20 +1,16 @@
 {
  "schema": "five-lens-feed/1",
- "generated_at": "2026-12-17T13:17:24+00:00",
+ "generated_at": "2026-12-17T13:27:53+00:00",
  "model_version": "v4.12n",
  "run_date": "2026-12-17",
  "dashboard_url": "https://genwar-ops.github.io/Prediction-Dashboard/",
  "note": "Probabilities are 0-1. range_low/high is the model's own judgment range. change_points compares with the previously published feed. Not investment advice.",
  "summary": {
   "questions": 111,
-  "resolved": 23,
-  "open": 88,
+  "resolved": 24,
+  "open": 87,
   "moved_1pt_or_more": [
-   "S07",
-   "S37",
-   "S11",
-   "S22",
-   "Y14"
+   "S10"
   ]
  },
  "forecasts": [
@@ -1660,8 +1656,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "BLS Employment Situation for December 2026, published Jan 8, 2027: unemployment rate (U-3, seasonally adjusted) is 4.2% or higher.",
-   "previous_forecast": 0.07,
-   "change_points": 0.5,
+   "previous_forecast": 0.075,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -1807,8 +1803,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "BLS Employment Situation for December 2026, published Jan 8, 2027: total nonfarm payroll change, first print, is +100,000 or more.",
-   "previous_forecast": 0.4,
-   "change_points": -1.0,
+   "previous_forecast": 0.39,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -2036,20 +2032,20 @@
    "horizon": "1 month",
    "resolves_by": "2026-12-17",
    "question": "ECB raises its rates at the December 2026 meeting",
-   "forecast": 0.99,
-   "range_low": 0.978,
-   "range_high": 0.995,
-   "base_rate": 0.99,
+   "forecast": 0.98,
+   "range_low": 0.97,
+   "range_high": 0.987,
+   "base_rate": 0.98,
    "market": 0.998,
    "market_role": "benchmark",
    "market_source": "Polymarket ecb-interest-rates-december-2026 (2026-12-17T11:51:54Z). Any increase.",
    "basis": "market-anchored",
-   "status": "open",
-   "outcome": null,
+   "status": "resolved",
+   "outcome": "yes",
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "The ECB announces an increase in its key interest rates at its December 2026 monetary policy meeting.",
    "previous_forecast": 0.99,
-   "change_points": 0.0,
+   "change_points": -1.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -3080,8 +3076,8 @@
    "outcome": null,
    "reasoning": "Market-linked like S01-S07: added Dec 16 (v4.12n) once the data job had read its Kalshi contract, so its first forecast is the anchored price; the base below is the recounted history, kept beside it.",
    "resolve_rule": "BLS CPI release for December 2026 (Jan 13, 2027): seasonally adjusted CPI for all items less food and energy, one-month change as published (one decimal), is 0.3% or more.",
-   "previous_forecast": 0.458,
-   "change_points": -27.8,
+   "previous_forecast": 0.18,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-12-16 21:16",
@@ -3117,8 +3113,8 @@
    "outcome": "no",
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "The Bank of England's MPC announces an increase in Bank Rate at its December 2026 meeting.",
-   "previous_forecast": 0.851,
-   "change_points": -12.1,
+   "previous_forecast": 0.73,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -5314,8 +5310,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "FRED CBBTCUSD (Coinbase) on Dec 31, 2026 is 60,000 or higher.",
-   "previous_forecast": 0.088,
-   "change_points": -5.8,
+   "previous_forecast": 0.03,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -5610,8 +5606,8 @@
    "outcome": null,
    "reasoning": "Game -0.8 and leaders -0.8: no visible build-up for a ground invasion, Trump calls strikes 'quite unlikely' after the midterms, and holding territory is far beyond raids. Empire +0.5: overstretched hegemons do take this kind of gamble. The market proxy (invasion before 2027) is broader on action and shorter on time.",
    "resolve_rule": "US ground forces enter and hold Iranian territory beyond a raid (more than 7 days) between Nov 18, 2026 and Mar 31, 2027.",
-   "previous_forecast": 0.052,
-   "change_points": -0.1,
+   "previous_forecast": 0.051,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -6489,8 +6485,8 @@
    "outcome": null,
    "reasoning": "Energy +0.3 (oil shock from Hormuz) and capital +0.2 (5% 10-year yields, Fed hiking). Polymarket's 'US recession by end of 2027' uses the same test and trades at 30.5%, below the model's view.",
    "resolve_rule": "BEA reports two consecutive negative quarters of real GDP (advance estimates count), or NBER dates a peak, with the recession (or the first of the two negative quarters) starting between Nov 18, 2026 and Nov 17, 2027; quarters or recessions that began before then do not count.",
-   "previous_forecast": 0.366,
-   "change_points": -0.3,
+   "previous_forecast": 0.363,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -7017,8 +7013,8 @@
    "outcome": null,
    "reasoning": "Leaders +0.8: Democrats take the House in January and Jeffries has backed impeaching Hegseth; on Nov 10 the lame-duck House voted 211-204 to send Massie's eight articles to committee, with 11 Democrats absent, and Democrats say they will try again. Game +0.4: removing a cabinet member is cheaper than impeaching the president; Mayorkas (2024) was impeached on a second vote. Markets: impeached by Jun 30, 2027 at 65.5% (thin, about $1.9k liquidity); out as Defense Secretary by Dec 31 at 15.5%.",
    "resolve_rule": "The House impeaches Hegseth, or he resigns or is removed, between Nov 18, 2026 and Nov 17, 2027.",
-   "previous_forecast": 0.711,
-   "change_points": 0.1,
+   "previous_forecast": 0.712,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -7341,8 +7337,8 @@
    "outcome": null,
    "reasoning": "Capital +0.2: CFO Sarah Friar told staff on Aug 19 that OpenAI will be a public company in 2027 or sooner (CNBC); its June 2026 filing was confidential, which does not count here. The question counts a public filing, which comes before a listing, so it should not sit below the market's 75% for listing by end-2027 without a reason; v3.8 applies that bound.",
    "resolve_rule": "OpenAI publicly files a registration statement (S-1 or equivalent made public) or its shares list on an exchange, between Nov 18, 2026 and Nov 17, 2027.",
-   "previous_forecast": 0.734,
-   "change_points": 1.4,
+   "previous_forecast": 0.748,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -13233,34 +13229,34 @@
  },
  "learning": {
   "summary": {
-   "resolved": 23,
-   "brier": 0.1286,
-   "log_loss": 0.3936,
-   "base_rate_brier": 0.1509,
-   "right_side": 20,
+   "resolved": 24,
+   "brier": 0.1232,
+   "log_loss": 0.378,
+   "base_rate_brier": 0.1446,
+   "right_side": 21,
    "deadline_dates": 11,
-   "brier_by_date": 0.1099,
-   "time_avg_brier": 0.1134,
-   "note": "About 109 independent resolutions are needed before a 0.05 Brier gap means skill; 23 resolved so far, on 11 separate deadline dates. Questions settled together by the same events are not independent, so the number of dates, not the number of questions, is the fairer count."
+   "brier_by_date": 0.1052,
+   "time_avg_brier": 0.1087,
+   "note": "About 109 independent resolutions are needed before a 0.05 Brier gap means skill; 24 resolved so far, on 11 separate deadline dates. Questions settled together by the same events are not independent, so the number of dates, not the number of questions, is the fairer count."
   },
   "baselines": {
    "base_rate_only": {
-    "n": 23,
-    "model_brier": 0.1286,
-    "baseline_brier": 0.1509,
-    "model_minus_baseline": -0.0223,
+    "n": 24,
+    "model_brier": 0.1232,
+    "baseline_brier": 0.1446,
+    "model_minus_baseline": -0.0214,
     "skill": 0.148,
     "model_better": 10,
     "baseline_better": 3
    },
    "market_only": {
-    "n": 8,
-    "model_brier": 0.1576,
-    "baseline_brier": 0.1667,
-    "model_minus_baseline": -0.0091,
+    "n": 9,
+    "model_brier": 0.1401,
+    "baseline_brier": 0.1482,
+    "model_minus_baseline": -0.0081,
     "skill": 0.055,
     "model_better": 4,
-    "baseline_better": 3
+    "baseline_better": 4
    },
    "note": "Each baseline uses the value recorded with the question's first forecast (base rates frozen from Nov 19; earlier ones use the question's stated base). Negative model_minus_baseline means the model beat that baseline. Open questions show all three numbers in the table below until they resolve."
   },
@@ -13493,15 +13489,6 @@
     "market": null,
     "market_blended": false,
     "by": "2027-01-08"
-   },
-   {
-    "id": "S10",
-    "question": "ECB raises its rates at the December 2026 meeting",
-    "model": 0.99,
-    "base": 0.99,
-    "market": 0.998,
-    "market_blended": false,
-    "by": "2026-12-17"
    },
    {
     "id": "S25",
@@ -14871,6 +14858,32 @@
     },
     "time_avg_brier": 0.6389,
     "deadline": "2026-12-17"
+   },
+   {
+    "id": "S10",
+    "question": "ECB raises its rates at the December 2026 meeting",
+    "first_forecast": 0.98,
+    "first_at": "2026-11-19T03:33:57+00:00",
+    "outcome": 1,
+    "resolved_at": "2026-12-17T13:27:28+00:00",
+    "source": "ECB monetary policy decision Dec 17, 2026: key rates raised 25 bp (deposit facility 2.50% -> 2.75%), as reported by AP (via WSLS, 2026-12-17T13:17Z) and StockAnalysis (13:18Z, citing the ECB press release ecb.mp261217)",
+    "brier": 0.0004,
+    "log_loss": 0.0202,
+    "call": "right side",
+    "base_rate": 0.98,
+    "base_brier": 0.0004,
+    "base_frozen": true,
+    "market": 0.983,
+    "market_brier": 0.0003,
+    "basis": "market-anchored",
+    "horizon": "1 month",
+    "lens_right": {},
+    "rivals": {
+     "author_a_r1": 0.0049,
+     "author_c_r1": 0.0625
+    },
+    "time_avg_brier": 0.0004,
+    "deadline": "2026-12-17"
    }
   ],
   "lens_direction": [
@@ -14973,11 +14986,11 @@
    },
    {
     "bin": "90-100%",
-    "n": 4,
-    "mean_forecast": 0.9456,
+    "n": 5,
+    "mean_forecast": 0.9525,
     "observed": 1.0,
     "interval90": [
-     0.596,
+     0.649,
      1.0
     ],
     "status": "not enough resolutions"
@@ -15007,9 +15020,9 @@
    },
    {
     "basis": "market-anchored",
-    "n": 8,
-    "brier": 0.2024,
-    "base_rate_brier": 0.2024,
+    "n": 9,
+    "brier": 0.1799,
+    "base_rate_brier": 0.1799,
     "status": "not enough resolutions"
    }
   ],
@@ -15034,9 +15047,9 @@
    },
    {
     "rival": "author_a_r1",
-    "n": 17,
-    "rival_brier": 0.2527,
-    "model_brier": 0.1465
+    "n": 18,
+    "rival_brier": 0.2389,
+    "model_brier": 0.1384
    },
    {
     "rival": "author_a_v1",
@@ -15058,9 +15071,9 @@
    },
    {
     "rival": "author_c_r1",
-    "n": 18,
-    "rival_brier": 0.2198,
-    "model_brier": 0.1473
+    "n": 19,
+    "rival_brier": 0.2115,
+    "model_brier": 0.1396
    },
    {
     "rival": "outside_d",
