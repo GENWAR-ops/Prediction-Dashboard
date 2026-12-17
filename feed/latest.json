@@ -1,6 +1,6 @@
 {
  "schema": "five-lens-feed/1",
- "generated_at": "2026-12-17T18:34:41+00:00",
+ "generated_at": "2026-12-17T18:35:51+00:00",
  "model_version": "v4.12o",
  "run_date": "2026-12-17",
  "dashboard_url": "https://genwar-ops.github.io/Prediction-Dashboard/",
@@ -10,15 +10,6 @@
   "resolved": 24,
   "open": 87,
   "moved_1pt_or_more": [
-   "S06",
-   "S07",
-   "S25",
-   "S35",
-   "S36",
-   "S37",
-   "S13",
-   "S19",
-   "S23",
    "K04"
   ]
  },
@@ -1665,8 +1656,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "BLS Employment Situation for December 2026, published Jan 8, 2027: unemployment rate (U-3, seasonally adjusted) is 4.2% or higher.",
-   "previous_forecast": 0.075,
-   "change_points": -1.0,
+   "previous_forecast": 0.065,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -1822,8 +1813,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "BLS Employment Situation for December 2026, published Jan 8, 2027: total nonfarm payroll change, first print, is +100,000 or more.",
-   "previous_forecast": 0.39,
-   "change_points": -5.7,
+   "previous_forecast": 0.333,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -2340,8 +2331,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled policy decision with a deep market and no specific reason to depart from it. Added so the short-range set does not run dry after December.",
    "resolve_rule": "The FOMC statement of Jan 27, 2027 announces an increase in the target range for the federal funds rate.",
-   "previous_forecast": 0.797,
-   "change_points": 4.0,
+   "previous_forecast": 0.837,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-12-10 12:06",
@@ -2702,8 +2693,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate. Added Dec 13 (v4.12k) so the short-range set keeps resolving through March 2027.",
    "resolve_rule": "The last FRED DEXJPUS observation dated on or before Mar 31, 2027 is 160.00 or higher.",
-   "previous_forecast": 0.6,
-   "change_points": -0.6,
+   "previous_forecast": 0.594,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-12-13 22:43",
@@ -2835,8 +2826,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data question with no specific reason to depart from the base rate. Added Dec 16 (v4.12m) so the short-range set keeps resolving through the winter. Market-linked like S01-S07: the base rate here ignores this month's energy prices, which the market prices.",
    "resolve_rule": "BLS CPI release for December 2026 (scheduled Jan 13, 2027): seasonally adjusted all-items CPI, one-month change as published (one decimal), is 0.0% or lower.",
-   "previous_forecast": 0.885,
-   "change_points": -1.0,
+   "previous_forecast": 0.875,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-12-16 01:54",
@@ -2882,8 +2873,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data question with no specific reason to depart from the base rate. Added Dec 16 (v4.12m) so the short-range set keeps resolving through the winter. A larger hike is a separate contract (about 1.5% on Dec 16) and does not count.",
    "resolve_rule": "The FOMC statement of Mar 17, 2027 announces an increase of exactly 25 basis points in the target range for the federal funds rate.",
-   "previous_forecast": 0.565,
-   "change_points": 4.0,
+   "previous_forecast": 0.605,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-12-16 01:43",
@@ -3130,8 +3121,8 @@
    "outcome": null,
    "reasoning": "Market-linked like S01-S07: added Dec 16 (v4.12n) once the data job had read its Kalshi contract, so its first forecast is the anchored price; the base below is the recounted history, kept beside it.",
    "resolve_rule": "BLS CPI release for December 2026 (Jan 13, 2027): seasonally adjusted CPI for all items less food and energy, one-month change as published (one decimal), is 0.3% or more.",
-   "previous_forecast": 0.18,
-   "change_points": 4.5,
+   "previous_forecast": 0.225,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-12-16 21:16",
@@ -3886,8 +3877,8 @@
    "outcome": null,
    "reasoning": "Energy -0.2: oil and gasoline fell sharply in November (Brent -23% on October's average), which eases headline inflation and the case for a second consecutive hike.",
    "resolve_rule": "The FOMC announces an increase in the federal funds target range at its January 2027 meeting.",
-   "previous_forecast": 0.763,
-   "change_points": 4.4,
+   "previous_forecast": 0.807,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -5023,8 +5014,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "The last FRED DEXJPUS observation dated on or before Dec 31, 2026 is 160.00 or higher.",
-   "previous_forecast": 0.695,
-   "change_points": 2.7,
+   "previous_forecast": 0.722,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -5272,8 +5263,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "The last FRED BAMLH0A0HYM2 observation dated on or before Dec 31, 2026 is 3.50 or higher.",
-   "previous_forecast": 0.972,
-   "change_points": -0.2,
+   "previous_forecast": 0.97,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -5576,8 +5567,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "Freddie Mac PMMS 30-year fixed rate (FRED MORTGAGE30US), last reading dated in 2026, is 7.00 or higher.",
-   "previous_forecast": 0.941,
-   "change_points": -2.2,
+   "previous_forecast": 0.919,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -5643,8 +5634,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "DOL weekly claims (FRED ICSA, seasonally adjusted) for any week ending Dec 5, 12, 19 or 26, 2026, as first reported in the original DOL release (not later revised FRED values), is 225,000 or more.",
-   "previous_forecast": 0.012,
-   "change_points": -0.2,
+   "previous_forecast": 0.01,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -7431,8 +7422,8 @@
    "outcome": null,
    "reasoning": "Capital +0.2: CFO Sarah Friar told staff on Aug 19 that OpenAI will be a public company in 2027 or sooner (CNBC); its June 2026 filing was confidential, which does not count here. The question counts a public filing, which comes before a listing, so it should not sit below the market's 75% for listing by end-2027 without a reason; v3.8 applies that bound.",
    "resolve_rule": "OpenAI publicly files a registration statement (S-1 or equivalent made public) or its shares list on an exchange, between Nov 18, 2026 and Nov 17, 2027.",
-   "previous_forecast": 0.748,
-   "change_points": 0.7,
+   "previous_forecast": 0.755,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -10489,10 +10480,10 @@
    "horizon": "1 month",
    "resolves_by": "2027-01-05",
    "question": "NVD lists 125,000 or more CVEs published in calendar 2026",
-   "forecast": 0.5,
-   "range_low": 0.401,
-   "range_high": 0.599,
-   "base_rate": 0.5,
+   "forecast": 0.958,
+   "range_low": 0.939,
+   "range_high": 0.972,
+   "base_rate": 0.958,
    "market": null,
    "market_role": null,
    "market_source": null,
@@ -10501,8 +10492,8 @@
    "outcome": null,
    "reasoning": "Rule-based base rate from the NVD feed: the remaining days of 2026 are projected at the current month's daily pace, with each later month changed by one of the observed month-to-month changes in daily pace since February 2025; the base is the share of those changes that would reach 125,000 (Laplace). The 2026 rise is steep (October 17,481 against 4,389 a year earlier), so the projection carries that momentum; a holiday slowdown or a backlog cleanup would move it either way.",
    "resolve_rule": "Sum over the twelve months of 2026 of NVD API 2.0 totalResults for CVEs by published date (pubStartDate/pubEndDate, one query per month, rejected records not excluded), as read on or after Jan 5, 2027. 125,000 or more is Yes.",
-   "previous_forecast": 0.958,
-   "change_points": -45.8,
+   "previous_forecast": 0.5,
+   "change_points": 45.8,
    "trend": [
     {
      "t": "2026-11-20 16:48",
@@ -10558,6 +10549,11 @@
      "t": "2026-12-17 18:28",
      "p": 0.5,
      "model": "v4.12n"
+    },
+    {
+     "t": "2026-12-17 18:35",
+     "p": 0.9583,
+     "model": "v4.12o"
     }
    ]
   },
@@ -13199,7 +13195,7 @@
   }
  ],
  "audit": {
-  "at": "2026-12-17T18:34:07+00:00",
+  "at": "2026-12-17T18:34:47+00:00",
   "flaws": 0,
   "checks": [
    {
@@ -14313,8 +14309,8 @@
    {
     "id": "K04",
     "question": "NVD lists 125,000 or more CVEs published in calendar 2026",
-    "model": 0.5,
-    "base": 0.5,
+    "model": 0.9583,
+    "base": 0.9583,
     "market": null,
     "market_blended": false,
     "by": "2027-01-05"
