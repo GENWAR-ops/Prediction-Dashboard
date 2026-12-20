@@ -1,6 +1,6 @@
 {
  "schema": "five-lens-feed/1",
- "generated_at": "2026-12-20T12:10:32+00:00",
+ "generated_at": "2026-12-20T18:12:31+00:00",
  "model_version": "v4.12p",
  "run_date": "2026-12-20",
  "dashboard_url": "https://genwar-ops.github.io/Prediction-Dashboard/",
@@ -9,9 +9,7 @@
   "questions": 111,
   "resolved": 27,
   "open": 84,
-  "moved_1pt_or_more": [
-   "S07"
-  ]
+  "moved_1pt_or_more": []
  },
  "forecasts": [
   {
@@ -1656,8 +1654,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "BLS Employment Situation for December 2026, published Jan 8, 2027: unemployment rate (U-3, seasonally adjusted) is 4.2% or higher.",
-   "previous_forecast": 0.055,
-   "change_points": -0.5,
+   "previous_forecast": 0.05,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -1873,8 +1871,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled data or price question with no specific reason to depart from the base rate or the market. Added to measure calibration and the two baselines quickly.",
    "resolve_rule": "BLS Employment Situation for December 2026, published Jan 8, 2027: total nonfarm payroll change, first print, is +100,000 or more.",
-   "previous_forecast": 0.333,
-   "change_points": 2.2,
+   "previous_forecast": 0.355,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -3316,8 +3314,8 @@
    "outcome": null,
    "reasoning": "Market-linked like S01-S07: added Dec 16 (v4.12n) once the data job had read its Kalshi contract, so its first forecast is the anchored price; the base below is the recounted history, kept beside it.",
    "resolve_rule": "BLS CPI release for December 2026 (Jan 13, 2027): seasonally adjusted CPI for all items less food and energy, one-month change as published (one decimal), is 0.3% or more.",
-   "previous_forecast": 0.24,
-   "change_points": -0.5,
+   "previous_forecast": 0.235,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-12-16 21:16",
@@ -7877,8 +7875,8 @@
    "outcome": null,
    "reasoning": "Capital +0.2: CFO Sarah Friar told staff on Aug 19 that OpenAI will be a public company in 2027 or sooner (CNBC); its June 2026 filing was confidential, which does not count here. The question counts a public filing, which comes before a listing, so it should not sit below the market's 75% for listing by end-2027 without a reason; v3.8 applies that bound.",
    "resolve_rule": "OpenAI publicly files a registration statement (S-1 or equivalent made public) or its shares list on an exchange, between Nov 18, 2026 and Nov 17, 2027.",
-   "previous_forecast": 0.817,
-   "change_points": -0.1,
+   "previous_forecast": 0.816,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -12288,10 +12286,10 @@
      "kind": "data",
      "id": "DGS10",
      "label": "10-year yield (%)",
-     "value": 4.9,
-     "as_of": "2026-12-16",
-     "change_6m": 0.49,
-     "window_start": "2026-06-24"
+     "value": 4.99,
+     "as_of": "2026-12-17",
+     "change_6m": 0.59,
+     "window_start": "2026-06-25"
     },
     {
      "kind": "forecast",
@@ -12305,10 +12303,10 @@
      "kind": "data",
      "id": "DGS10",
      "label": "10-year yield (%)",
-     "value": 4.9,
-     "as_of": "2026-12-16",
-     "change_6m": 0.49,
-     "window_start": "2026-06-24"
+     "value": 4.99,
+     "as_of": "2026-12-17",
+     "change_6m": 0.59,
+     "window_start": "2026-06-25"
     },
     {
      "kind": "forecast",
@@ -12322,10 +12320,10 @@
      "kind": "data",
      "id": "DGS10",
      "label": "10-year yield (%)",
-     "value": 4.9,
-     "as_of": "2026-12-16",
-     "change_6m": 0.49,
-     "window_start": "2026-06-24"
+     "value": 4.99,
+     "as_of": "2026-12-17",
+     "change_6m": 0.59,
+     "window_start": "2026-06-25"
     },
     {
      "kind": "forecast",
@@ -12365,10 +12363,10 @@
      "kind": "data",
      "id": "T10Y3M",
      "label": "10y-3m curve (pts)",
-     "value": 0.59,
-     "as_of": "2026-12-17",
-     "change_6m": 0.03,
-     "window_start": "2026-06-25"
+     "value": 0.56,
+     "as_of": "2026-12-18",
+     "change_6m": 0.01,
+     "window_start": "2026-06-26"
     }
    ],
    "11": [
@@ -12426,10 +12424,10 @@
      "kind": "data",
      "id": "DGS10",
      "label": "10-year yield (%)",
-     "value": 4.9,
-     "as_of": "2026-12-16",
-     "change_6m": 0.49,
-     "window_start": "2026-06-24"
+     "value": 4.99,
+     "as_of": "2026-12-17",
+     "change_6m": 0.59,
+     "window_start": "2026-06-25"
     },
     {
      "kind": "forecast",
@@ -12516,10 +12514,10 @@
      "kind": "data",
      "id": "DGS10",
      "label": "10-year yield (%)",
-     "value": 4.9,
-     "as_of": "2026-12-16",
-     "change_6m": 0.49,
-     "window_start": "2026-06-24"
+     "value": 4.99,
+     "as_of": "2026-12-17",
+     "change_6m": 0.59,
+     "window_start": "2026-06-25"
     },
     {
      "kind": "forecast",
@@ -12678,7 +12676,7 @@
      "yoy_pct": -4.29
     }
    },
-   "dgs10": 4.9,
+   "dgs10": 4.99,
    "substitution": {
     "state": "MIXED",
     "rule": "HIGH if productivity >= +1.0% a year and utility output > 0%; LOW if both miss; otherwise MIXED",
@@ -12687,7 +12685,7 @@
    "logistical_reach": {
     "state": "HIGH",
     "rule": "LOW if transformer PPI >= +8% a year, or state and local debt >= +6% a year with the 10-year >= 5%",
-    "values": "transformers +5.91%, state and local debt +4.87%, 10-year 4.9%"
+    "values": "transformers +5.91%, state and local debt +4.87%, 10-year 4.99%"
    },
    "classification": "UNCLASSIFIED (mixed signals)",
    "limits": [
@@ -12717,8 +12715,8 @@
     "series": "DGS10",
     "level": 6.5,
     "trajectory": "Breakdown / systemic transformation",
-    "latest": 4.9,
-    "as_of": "2026-12-16",
+    "latest": 4.99,
+    "as_of": "2026-12-17",
     "status": "not hit",
     "method": "FRED DGS10"
    },
@@ -13145,8 +13143,8 @@
       "tripwire": "DGS10 >= 6.5%",
       "evaluated_by": "LT-02",
       "status": "not hit",
-      "latest": 4.9,
-      "as_of": "2026-12-16"
+      "latest": 4.99,
+      "as_of": "2026-12-17"
      },
      {
       "tripwire": "Municipal or pension emergency liquidity",
@@ -13634,9 +13632,9 @@
    {
     "id": "TW-01",
     "text": "10-year yield at or above 5.31% (its 6-month high on FRED, May-Nov 2026)",
-    "latest": 4.9,
-    "as_of": "2026-12-16",
-    "gap": -0.41,
+    "latest": 4.99,
+    "as_of": "2026-12-17",
+    "gap": -0.32,
     "triggered": false,
     "regime": "B: credit and sovereign refinancing squeeze",
     "questions": "Y16, Y8"
@@ -13688,45 +13686,45 @@
   {
    "label": "10-year Treasury yield",
    "questions": "Y16, Y5",
-   "as_of": "2026-12-16",
-   "latest": 4.9,
-   "change": 0.06,
-   "robust_z": 1.35,
+   "as_of": "2026-12-17",
+   "latest": 4.99,
+   "change": 0.09,
+   "robust_z": 2.02,
    "flag": false,
-   "level_z": -0.84,
+   "level_z": -0.22,
    "level_flag": false
   },
   {
    "label": "2-year Treasury yield",
    "questions": "M1, Y5",
-   "as_of": "2026-12-16",
-   "latest": 4.71,
-   "change": 0.04,
-   "robust_z": 0.9,
+   "as_of": "2026-12-17",
+   "latest": 4.81,
+   "change": 0.1,
+   "robust_z": 2.25,
    "flag": false,
-   "level_z": -0.62,
+   "level_z": 0.42,
    "level_flag": false
   },
   {
    "label": "10-year minus 3-month spread",
    "questions": "Y8",
-   "as_of": "2026-12-17",
-   "latest": 0.59,
-   "change": 0.08,
-   "robust_z": 1.8,
+   "as_of": "2026-12-18",
+   "latest": 0.56,
+   "change": -0.03,
+   "robust_z": -0.67,
    "flag": false,
-   "level_z": -1.04,
+   "level_z": -1.09,
    "level_flag": false
   },
   {
    "label": "10-year breakeven inflation",
    "questions": "Y5, M1",
-   "as_of": "2026-12-17",
-   "latest": 2.13,
-   "change": 0.04,
-   "robust_z": 2.7,
+   "as_of": "2026-12-18",
+   "latest": 2.14,
+   "change": 0.01,
+   "robust_z": 0.67,
    "flag": false,
-   "level_z": -1.71,
+   "level_z": -1.21,
    "level_flag": false
   },
   {
@@ -13830,8 +13828,8 @@
   }
  ],
  "audit": {
-  "at": "2026-12-20T12:09:46+00:00",
-  "flaws": 2,
+  "at": "2026-12-20T18:11:54+00:00",
+  "flaws": 1,
   "checks": [
    {
     "area": "tests",
@@ -13899,7 +13897,7 @@
    },
    {
     "area": "FRED read age",
-    "status": "flaw"
+    "status": "ok"
    },
    {
     "area": "Polymarket read age",
@@ -20616,10 +20614,6 @@
    "source": "FRED",
    "points": [
     {
-     "t": "2026-08-07",
-     "value": 4.65
-    },
-    {
      "t": "2026-08-10",
      "value": 4.72
     },
@@ -20974,6 +20968,10 @@
     {
      "t": "2026-12-16",
      "value": 4.9
+    },
+    {
+     "t": "2026-12-17",
+     "value": 4.99
     }
    ]
   },
@@ -21717,10 +21715,6 @@
    "source": "FRED",
    "points": [
     {
-     "t": "2026-08-10",
-     "value": 0.83
-    },
-    {
      "t": "2026-08-11",
      "value": 0.81
     },
@@ -22075,6 +22069,10 @@
     {
      "t": "2026-12-17",
      "value": 0.59
+    },
+    {
+     "t": "2026-12-18",
+     "value": 0.56
     }
    ]
   },
@@ -22447,7 +22445,7 @@
   }
  ],
  "inputs_read_at": {
-  "fred": "2026-12-18T19:55:17Z",
+  "fred": "2026-12-20T18:08:35Z",
   "markets": "2026-12-20T11:00:52Z"
  }
 }
