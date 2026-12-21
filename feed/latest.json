@@ -1,8 +1,8 @@
 {
  "schema": "five-lens-feed/1",
- "generated_at": "2026-12-20T18:12:31+00:00",
+ "generated_at": "2026-12-21T00:14:16+00:00",
  "model_version": "v4.12p",
- "run_date": "2026-12-20",
+ "run_date": "2026-12-21",
  "dashboard_url": "https://genwar-ops.github.io/Prediction-Dashboard/",
  "note": "Probabilities are 0-1. range_low/high is the model's own judgment range. change_points compares with the previously published feed. Not investment advice.",
  "summary": {
@@ -6470,6 +6470,11 @@
      "t": "2026-12-18 00:09",
      "p": 0.5155,
      "model": "v4.12o"
+    },
+    {
+     "t": "2026-12-21 00:14",
+     "p": 0.516,
+     "model": "v4.12p"
     }
    ]
   },
@@ -6479,8 +6484,8 @@
    "resolves_by": "2027-11-17",
    "question": "Brent below $90 on Nov 17, 2027 (about $93 on Nov 17, 2026)",
    "forecast": 0.741,
-   "range_low": 0.669,
-   "range_high": 0.803,
+   "range_low": 0.67,
+   "range_high": 0.804,
    "base_rate": 0.921,
    "market": null,
    "market_role": null,
@@ -6679,6 +6684,11 @@
      "t": "2026-12-16 01:03",
      "p": 0.1295,
      "model": "v4.12l"
+    },
+    {
+     "t": "2026-12-21 00:14",
+     "p": 0.13,
+     "model": "v4.12p"
     }
    ]
   },
@@ -6953,6 +6963,11 @@
      "t": "2026-12-18 05:06",
      "p": 0.6248,
      "model": "v4.12o"
+    },
+    {
+     "t": "2026-12-21 00:14",
+     "p": 0.6243,
+     "model": "v4.12p"
     }
    ]
   },
@@ -6963,7 +6978,7 @@
    "question": "US recession begins (NBER-dated or two negative GDP quarters)",
    "forecast": 0.359,
    "range_low": 0.243,
-   "range_high": 0.494,
+   "range_high": 0.493,
    "base_rate": 0.158,
    "market": 0.31,
    "market_role": "blended",
@@ -8880,8 +8895,8 @@
    "horizon": "1 year",
    "resolves_by": "2027-03-31",
    "question": "Qatar, Oman or Saudi Arabia brokers a signed US-Iran interim agreement by Mar 31, 2027",
-   "forecast": 0.51,
-   "range_low": 0.321,
+   "forecast": 0.511,
+   "range_low": 0.322,
    "range_high": 0.696,
    "base_rate": 0.35,
    "market": null,
@@ -8893,7 +8908,7 @@
    "reasoning": "Gulf states as players: Qatar and Oman mediate now, and both the US and Iran need a third party to solve the sequencing problem (relief first vs nuclear commitments first).",
    "resolve_rule": "A signed US-Iran interim text brokered by Qatar, Oman or Saudi Arabia, announced between Nov 18, 2026 and Mar 31, 2027.",
    "previous_forecast": 0.51,
-   "change_points": 0.0,
+   "change_points": 0.1,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -8989,6 +9004,11 @@
      "t": "2026-12-19 00:54",
      "p": 0.51,
      "model": "v4.12o"
+    },
+    {
+     "t": "2026-12-21 00:14",
+     "p": 0.5106,
+     "model": "v4.12p"
     }
    ]
   },
@@ -9740,9 +9760,9 @@
    "horizon": "1 month",
    "resolves_by": "2026-12-31",
    "question": "A US-Iran 'effective ceasefire' begins by Dec 31: 14 straight days with no US air or missile strike landing on Iranian territory, starting by Dec 31 (Polymarket)",
-   "forecast": 0.713,
-   "range_low": 0.631,
-   "range_high": 0.782,
+   "forecast": 0.714,
+   "range_low": 0.632,
+   "range_high": 0.783,
    "base_rate": 0.75,
    "market": 0.685,
    "market_role": "blended",
@@ -9753,7 +9773,7 @@
    "reasoning": "Rules checked against the Gamma API on Nov 17. Leaders +0.3: Trump answered three Iranian attacks with one strike and says the war is won. Game -0.4: the IRGC keeps hitting US assets, each attack invites another 'self-defense' strike, and the clock needs 14 full quiet days. Escalation inside the window makes a pause unlikely. The model was close to the market on Nov 17; the gap that opened when the market rose on Nov 20 is explained under edge.",
    "resolve_rule": "Polymarket market us-x-iran-effective-ceasefire-by-december-31-20261108. Only US air or surface-to-surface strikes that land on Iran's land territory reset the clock; Iranian attacks, intercepted munitions and naval fire do not.",
    "previous_forecast": 0.713,
-   "change_points": 0.0,
+   "change_points": 0.1,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -10921,10 +10941,10 @@
    "horizon": "1 year",
    "resolves_by": "2027-03-31",
    "question": "New or updated US joint cyber advisory reports Iran-linked disruption of US critical infrastructure by Mar 31, 2027",
-   "forecast": 0.402,
-   "range_low": 0.312,
-   "range_high": 0.5,
-   "base_rate": 0.368,
+   "forecast": 0.399,
+   "range_low": 0.309,
+   "range_high": 0.496,
+   "base_rate": 0.365,
    "market": null,
    "market_role": null,
    "market_source": null,
@@ -10934,7 +10954,7 @@
    "reasoning": "Event-rate rule from the register: two qualifying advisories since the war began (AA26-097A on Apr 7 and its Jul 22 update). Escalation shift +0.6: if large-scale US strikes resume, Iranian cyber retaliation and a further advisory become more likely.",
    "resolve_rule": "A new joint cybersecurity advisory, or an update to an existing one, by CISA, the FBI, NSA or partner agencies, published between Nov 20, 2026 and Mar 31, 2027, reports disruptive or destructive cyber activity against US critical infrastructure attributed to Iran-linked actors. A general warning that Iranian actors may target US networks, with no reported disruption, does not count.",
    "previous_forecast": 0.402,
-   "change_points": 0.0,
+   "change_points": -0.3,
    "trend": [
     {
      "t": "2026-11-20 03:11",
@@ -11089,6 +11109,11 @@
     {
      "t": "2026-12-20 00:08",
      "p": 0.4024,
+     "model": "v4.12p"
+    },
+    {
+     "t": "2026-12-21 00:14",
+     "p": 0.3988,
      "model": "v4.12p"
     }
    ]
@@ -13828,7 +13853,7 @@
   }
  ],
  "audit": {
-  "at": "2026-12-20T18:11:54+00:00",
+  "at": "2026-12-21T00:13:27+00:00",
   "flaws": 1,
   "checks": [
    {
@@ -14528,7 +14553,7 @@
    {
     "id": "Y2",
     "question": "Formal US-Iran agreement ending the war",
-    "model": 0.493,
+    "model": 0.4932,
     "base": 0.3,
     "market": null,
     "market_blended": false,
@@ -14537,7 +14562,7 @@
    {
     "id": "Y3",
     "question": "Hormuz transits back to 75%+ of the pre-war (2025) average under an Iranian, Omani or Gulf-backed fee or coordination regime",
-    "model": 0.5158,
+    "model": 0.516,
     "base": 0.23,
     "market": null,
     "market_blended": false,
@@ -14546,7 +14571,7 @@
    {
     "id": "Y4",
     "question": "Brent below $90 on Nov 17, 2027 (about $93 on Nov 17, 2026)",
-    "model": 0.7407,
+    "model": 0.7411,
     "base": 0.9211244013745328,
     "market": null,
     "market_blended": false,
@@ -14555,7 +14580,7 @@
    {
     "id": "Y5",
     "question": "Fed's next move after December is a cut, made by Nov 17, 2027",
-    "model": 0.1299,
+    "model": 0.13,
     "base": 0.12,
     "market": null,
     "market_blended": false,
@@ -14564,7 +14589,7 @@
    {
     "id": "Y6",
     "question": "Nasdaq-100 closes 30%+ below its high (Jiang 'AI bubble bursts')",
-    "model": 0.3904,
+    "model": 0.3903,
     "base": 0.1614,
     "market": null,
     "market_blended": false,
@@ -14573,7 +14598,7 @@
    {
     "id": "Y7",
     "question": "Nasdaq-100 closes 20%+ below its high",
-    "model": 0.6245,
+    "model": 0.6243,
     "base": 0.4178,
     "market": null,
     "market_blended": false,
@@ -14582,7 +14607,7 @@
    {
     "id": "Y8",
     "question": "US recession begins (NBER-dated or two negative GDP quarters)",
-    "model": 0.3595,
+    "model": 0.3593,
     "base": 0.158,
     "market": 0.31,
     "market_blended": true,
@@ -14654,7 +14679,7 @@
    {
     "id": "Y16",
     "question": "US 10-year Treasury yield above 5.0% (5.12% on Nov 16)",
-    "model": 0.6291,
+    "model": 0.629,
     "base": 0.45,
     "market": null,
     "market_blended": false,
@@ -14690,7 +14715,7 @@
    {
     "id": "Y20",
     "question": "Qatar, Oman or Saudi Arabia brokers a signed US-Iran interim agreement by Mar 31, 2027",
-    "model": 0.5103,
+    "model": 0.5106,
     "base": 0.35,
     "market": null,
     "market_blended": false,
@@ -14906,8 +14931,8 @@
    {
     "id": "K03",
     "question": "New or updated US joint cyber advisory reports Iran-linked disruption of US critical infrastructure by Mar 31, 2027",
-    "model": 0.4024,
-    "base": 0.368,
+    "model": 0.3988,
+    "base": 0.3647,
     "market": null,
     "market_blended": false,
     "by": "2027-03-31"
@@ -17744,7 +17769,7 @@
    },
    "verified": true
   },
-  "generated_at": "2026-12-20T11:05:46Z"
+  "generated_at": "2026-12-21T00:13:23Z"
  },
  "guide": {
   "title": "User guide",
@@ -19264,7 +19289,7 @@
    {
     "id": "Y6",
     "question": "Nasdaq-100 closes 30%+ below its high (Jiang 'AI bubble bursts')",
-    "forecast": 0.3904,
+    "forecast": 0.3903,
     "market": null,
     "gap_points": null,
     "match": null,
@@ -19280,7 +19305,7 @@
    {
     "id": "Y7",
     "question": "Nasdaq-100 closes 20%+ below its high",
-    "forecast": 0.6245,
+    "forecast": 0.6243,
     "market": null,
     "gap_points": null,
     "match": null,
@@ -19296,7 +19321,7 @@
    {
     "id": "Y8",
     "question": "US recession begins (NBER-dated or two negative GDP quarters)",
-    "forecast": 0.3595,
+    "forecast": 0.3593,
     "market": 0.31,
     "gap_points": 4.9,
     "match": "same_test",
@@ -19376,9 +19401,9 @@
    {
     "id": "M8",
     "question": "A US-Iran 'effective ceasefire' begins by Dec 31: 14 straight days with no US air or missile strike landing on Iranian territory, starting by Dec 31 (Polymarket)",
-    "forecast": 0.7128,
+    "forecast": 0.7138,
     "market": 0.685,
-    "gap_points": 2.8,
+    "gap_points": 2.9,
     "match": null,
     "relation": null,
     "type": "pm",
