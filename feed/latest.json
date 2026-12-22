@@ -1,17 +1,15 @@
 {
  "schema": "five-lens-feed/1",
- "generated_at": "2026-12-21T12:29:21+00:00",
+ "generated_at": "2026-12-22T06:14:37+00:00",
  "model_version": "v4.12p",
- "run_date": "2026-12-21",
+ "run_date": "2026-12-22",
  "dashboard_url": "https://genwar-ops.github.io/Prediction-Dashboard/",
  "note": "Probabilities are 0-1. range_low/high is the model's own judgment range. change_points compares with the previously published feed. Not investment advice.",
  "summary": {
   "questions": 111,
   "resolved": 27,
   "open": 84,
-  "moved_1pt_or_more": [
-   "Y14"
-  ]
+  "moved_1pt_or_more": []
  },
  "forecasts": [
   {
@@ -2426,8 +2424,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled policy decision with a deep market and no specific reason to depart from it. Added so the short-range set does not run dry after December.",
    "resolve_rule": "The FOMC statement of Jan 27, 2027 announces an increase in the target range for the federal funds rate.",
-   "previous_forecast": 0.857,
-   "change_points": -0.1,
+   "previous_forecast": 0.856,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-12-10 12:06",
@@ -6609,6 +6607,11 @@
      "t": "2026-12-20 00:08",
      "p": 0.7407,
      "model": "v4.12p"
+    },
+    {
+     "t": "2026-12-22 06:14",
+     "p": 0.7414,
+     "model": "v4.12p"
     }
    ]
   },
@@ -6833,6 +6836,11 @@
      "t": "2026-12-18 05:06",
      "p": 0.3906,
      "model": "v4.12o"
+    },
+    {
+     "t": "2026-12-22 06:14",
+     "p": 0.3901,
+     "model": "v4.12p"
     }
    ]
   },
@@ -6983,7 +6991,7 @@
    "horizon": "1 year",
    "resolves_by": "2027-11-17",
    "question": "US recession begins (NBER-dated or two negative GDP quarters)",
-   "forecast": 0.359,
+   "forecast": 0.358,
    "range_low": 0.242,
    "range_high": 0.493,
    "base_rate": 0.158,
@@ -6996,7 +7004,7 @@
    "reasoning": "Energy +0.3 (oil shock from Hormuz) and capital +0.2 (5% 10-year yields, Fed hiking). Polymarket's 'US recession by end of 2027' uses the same test and trades at 30.5%, below the model's view.",
    "resolve_rule": "BEA reports two consecutive negative quarters of real GDP (advance estimates count), or NBER dates a peak, with the recession (or the first of the two negative quarters) starting between Nov 18, 2026 and Nov 17, 2027; quarters or recessions that began before then do not count.",
    "previous_forecast": 0.359,
-   "change_points": 0.0,
+   "change_points": -0.1,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -7302,7 +7310,7 @@
    "question": "Russia-Ukraine general ceasefire in effect",
    "forecast": 0.083,
    "range_low": 0.044,
-   "range_high": 0.15,
+   "range_high": 0.151,
    "base_rate": 0.15,
    "market": 0.345,
    "market_role": "blended",
@@ -7568,8 +7576,8 @@
    "outcome": null,
    "reasoning": "Leaders +0.8: Democrats take the House in January and Jeffries has backed impeaching Hegseth; on Nov 10 the lame-duck House voted 211-204 to send Massie's eight articles to committee, with 11 Democrats absent, and Democrats say they will try again. Game +0.4: removing a cabinet member is cheaper than impeaching the president; Mayorkas (2024) was impeached on a second vote. Markets: impeached by Jun 30, 2027 at 65.5% (thin, about $1.9k liquidity); out as Defense Secretary by Dec 31 at 15.5%.",
    "resolve_rule": "The House impeaches Hegseth, or he resigns or is removed, between Nov 18, 2026 and Nov 17, 2027.",
-   "previous_forecast": 0.712,
-   "change_points": -0.1,
+   "previous_forecast": 0.711,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -7907,8 +7915,8 @@
    "outcome": null,
    "reasoning": "Capital +0.2: CFO Sarah Friar told staff on Aug 19 that OpenAI will be a public company in 2027 or sooner (CNBC); its June 2026 filing was confidential, which does not count here. The question counts a public filing, which comes before a listing, so it should not sit below the market's 75% for listing by end-2027 without a reason; v3.8 applies that bound.",
    "resolve_rule": "OpenAI publicly files a registration statement (S-1 or equivalent made public) or its shares list on an exchange, between Nov 18, 2026 and Nov 17, 2027.",
-   "previous_forecast": 0.816,
-   "change_points": -4.7,
+   "previous_forecast": 0.769,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -8919,7 +8927,7 @@
    "question": "Qatar, Oman or Saudi Arabia brokers a signed US-Iran interim agreement by Mar 31, 2027",
    "forecast": 0.511,
    "range_low": 0.322,
-   "range_high": 0.696,
+   "range_high": 0.697,
    "base_rate": 0.35,
    "market": null,
    "market_role": null,
@@ -9782,9 +9790,9 @@
    "horizon": "1 month",
    "resolves_by": "2026-12-31",
    "question": "A US-Iran 'effective ceasefire' begins by Dec 31: 14 straight days with no US air or missile strike landing on Iranian territory, starting by Dec 31 (Polymarket)",
-   "forecast": 0.714,
-   "range_low": 0.632,
-   "range_high": 0.783,
+   "forecast": 0.715,
+   "range_low": 0.633,
+   "range_high": 0.784,
    "base_rate": 0.75,
    "market": 0.685,
    "market_role": "blended",
@@ -9795,7 +9803,7 @@
    "reasoning": "Rules checked against the Gamma API on Nov 17. Leaders +0.3: Trump answered three Iranian attacks with one strike and says the war is won. Game -0.4: the IRGC keeps hitting US assets, each attack invites another 'self-defense' strike, and the clock needs 14 full quiet days. Escalation inside the window makes a pause unlikely. The model was close to the market on Nov 17; the gap that opened when the market rose on Nov 20 is explained under edge.",
    "resolve_rule": "Polymarket market us-x-iran-effective-ceasefire-by-december-31-20261108. Only US air or surface-to-surface strikes that land on Iran's land territory reset the clock; Iranian attacks, intercepted munitions and naval fire do not.",
    "previous_forecast": 0.714,
-   "change_points": 0.0,
+   "change_points": 0.1,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -10421,7 +10429,7 @@
    "question": "Strait of Hormuz traffic returns to 'normal' by Dec 31: IMF PortWatch 7-day average of transit calls of 60 or more (Polymarket)",
    "forecast": 0.026,
    "range_low": 0.016,
-   "range_high": 0.042,
+   "range_high": 0.043,
    "base_rate": 0.04,
    "market": 0.004,
    "market_role": "blended",
@@ -10963,10 +10971,10 @@
    "horizon": "1 year",
    "resolves_by": "2027-03-31",
    "question": "New or updated US joint cyber advisory reports Iran-linked disruption of US critical infrastructure by Mar 31, 2027",
-   "forecast": 0.399,
-   "range_low": 0.309,
-   "range_high": 0.496,
-   "base_rate": 0.365,
+   "forecast": 0.395,
+   "range_low": 0.306,
+   "range_high": 0.492,
+   "base_rate": 0.361,
    "market": null,
    "market_role": null,
    "market_source": null,
@@ -10976,7 +10984,7 @@
    "reasoning": "Event-rate rule from the register: two qualifying advisories since the war began (AA26-097A on Apr 7 and its Jul 22 update). Escalation shift +0.6: if large-scale US strikes resume, Iranian cyber retaliation and a further advisory become more likely.",
    "resolve_rule": "A new joint cybersecurity advisory, or an update to an existing one, by CISA, the FBI, NSA or partner agencies, published between Nov 20, 2026 and Mar 31, 2027, reports disruptive or destructive cyber activity against US critical infrastructure attributed to Iran-linked actors. A general warning that Iranian actors may target US networks, with no reported disruption, does not count.",
    "previous_forecast": 0.399,
-   "change_points": 0.0,
+   "change_points": -0.4,
    "trend": [
     {
      "t": "2026-11-20 03:11",
@@ -11136,6 +11144,11 @@
     {
      "t": "2026-12-21 00:14",
      "p": 0.3988,
+     "model": "v4.12p"
+    },
+    {
+     "t": "2026-12-22 06:14",
+     "p": 0.3951,
      "model": "v4.12p"
     }
    ]
@@ -11910,7 +11923,7 @@
   },
   {
    "name": "Suez outcome without a formal deal (fee regime, no signed agreement)",
-   "probability": 0.238,
+   "probability": 0.239,
    "questions": "Y3, Y2"
   },
   {
@@ -12262,10 +12275,10 @@
      "kind": "data",
      "id": "OVXCLS",
      "label": "Oil volatility (OVX)",
-     "value": 40.3,
-     "as_of": "2026-12-17",
-     "change_6m": -4.77,
-     "window_start": "2026-06-29"
+     "value": 37.86,
+     "as_of": "2026-12-18",
+     "change_6m": -5.31,
+     "window_start": "2026-06-30"
     }
    ],
    "2": [
@@ -12333,10 +12346,10 @@
      "kind": "data",
      "id": "DGS10",
      "label": "10-year yield (%)",
-     "value": 4.99,
-     "as_of": "2026-12-17",
-     "change_6m": 0.59,
-     "window_start": "2026-06-25"
+     "value": 4.98,
+     "as_of": "2026-12-18",
+     "change_6m": 0.6,
+     "window_start": "2026-06-26"
     },
     {
      "kind": "forecast",
@@ -12350,10 +12363,10 @@
      "kind": "data",
      "id": "DGS10",
      "label": "10-year yield (%)",
-     "value": 4.99,
-     "as_of": "2026-12-17",
-     "change_6m": 0.59,
-     "window_start": "2026-06-25"
+     "value": 4.98,
+     "as_of": "2026-12-18",
+     "change_6m": 0.6,
+     "window_start": "2026-06-26"
     },
     {
      "kind": "forecast",
@@ -12367,10 +12380,10 @@
      "kind": "data",
      "id": "DGS10",
      "label": "10-year yield (%)",
-     "value": 4.99,
-     "as_of": "2026-12-17",
-     "change_6m": 0.59,
-     "window_start": "2026-06-25"
+     "value": 4.98,
+     "as_of": "2026-12-18",
+     "change_6m": 0.6,
+     "window_start": "2026-06-26"
     },
     {
      "kind": "forecast",
@@ -12410,10 +12423,10 @@
      "kind": "data",
      "id": "T10Y3M",
      "label": "10y-3m curve (pts)",
-     "value": 0.56,
-     "as_of": "2026-12-18",
-     "change_6m": 0.01,
-     "window_start": "2026-06-26"
+     "value": 0.57,
+     "as_of": "2026-12-21",
+     "change_6m": 0.06,
+     "window_start": "2026-06-29"
     }
    ],
    "11": [
@@ -12436,7 +12449,7 @@
      "kind": "forecast",
      "id": "Y8",
      "label": "US recession begins (NBER-dated or two negative GDP quarters)",
-     "value": 0.359
+     "value": 0.358
     }
    ],
    "12": [
@@ -12471,10 +12484,10 @@
      "kind": "data",
      "id": "DGS10",
      "label": "10-year yield (%)",
-     "value": 4.99,
-     "as_of": "2026-12-17",
-     "change_6m": 0.59,
-     "window_start": "2026-06-25"
+     "value": 4.98,
+     "as_of": "2026-12-18",
+     "change_6m": 0.6,
+     "window_start": "2026-06-26"
     },
     {
      "kind": "forecast",
@@ -12494,7 +12507,7 @@
      "kind": "forecast",
      "id": "Y8",
      "label": "US recession begins (NBER-dated or two negative GDP quarters)",
-     "value": 0.359
+     "value": 0.358
     },
     {
      "kind": "forecast",
@@ -12561,10 +12574,10 @@
      "kind": "data",
      "id": "DGS10",
      "label": "10-year yield (%)",
-     "value": 4.99,
-     "as_of": "2026-12-17",
-     "change_6m": 0.59,
-     "window_start": "2026-06-25"
+     "value": 4.98,
+     "as_of": "2026-12-18",
+     "change_6m": 0.6,
+     "window_start": "2026-06-26"
     },
     {
      "kind": "forecast",
@@ -12723,7 +12736,7 @@
      "yoy_pct": -4.29
     }
    },
-   "dgs10": 4.99,
+   "dgs10": 4.98,
    "substitution": {
     "state": "MIXED",
     "rule": "HIGH if productivity >= +1.0% a year and utility output > 0%; LOW if both miss; otherwise MIXED",
@@ -12732,7 +12745,7 @@
    "logistical_reach": {
     "state": "HIGH",
     "rule": "LOW if transformer PPI >= +8% a year, or state and local debt >= +6% a year with the 10-year >= 5%",
-    "values": "transformers +5.91%, state and local debt +4.87%, 10-year 4.99%"
+    "values": "transformers +5.91%, state and local debt +4.87%, 10-year 4.98%"
    },
    "classification": "UNCLASSIFIED (mixed signals)",
    "limits": [
@@ -12762,8 +12775,8 @@
     "series": "DGS10",
     "level": 6.5,
     "trajectory": "Breakdown / systemic transformation",
-    "latest": 4.99,
-    "as_of": "2026-12-17",
+    "latest": 4.98,
+    "as_of": "2026-12-18",
     "status": "not hit",
     "method": "FRED DGS10"
    },
@@ -13190,8 +13203,8 @@
       "tripwire": "DGS10 >= 6.5%",
       "evaluated_by": "LT-02",
       "status": "not hit",
-      "latest": 4.99,
-      "as_of": "2026-12-17"
+      "latest": 4.98,
+      "as_of": "2026-12-18"
      },
      {
       "tripwire": "Municipal or pension emergency liquidity",
@@ -13679,9 +13692,9 @@
    {
     "id": "TW-01",
     "text": "10-year yield at or above 5.31% (its 6-month high on FRED, May-Nov 2026)",
-    "latest": 4.99,
-    "as_of": "2026-12-17",
-    "gap": -0.32,
+    "latest": 4.98,
+    "as_of": "2026-12-18",
+    "gap": -0.33,
     "triggered": false,
     "regime": "B: credit and sovereign refinancing squeeze",
     "questions": "Y16, Y8"
@@ -13689,9 +13702,9 @@
    {
     "id": "TW-02",
     "text": "High-yield spread at or above 4.23%",
-    "latest": 3.71,
-    "as_of": "2026-12-17",
-    "gap": -0.52,
+    "latest": 3.65,
+    "as_of": "2026-12-18",
+    "gap": -0.58,
     "triggered": false,
     "regime": "B: credit and sovereign refinancing squeeze",
     "questions": "Y8, Y21"
@@ -13699,9 +13712,9 @@
    {
     "id": "TW-03",
     "text": "BBB spread at or above 1.47%",
-    "latest": 1.25,
-    "as_of": "2026-12-17",
-    "gap": -0.22,
+    "latest": 1.22,
+    "as_of": "2026-12-18",
+    "gap": -0.25,
     "triggered": false,
     "regime": "B: credit and sovereign refinancing squeeze",
     "questions": "Y8, Y21"
@@ -13733,21 +13746,21 @@
   {
    "label": "10-year Treasury yield",
    "questions": "Y16, Y5",
-   "as_of": "2026-12-17",
-   "latest": 4.99,
-   "change": 0.09,
-   "robust_z": 2.02,
+   "as_of": "2026-12-18",
+   "latest": 4.98,
+   "change": -0.01,
+   "robust_z": -0.29,
    "flag": false,
-   "level_z": -0.22,
+   "level_z": -0.29,
    "level_flag": false
   },
   {
    "label": "2-year Treasury yield",
    "questions": "M1, Y5",
-   "as_of": "2026-12-17",
+   "as_of": "2026-12-18",
    "latest": 4.81,
-   "change": 0.1,
-   "robust_z": 2.25,
+   "change": 0.0,
+   "robust_z": 0.0,
    "flag": false,
    "level_z": 0.42,
    "level_flag": false
@@ -13755,45 +13768,45 @@
   {
    "label": "10-year minus 3-month spread",
    "questions": "Y8",
-   "as_of": "2026-12-18",
-   "latest": 0.56,
-   "change": -0.03,
-   "robust_z": -0.67,
+   "as_of": "2026-12-21",
+   "latest": 0.57,
+   "change": 0.01,
+   "robust_z": 0.22,
    "flag": false,
-   "level_z": -1.09,
+   "level_z": -1.0,
    "level_flag": false
   },
   {
    "label": "10-year breakeven inflation",
    "questions": "Y5, M1",
-   "as_of": "2026-12-18",
-   "latest": 2.14,
+   "as_of": "2026-12-21",
+   "latest": 2.15,
    "change": 0.01,
    "robust_z": 0.67,
    "flag": false,
-   "level_z": -1.21,
+   "level_z": -0.67,
    "level_flag": false
   },
   {
    "label": "High-yield credit spread",
    "questions": "Y8, Y21, Y7",
-   "as_of": "2026-12-17",
-   "latest": 3.71,
-   "change": -0.18,
-   "robust_z": -2.77,
+   "as_of": "2026-12-18",
+   "latest": 3.65,
+   "change": -0.06,
+   "robust_z": -0.97,
    "flag": false,
-   "level_z": 1.39,
+   "level_z": 1.06,
    "level_flag": false
   },
   {
    "label": "BBB credit spread",
    "questions": "Y8, Y21",
-   "as_of": "2026-12-17",
-   "latest": 1.25,
-   "change": -0.04,
-   "robust_z": -2.7,
+   "as_of": "2026-12-18",
+   "latest": 1.22,
+   "change": -0.03,
+   "robust_z": -2.02,
    "flag": false,
-   "level_z": 1.12,
+   "level_z": 0.87,
    "level_flag": false
   },
   {
@@ -13821,62 +13834,62 @@
   {
    "label": "Crude oil volatility (OVX)",
    "questions": "Y4",
-   "as_of": "2026-12-17",
-   "latest": 40.3,
-   "change": 3.51,
-   "robust_z": 1.1,
+   "as_of": "2026-12-18",
+   "latest": 37.86,
+   "change": -6.25,
+   "robust_z": -1.48,
    "flag": false,
-   "level_z": -1.66,
+   "level_z": -1.92,
    "level_flag": false
   },
   {
    "label": "S&P 500 volatility (VIX)",
    "questions": "M5",
-   "as_of": "2026-12-17",
-   "latest": 20.38,
-   "change": -15.39,
-   "robust_z": -1.9,
+   "as_of": "2026-12-18",
+   "latest": 17.39,
+   "change": -15.87,
+   "robust_z": -1.93,
    "flag": false,
-   "level_z": 0.27,
+   "level_z": -0.44,
    "level_flag": false
   },
   {
    "label": "Nasdaq-100 volatility (VXN)",
    "questions": "Y6, Y7",
-   "as_of": "2026-12-17",
-   "latest": 27.11,
-   "change": -11.78,
-   "robust_z": -1.72,
+   "as_of": "2026-12-18",
+   "latest": 23.53,
+   "change": -14.16,
+   "robust_z": -2.03,
    "flag": false,
-   "level_z": -0.1,
+   "level_z": -0.69,
    "level_flag": false
   },
   {
    "label": "S&P 500",
    "questions": "M5",
-   "as_of": "2026-12-17",
-   "latest": 7196.6,
-   "change": 3.14,
-   "robust_z": 4.41,
-   "flag": true,
-   "level_z": -1.5,
+   "as_of": "2026-12-18",
+   "latest": 7301.33,
+   "change": 1.44,
+   "robust_z": 1.95,
+   "flag": false,
+   "level_z": -1.07,
    "level_flag": false
   },
   {
    "label": "Nasdaq-100",
    "questions": "Y6, Y7",
-   "as_of": "2026-12-17",
-   "latest": 27406.29,
-   "change": 4.3,
-   "robust_z": 3.31,
-   "flag": true,
-   "level_z": -0.39,
+   "as_of": "2026-12-21",
+   "latest": 27897.92,
+   "change": 0.26,
+   "robust_z": 0.18,
+   "flag": false,
+   "level_z": -0.09,
    "level_flag": false
   }
  ],
  "audit": {
-  "at": "2026-12-21T12:28:33+00:00",
-  "flaws": 1,
+  "at": "2026-12-22T06:13:43+00:00",
+  "flaws": 2,
   "checks": [
    {
     "area": "tests",
@@ -13956,7 +13969,7 @@
    },
    {
     "area": "FRED observation dates",
-    "status": "ok"
+    "status": "flaw"
    },
    {
     "area": "published data",
@@ -14063,9 +14076,9 @@
     {
      "id": "Y9",
      "question": "Russia-Ukraine general ceasefire in effect",
-     "model": 0.0828,
+     "model": 0.0829,
      "market": 0.3447,
-     "gap": -0.2619,
+     "gap": -0.2618,
      "by": "2027-11-17"
     },
     {
@@ -14575,7 +14588,7 @@
    {
     "id": "Y2",
     "question": "Formal US-Iran agreement ending the war",
-    "model": 0.4932,
+    "model": 0.4934,
     "base": 0.3,
     "market": null,
     "market_blended": false,
@@ -14584,7 +14597,7 @@
    {
     "id": "Y3",
     "question": "Hormuz transits back to 75%+ of the pre-war (2025) average under an Iranian, Omani or Gulf-backed fee or coordination regime",
-    "model": 0.516,
+    "model": 0.5161,
     "base": 0.23,
     "market": null,
     "market_blended": false,
@@ -14593,7 +14606,7 @@
    {
     "id": "Y4",
     "question": "Brent below $90 on Nov 17, 2027 (about $93 on Nov 17, 2026)",
-    "model": 0.7411,
+    "model": 0.7414,
     "base": 0.9211244013745328,
     "market": null,
     "market_blended": false,
@@ -14602,7 +14615,7 @@
    {
     "id": "Y5",
     "question": "Fed's next move after December is a cut, made by Nov 17, 2027",
-    "model": 0.13,
+    "model": 0.1301,
     "base": 0.12,
     "market": null,
     "market_blended": false,
@@ -14611,7 +14624,7 @@
    {
     "id": "Y6",
     "question": "Nasdaq-100 closes 30%+ below its high (Jiang 'AI bubble bursts')",
-    "model": 0.3903,
+    "model": 0.3901,
     "base": 0.1614,
     "market": null,
     "market_blended": false,
@@ -14620,7 +14633,7 @@
    {
     "id": "Y7",
     "question": "Nasdaq-100 closes 20%+ below its high",
-    "model": 0.6243,
+    "model": 0.6242,
     "base": 0.4178,
     "market": null,
     "market_blended": false,
@@ -14629,7 +14642,7 @@
    {
     "id": "Y8",
     "question": "US recession begins (NBER-dated or two negative GDP quarters)",
-    "model": 0.3587,
+    "model": 0.3585,
     "base": 0.158,
     "market": 0.305,
     "market_blended": true,
@@ -14638,7 +14651,7 @@
    {
     "id": "Y9",
     "question": "Russia-Ukraine general ceasefire in effect",
-    "model": 0.0828,
+    "model": 0.0829,
     "base": 0.15,
     "market": 0.3447,
     "market_blended": true,
@@ -14656,7 +14669,7 @@
    {
     "id": "Y11",
     "question": "US misses a debt payment (default)",
-    "model": 0.0286,
+    "model": 0.0285,
     "base": 0.01,
     "market": null,
     "market_blended": false,
@@ -14701,7 +14714,7 @@
    {
     "id": "Y16",
     "question": "US 10-year Treasury yield above 5.0% (5.12% on Nov 16)",
-    "model": 0.629,
+    "model": 0.6289,
     "base": 0.45,
     "market": null,
     "market_blended": false,
@@ -14737,7 +14750,7 @@
    {
     "id": "Y20",
     "question": "Qatar, Oman or Saudi Arabia brokers a signed US-Iran interim agreement by Mar 31, 2027",
-    "model": 0.5106,
+    "model": 0.5109,
     "base": 0.35,
     "market": null,
     "market_blended": false,
@@ -14854,7 +14867,7 @@
    {
     "id": "M10",
     "question": "Strait of Hormuz traffic returns to 'normal' by Dec 31: IMF PortWatch 7-day average of transit calls of 60 or more (Polymarket)",
-    "model": 0.0263,
+    "model": 0.0264,
     "base": 0.04,
     "market": 0.0035,
     "market_blended": true,
@@ -14953,8 +14966,8 @@
    {
     "id": "K03",
     "question": "New or updated US joint cyber advisory reports Iran-linked disruption of US critical infrastructure by Mar 31, 2027",
-    "model": 0.3988,
-    "base": 0.3647,
+    "model": 0.3951,
+    "base": 0.3614,
     "market": null,
     "market_blended": false,
     "by": "2027-03-31"
@@ -14971,7 +14984,7 @@
    {
     "id": "M9",
     "question": "A two-week US-Iran pause begins by Dec 31 AND Hormuz traffic has not returned to normal by Dec 31 (Author A v3.0's 'first model test')",
-    "model": 0.9737,
+    "model": 0.9736,
     "base": null,
     "market": null,
     "market_blended": false,
@@ -17791,7 +17804,7 @@
    },
    "verified": true
   },
-  "generated_at": "2026-12-21T00:13:23Z"
+  "generated_at": "2026-12-22T06:13:39Z"
  },
  "guide": {
   "title": "User guide",
@@ -18033,7 +18046,7 @@
       },
       {
        "id": "Y8",
-       "forecast": 0.359
+       "forecast": 0.358
       }
      ],
      "move_global": "Leave administrative and compliance layers for applied engineering, grid deployment, industrial logistics and clinical operations.",
@@ -18052,7 +18065,7 @@
      "linked": [
       {
        "id": "Y8",
-       "forecast": 0.359
+       "forecast": 0.358
       },
       {
        "id": "Y4",
@@ -18083,7 +18096,7 @@
      "linked": [
       {
        "id": "Y8",
-       "forecast": 0.359
+       "forecast": 0.358
       },
       {
        "id": "M2",
@@ -18172,7 +18185,7 @@
      "linked": [
       {
        "id": "Y8",
-       "forecast": 0.359
+       "forecast": 0.358
       }
      ],
      "amplifier": "Peripheral supply shocks raise food and fuel costs for both tiers at once"
@@ -19311,7 +19324,7 @@
    {
     "id": "Y6",
     "question": "Nasdaq-100 closes 30%+ below its high (Jiang 'AI bubble bursts')",
-    "forecast": 0.3903,
+    "forecast": 0.3901,
     "market": null,
     "gap_points": null,
     "match": null,
@@ -19327,7 +19340,7 @@
    {
     "id": "Y7",
     "question": "Nasdaq-100 closes 20%+ below its high",
-    "forecast": 0.6243,
+    "forecast": 0.6242,
     "market": null,
     "gap_points": null,
     "match": null,
@@ -19343,9 +19356,9 @@
    {
     "id": "Y8",
     "question": "US recession begins (NBER-dated or two negative GDP quarters)",
-    "forecast": 0.3587,
+    "forecast": 0.3585,
     "market": 0.305,
-    "gap_points": 5.4,
+    "gap_points": 5.3,
     "match": "same_test",
     "relation": "same",
     "type": null,
@@ -19359,7 +19372,7 @@
    {
     "id": "Y9",
     "question": "Russia-Ukraine general ceasefire in effect",
-    "forecast": 0.0828,
+    "forecast": 0.0829,
     "market": 0.3447,
     "gap_points": -26.2,
     "match": "proxy",
@@ -19423,9 +19436,9 @@
    {
     "id": "M8",
     "question": "A US-Iran 'effective ceasefire' begins by Dec 31: 14 straight days with no US air or missile strike landing on Iranian territory, starting by Dec 31 (Polymarket)",
-    "forecast": 0.7138,
+    "forecast": 0.7148,
     "market": 0.685,
-    "gap_points": 2.9,
+    "gap_points": 3.0,
     "match": null,
     "relation": null,
     "type": "pm",
@@ -19439,7 +19452,7 @@
    {
     "id": "M10",
     "question": "Strait of Hormuz traffic returns to 'normal' by Dec 31: IMF PortWatch 7-day average of transit calls of 60 or more (Polymarket)",
-    "forecast": 0.0263,
+    "forecast": 0.0264,
     "market": 0.0035,
     "gap_points": 2.3,
     "match": "exact",
@@ -19559,10 +19572,6 @@
    "name": "S&P 500",
    "source": "FRED",
    "points": [
-    {
-     "t": "2026-08-12",
-     "value": 7748.5
-    },
     {
      "t": "2026-08-13",
      "value": 7798.99
@@ -19918,6 +19927,10 @@
     {
      "t": "2026-12-17",
      "value": 7196.6
+    },
+    {
+     "t": "2026-12-18",
+     "value": 7301.33
     }
    ]
   },
@@ -19926,14 +19939,6 @@
    "name": "Nasdaq-100",
    "source": "FRED",
    "points": [
-    {
-     "t": "2026-08-12",
-     "value": 29742.6
-    },
-    {
-     "t": "2026-08-13",
-     "value": 30084.5
-    },
     {
      "t": "2026-08-14",
      "value": 30046.14
@@ -20285,6 +20290,14 @@
     {
      "t": "2026-12-17",
      "value": 27406.29
+    },
+    {
+     "t": "2026-12-18",
+     "value": 27826.76
+    },
+    {
+     "t": "2026-12-21",
+     "value": 27897.92
     }
    ]
   },
@@ -20293,10 +20306,6 @@
    "name": "VIX",
    "source": "FRED",
    "points": [
-    {
-     "t": "2026-08-14",
-     "value": 14.25
-    },
     {
      "t": "2026-08-17",
      "value": 15.19
@@ -20652,6 +20661,10 @@
     {
      "t": "2026-12-17",
      "value": 20.38
+    },
+    {
+     "t": "2026-12-18",
+     "value": 17.39
     }
    ]
   },
@@ -20660,10 +20673,6 @@
    "name": "US 10-year yield (%)",
    "source": "FRED",
    "points": [
-    {
-     "t": "2026-08-10",
-     "value": 4.72
-    },
     {
      "t": "2026-08-11",
      "value": 4.7
@@ -21019,6 +21028,10 @@
     {
      "t": "2026-12-17",
      "value": 4.99
+    },
+    {
+     "t": "2026-12-18",
+     "value": 4.98
     }
    ]
   },
@@ -21395,10 +21408,6 @@
    "source": "FRED",
    "points": [
     {
-     "t": "2026-08-14",
-     "value": 2.67
-    },
-    {
      "t": "2026-08-17",
      "value": 2.7
     },
@@ -21753,6 +21762,10 @@
     {
      "t": "2026-12-17",
      "value": 3.71
+    },
+    {
+     "t": "2026-12-18",
+     "value": 3.65
     }
    ]
   },
@@ -21761,10 +21774,6 @@
    "name": "10y-3m yield curve (pts)",
    "source": "FRED",
    "points": [
-    {
-     "t": "2026-08-11",
-     "value": 0.81
-    },
     {
      "t": "2026-08-12",
      "value": 0.81
@@ -22120,6 +22129,10 @@
     {
      "t": "2026-12-18",
      "value": 0.56
+    },
+    {
+     "t": "2026-12-21",
+     "value": 0.57
     }
    ]
   },
@@ -22128,10 +22141,6 @@
    "name": "Oil volatility (OVX)",
    "source": "FRED",
    "points": [
-    {
-     "t": "2026-08-12",
-     "value": 52.34
-    },
     {
      "t": "2026-08-13",
      "value": 49.36
@@ -22487,12 +22496,16 @@
     {
      "t": "2026-12-17",
      "value": 40.3
+    },
+    {
+     "t": "2026-12-18",
+     "value": 37.86
     }
    ]
   }
  ],
  "inputs_read_at": {
-  "fred": "2026-12-20T18:08:35Z",
+  "fred": "2026-12-22T06:08:57Z",
   "markets": "2026-12-21T12:25:54Z"
  }
 }
