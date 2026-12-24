@@ -1,6 +1,6 @@
 {
  "schema": "five-lens-feed/1",
- "generated_at": "2026-12-24T15:16:39+00:00",
+ "generated_at": "2026-12-24T18:15:40+00:00",
  "model_version": "v4.12p",
  "run_date": "2026-12-24",
  "dashboard_url": "https://genwar-ops.github.io/Prediction-Dashboard/",
@@ -2424,8 +2424,8 @@
    "outcome": null,
    "reasoning": "No lens adjustment: a scheduled policy decision with a deep market and no specific reason to depart from it. Added so the short-range set does not run dry after December.",
    "resolve_rule": "The FOMC statement of Jan 27, 2027 announces an increase in the target range for the federal funds rate.",
-   "previous_forecast": 0.884,
-   "change_points": 0.2,
+   "previous_forecast": 0.886,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-12-10 12:06",
@@ -4170,8 +4170,8 @@
    "outcome": null,
    "reasoning": "Energy -0.2: oil and gasoline fell sharply in November (Brent -23% on October's average), which eases headline inflation and the case for a second consecutive hike.",
    "resolve_rule": "The FOMC announces an increase in the federal funds target range at its January 2027 meeting.",
-   "previous_forecast": 0.862,
-   "change_points": 0.2,
+   "previous_forecast": 0.864,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-19 03:33",
@@ -13812,9 +13812,9 @@
    {
     "id": "TW-02",
     "text": "High-yield spread at or above 4.23%",
-    "latest": 3.58,
-    "as_of": "2026-12-22",
-    "gap": -0.65,
+    "latest": 3.55,
+    "as_of": "2026-12-23",
+    "gap": -0.68,
     "triggered": false,
     "regime": "B: credit and sovereign refinancing squeeze",
     "questions": "Y8, Y21"
@@ -13822,9 +13822,9 @@
    {
     "id": "TW-03",
     "text": "BBB spread at or above 1.47%",
-    "latest": 1.22,
-    "as_of": "2026-12-22",
-    "gap": -0.25,
+    "latest": 1.21,
+    "as_of": "2026-12-23",
+    "gap": -0.26,
     "triggered": false,
     "regime": "B: credit and sovereign refinancing squeeze",
     "questions": "Y8, Y21"
@@ -13900,23 +13900,23 @@
   {
    "label": "High-yield credit spread",
    "questions": "Y8, Y21, Y7",
-   "as_of": "2026-12-22",
-   "latest": 3.58,
-   "change": 0.01,
-   "robust_z": 0.13,
+   "as_of": "2026-12-23",
+   "latest": 3.55,
+   "change": -0.03,
+   "robust_z": -0.4,
    "flag": false,
-   "level_z": 0.66,
+   "level_z": 0.52,
    "level_flag": false
   },
   {
    "label": "BBB credit spread",
    "questions": "Y8, Y21",
-   "as_of": "2026-12-22",
-   "latest": 1.22,
-   "change": 0.01,
-   "robust_z": 0.67,
+   "as_of": "2026-12-23",
+   "latest": 1.21,
+   "change": -0.01,
+   "robust_z": -0.67,
    "flag": false,
-   "level_z": 0.83,
+   "level_z": 0.62,
    "level_flag": false
   },
   {
@@ -13998,7 +13998,7 @@
   }
  ],
  "audit": {
-  "at": "2026-12-24T15:15:40+00:00",
+  "at": "2026-12-24T18:14:40+00:00",
   "flaws": 1,
   "checks": [
    {
@@ -20773,7 +20773,7 @@
     },
     {
      "t": "2026-12-21",
-     "value": 17.0
+     "value": 17
     },
     {
      "t": "2026-12-22",
@@ -21525,10 +21525,6 @@
    "source": "FRED",
    "points": [
     {
-     "t": "2026-08-19",
-     "value": 2.73
-    },
-    {
      "t": "2026-08-20",
      "value": 2.75
     },
@@ -21883,6 +21879,10 @@
     {
      "t": "2026-12-22",
      "value": 3.58
+    },
+    {
+     "t": "2026-12-23",
+     "value": 3.55
     }
    ]
   },
@@ -22622,7 +22622,7 @@
   }
  ],
  "inputs_read_at": {
-  "fred": "2026-12-24T15:08:56Z",
+  "fred": "2026-12-24T18:08:43Z",
   "markets": "2026-12-24T15:09:54Z"
  }
 }
