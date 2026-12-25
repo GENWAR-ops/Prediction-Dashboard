@@ -1,6 +1,6 @@
 {
  "schema": "five-lens-feed/1",
- "generated_at": "2026-12-25T03:17:35+00:00",
+ "generated_at": "2026-12-25T09:13:27+00:00",
  "model_version": "v4.12p",
  "run_date": "2026-12-25",
  "dashboard_url": "https://genwar-ops.github.io/Prediction-Dashboard/",
@@ -14013,7 +14013,7 @@
   }
  ],
  "audit": {
-  "at": "2026-12-25T03:16:53+00:00",
+  "at": "2026-12-25T09:12:44+00:00",
   "flaws": 1,
   "checks": [
    {
@@ -16068,6 +16068,13 @@
    }
   ],
   "missed": [
+   {
+    "date": "2026-12-25",
+    "kind": "model error found before resolution",
+    "event": "R3: two more November readings found, neither from R3's named sources. Reuters (via Investing.com, Dec 2) cites preliminary Vortexa data for the first 25 days of November: Gulf crude and condensate exports from Saudi Arabia, the UAE, Iraq, Oman, Kuwait, Qatar and Bahrain 'stood at 14.4 million bpd, or 88% of pre-war levels' (total oil ex-LPG 18.4 mb/d, about 83%). Baird Maritime (Dec 4) cites Rystad Energy: Gulf crude exports 'declined to an average of about 13 million barrels per day (bpd) in November', 'roughly 80 per cent of their prewar level' (pre-war 15 to 16 mb/d before Feb 28; no country list)",
+    "model": "R3 (Gulf crude exports remain below 90% of pre-war) stands at 84.7% Yes; both readings sit below the 90% line, as do the IEA's total-oil figure and Kpler's mid-month 90%.",
+    "action": "No resolution and no redefinition: Vortexa and Rystad are not IEA or Kpler, and Vortexa's figure includes condensate and covers 25 days. R3 stays open until IEA or Kpler publishes a full-month crude-only November share. No forecast change: R3's method is frozen."
+   },
    {
     "date": "2026-12-25",
     "kind": "model error found before resolution",
