@@ -1,6 +1,6 @@
 {
  "schema": "five-lens-feed/1",
- "generated_at": "2026-12-25T00:18:24+00:00",
+ "generated_at": "2026-12-25T03:17:35+00:00",
  "model_version": "v4.12p",
  "run_date": "2026-12-25",
  "dashboard_url": "https://genwar-ops.github.io/Prediction-Dashboard/",
@@ -6463,8 +6463,8 @@
    "outcome": null,
    "reasoning": "Gulf states added: their rulers want a workable transit regime and can underwrite one, offsetting US opposition (leaders -0.3 -> 0). Base lowered 0.30 -> 0.23 (Nov 20) on the rebuilt reference class; the lens scores are unchanged. Not counted in the class but relevant: the Houthi Red Sea disruption (a non-state actor) kept traffic depressed for about two years, which argues against fast recovery to 75%.",
    "resolve_rule": "IMF PortWatch 30-day average Hormuz transits at 75% or more of the 2025 average, with a published fee or coordination regime run by Iran, Oman or a Gulf body, between Nov 18, 2026 and Nov 17, 2027.",
-   "previous_forecast": 0.516,
-   "change_points": 0.1,
+   "previous_forecast": 0.517,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -9912,8 +9912,8 @@
    "outcome": "yes",
    "reasoning": "Rules checked against the Gamma API on Nov 17. Leaders +0.3: Trump answered three Iranian attacks with one strike and says the war is won. Game -0.4: the IRGC keeps hitting US assets, each attack invites another 'self-defense' strike, and the clock needs 14 full quiet days. Escalation inside the window makes a pause unlikely. The model was close to the market on Nov 17; the gap that opened when the market rose on Nov 20 is explained under edge.",
    "resolve_rule": "Polymarket market us-x-iran-effective-ceasefire-by-december-31-20261108. Only US air or surface-to-surface strikes that land on Iran's land territory reset the clock; Iranian attacks, intercepted munitions and naval fire do not.",
-   "previous_forecast": 0.717,
-   "change_points": 0.1,
+   "previous_forecast": 0.718,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -10549,8 +10549,8 @@
    "outcome": null,
    "reasoning": "Ship counts lag barrels: tankers run dark and carry bigger loads, so transit calls stay low even as crude exports recover. Iran's leverage strategy needs traffic to stay abnormal. The market (4.5%, about $265k liquidity) is close to the model.",
    "resolve_rule": "Polymarket market strait-of-hormuz-traffic-returns-to-normal-by-december-31 (IMF PortWatch transit calls).",
-   "previous_forecast": 0.026,
-   "change_points": 0.1,
+   "previous_forecast": 0.027,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -11093,8 +11093,8 @@
    "outcome": null,
    "reasoning": "Event-rate rule from the register: two qualifying advisories since the war began (AA26-097A on Apr 7 and its Jul 22 update). Escalation shift +0.6: if large-scale US strikes resume, Iranian cyber retaliation and a further advisory become more likely.",
    "resolve_rule": "A new joint cybersecurity advisory, or an update to an existing one, by CISA, the FBI, NSA or partner agencies, published between Nov 20, 2026 and Mar 31, 2027, reports disruptive or destructive cyber activity against US critical infrastructure attributed to Iran-linked actors. A general warning that Iranian actors may target US networks, with no reported disruption, does not count.",
-   "previous_forecast": 0.388,
-   "change_points": -0.4,
+   "previous_forecast": 0.384,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-20 03:11",
@@ -11377,8 +11377,8 @@
    "outcome": null,
    "reasoning": "Author A v3.0 bounded this at 64-69% from the two market prices and called it its first test; its midpoint (66.5%) is scored as its forecast. Author B v6.0 (PH-001) uses the same midpoint.",
    "resolve_rule": "Both Polymarket contracts above: M8 Yes and M10 No.",
-   "previous_forecast": 0.974,
-   "change_points": -0.1,
+   "previous_forecast": 0.973,
+   "change_points": 0.0,
    "trend": [
     {
      "t": "2026-11-18 01:29",
@@ -14013,7 +14013,7 @@
   }
  ],
  "audit": {
-  "at": "2026-12-25T00:16:37+00:00",
+  "at": "2026-12-25T03:16:53+00:00",
   "flaws": 1,
   "checks": [
    {
@@ -16068,6 +16068,13 @@
    }
   ],
   "missed": [
+   {
+    "date": "2026-12-25",
+    "kind": "model error found before resolution",
+    "event": "R3: a Kpler crude figure for November was found (Rudaw, Nov 16, quoting Kpler's head of crude analysis): 'In November, we are at 90 percent of pre-war levels; we have seen 15.3 million barrels per day of exports'. It is a mid-month reading, names no countries or pre-war period, and the article says partly 'via the Strait of Hormuz', so it is not the full-month crude-only figure for the IEA's countries and pre-war period that R3's fallback names",
+    "model": "R3 (Gulf crude exports remain below 90% of pre-war) stands at 84.7% Yes; this Kpler reading sits at the 90% line, which would be No if it were the resolving figure.",
+    "action": "No resolution and no redefinition: R3 stays open until IEA or Kpler publishes a full-month crude-only November share. No forecast change: R3's method is frozen and a partial-month quote is not a resolving source."
+   },
    {
     "date": "2026-12-23",
     "kind": "model error found before resolution",
